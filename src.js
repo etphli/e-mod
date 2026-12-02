@@ -1,9 +1,11 @@
 import "./style.css";
+import { createDensePhysics } from "./dense-physics.js";
+import { readImpacts } from "./impacts.js";
 import { createSound } from "./sound.js";
 import * as T from "three";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 import { HDRLoader } from "three/addons/loaders/HDRLoader.js";
-import R from "@dimforge/rapier3d-compat";
+import R from "@dimforge/rapier3d-simd-compat";
 import { setupLibrary } from "./library.js";
 import { items, loadCatalogModel } from "./catalog-models.js";
 import { names, loadModel } from "./models.js";
@@ -135,20 +137,105 @@ async function start() {
       );
     await pending.get(t);
   }
+  let densePhysics,
+    workerFailed = false,
+    audible = false;
+  function playImpact(type, impulse, position) {
+    if (paused || !audio.enabled()) return;
+    const p = proxy.position.copy(position);
+    const distance = p.distanceTo(camera.position);
+    audio.hit(items[type], impulse, p.project(camera).x, distance);
+  }
+  function updatePhysics(wake = false) {
+    if (total < 450 || workerFailed) return;
+    if (!densePhysics) {
+      densePhysics = createDensePhysics(
+        world,
+        buckets,
+        assets,
+        dirty,
+        playImpact,
+        (event) => {
+          console.error("Background physics failed", event.message);
+          densePhysics?.stop();
+          densePhysics = undefined;
+          workerFailed = true;
+          // Resume the local solver from the poses currently shown.
+          for (const { mesh, bodies } of buckets.values())
+            bodies.forEach((body, i) => {
+              mesh.getMatrixAt(i, proxy.matrix);
+              proxy.matrix.decompose(
+                proxy.position,
+                proxy.quaternion,
+                proxy.scale,
+              );
+              body.setTranslation(proxy.position, true);
+              body.setRotation(proxy.quaternion, true);
+            });
+        },
+      );
+    }
+    audible = !!audio.enabled();
+    densePhysics.install({
+      wake,
+      paused: paused || document.hidden,
+      speed,
+      audible,
+    });
+  }
   const baseSolverIterations = world.numSolverIterations;
+  function selectGeometry(t, bucket) {
+    const asset = assets[t];
+    // Keep individual catalog pieces at full detail even inside a busy scene.
+    const crowded =
+      loadedScene &&
+      (t < names.length || bucket.bodies.length >= (total >= 2000 ? 24 : 96));
+    bucket.mesh.geometry = (crowded && asset.lod) || asset.geometry;
+    if (crowded && !asset.lod && t >= names.length && !asset.loadingLod) {
+      asset.loadingLod = import("./catalog-lod.js")
+        .then(async ({ crowdedModel }) => {
+          asset.lod = await crowdedModel(asset.geometry);
+          if (buckets.has(t)) selectGeometry(t, buckets.get(t));
+        })
+        .catch(console.warn);
+    }
+  }
+  let densePixelRatio = 1,
+    fastWindows = 0;
+  function adjustResolution(frameMs) {
+    if (!loadedScene) return;
+    let next = densePixelRatio;
+    if (frameMs > 21) {
+      fastWindows = 0;
+      next = Math.max(0.6, next - 0.1);
+    } else if (frameMs < 17.6 && ++fastWindows >= 5) {
+      fastWindows = 0;
+      next = Math.min(1, next + 0.1);
+    } else if (frameMs >= 17.6) fastWindows = 0;
+    if (next !== densePixelRatio) {
+      densePixelRatio = next;
+      renderer.setPixelRatio(Math.min(devicePixelRatio, next));
+    }
+  }
   function quality() {
     world.numSolverIterations =
       total > 2000 ? Math.min(3, baseSolverIterations) : baseSolverIterations;
     const dense = total >= 450;
-    if (dense === loadedScene) return;
-    loadedScene = dense;
-    renderer.setPixelRatio(dense ? 1 : Math.min(devicePixelRatio, 1.75));
-    sun.castShadow = !dense;
-    for (const [t, { mesh }] of buckets)
-      mesh.geometry = (dense && assets[t].lod) || assets[t].geometry;
+    if (dense !== loadedScene) {
+      loadedScene = dense;
+      densePixelRatio = 1;
+      fastWindows = 0;
+      renderer.setPixelRatio(
+        dense
+          ? Math.min(devicePixelRatio, 1)
+          : Math.min(devicePixelRatio, 1.75),
+      );
+      sun.castShadow = !dense;
+    }
+    for (const [t, bucket] of buckets) selectGeometry(t, bucket);
   }
   Promise.all(
-    [0, 1, 3, 5, 6, 7].map(async (t) => {
+    names.map(async (_, t) => {
       const lod = await loadModel(t, true, assets[t].size);
       assets[t].lod = lod.geometry;
       lod.material.dispose();
@@ -209,9 +296,17 @@ async function start() {
   new ResizeObserver(resize).observe($("scene"));
   resize();
   resetView();
-  function add(t, x, y, z, angle = 0, velocity) {
+  function add(
+    t,
+    x,
+    y,
+    z,
+    angle = 0,
+    velocity,
+    colliders = assets[t].colliders,
+  ) {
     if (total >= LIMIT) return;
-    const { size, colliders } = assets[t];
+    const { size } = assets[t];
     const desc = R.RigidBodyDesc.dynamic()
       .setTranslation(x, y, z)
       .setRotation(
@@ -223,7 +318,13 @@ async function start() {
     if (!bucket || bucket.bodies.length === bucket.capacity)
       bucket = createBucket(t, Math.min(LIMIT, (bucket?.capacity ?? 8) * 2));
     const slot = bucket.bodies.length;
-    rb.userData = { type: t, slot, home: { x, y, z } };
+    rb.userData = {
+      type: t,
+      slot,
+      kg: items[t].kg,
+      floor: -Math.max(12, size.length()),
+      home: { x, y, z },
+    };
     for (const collider of colliders)
       world.createCollider(
         collider
@@ -265,6 +366,8 @@ async function start() {
     quality();
   }
   function clear() {
+    densePhysics?.stop();
+    densePhysics = undefined;
     generation++;
     held = null;
     for (const { mesh, bodies } of buckets.values()) {
@@ -340,6 +443,7 @@ async function start() {
     world.forEachRigidBody((b) => {
       if (b.isDynamic()) b.wakeUp();
     });
+    updatePhysics(true);
   }
   setEnv(0);
   seed();
@@ -431,10 +535,23 @@ async function start() {
     controls.update();
     updateCameraRange();
   }
-  async function batch(pos, velocity) {
+  let spawnQueue = Promise.resolve();
+  let assembling = false;
+  function batch(pos, velocity) {
     const t = selected,
-      version = generation,
-      amount = quantity();
+      amount = quantity(),
+      version = generation;
+    const position = pos?.clone();
+    spawnQueue = spawnQueue
+      .then(() => spawnBatch(t, amount, version, position, velocity))
+      .catch((error) => {
+        assembling = false;
+        console.error(error);
+        notify("Could not finish spawning this group");
+      });
+  }
+  async function spawnBatch(t, amount, version, pos, velocity) {
+    if (version !== generation) return;
     if (!assets[t]) {
       try {
         await ensureAsset(t);
@@ -475,7 +592,9 @@ async function start() {
     pos.y = Math.max(0, pos.y);
 
     let halfField = env === 1 ? ROOM_HALF_SIZE - 0.5 : FIELD_HALF_SIZE - 1;
-    let side = Math.ceil(Math.cbrt(n));
+    // Large bulk drops form shallow pallets instead of intersecting tall towers.
+    // A bounded room still uses all available height when floor space runs out.
+    let side = n >= 450 ? Math.ceil(Math.sqrt(n / 3)) : Math.ceil(Math.cbrt(n));
     if (env === 1) {
       const layers = Math.floor(ROOM_HEIGHT / pitch.y);
       const maxColumns = Math.floor((halfField * 2) / pitch.x);
@@ -513,18 +632,21 @@ async function start() {
     pos.z = clip(pos.z, -halfField + half.z, halfField - half.z);
     const center = pos.clone().add(new T.Vector3(0, half.y, 0));
 
-    if (env !== 1 && large) {
+    if ((env !== 1 && large) || (fromButton && n >= 450)) {
       const rotation = new T.Quaternion();
       const volume = new R.Cuboid(half.x, half.y, half.z);
-      const occupied = () =>
-        world.intersectionWithShape(
-          { x: center.x, y: center.y + gap, z: center.z },
-          rotation,
-          volume,
-        );
-      // Steer oversized button spawns and obstructed placements past the scenery.
-      const openZ = Math.min(20 + half.z, halfField - half.z);
-      if (fromButton) center.z = Math.max(center.z, openZ);
+      const occupied = () => {
+        const at = { x: center.x, y: center.y + gap, z: center.z };
+        return densePhysics
+          ? densePhysics.intersects(volume, at, rotation)
+          : world.intersectionWithShape(at, rotation, volume);
+      };
+      // Start bulk drops in open space. Spawning thousands of interpenetrating
+      // bodies creates both a solver spike and an artificial explosion.
+      const openZ = large
+        ? Math.min(20 + half.z, halfField - half.z)
+        : center.z;
+      if (large && fromButton) center.z = Math.max(center.z, openZ);
       if (occupied()) {
         const { x, z } = center;
         for (const [nextX, nextZ] of [
@@ -532,6 +654,9 @@ async function start() {
           [x, Math.max(z, openZ) + span.z + 1],
           [x + span.x + 1, Math.max(z, openZ)],
           [x - span.x - 1, Math.max(z, openZ)],
+          [x, z - span.z - 1],
+          [x + span.x + 1, z + span.z + 1],
+          [x - span.x - 1, z - span.z - 1],
           [x, -openZ],
         ]) {
           center.x = clip(nextX, -halfField + half.x, halfField - half.x);
@@ -539,23 +664,51 @@ async function start() {
           if (!occupied()) break;
         }
         if (occupied()) {
-          notify("This spawn needs more open ground");
-          return;
+          if (large) {
+            notify("This spawn needs more open ground");
+            return;
+          }
+          center.x = x;
+          center.z = z;
         }
       }
     }
     if (velocity) audio.whoosh(velocity.length());
+    // A tire normally has twelve wedge colliders around its opening. At high
+    // repetition a cylinder retains tread, rolling radius, width and mass.
+    const manyTires =
+      t === 3 && n + (buckets.get(t)?.bodies.length ?? 0) >= 256;
+    const colliders = manyTires
+      ? [R.ColliderDesc.cylinder(size.y / 2, Math.max(size.x, size.z) / 2)]
+      : assets[t].colliders;
+    let sliceStart = performance.now();
+    assembling = n >= 450;
     for (let i = 0; i < n; i++) {
       const x = center.x + ((i % columns) - (columns - 1) / 2) * pitch.x;
       const y = pos.y + (Math.floor(i / (columns * rows)) + 0.5) * pitch.y;
       const z =
         center.z +
         ((Math.floor(i / columns) % rows) - (rows - 1) / 2) * pitch.z;
-      add(t, x, y, z, 0, velocity);
+      add(t, x, y, z, 0, velocity, colliders);
+      if (
+        assembling &&
+        (i & 31) === 31 &&
+        performance.now() - sliceStart >= 7
+      ) {
+        tally();
+        await new Promise((resolve) => requestAnimationFrame(resolve));
+        if (version !== generation) {
+          assembling = false;
+          return;
+        }
+        sliceStart = performance.now();
+      }
     }
+    assembling = false;
     const bounds = new T.Box3().setFromCenterAndSize(center, span);
     if (
       large ||
+      n >= 450 ||
       bounds.containsPoint(camera.position) ||
       (fromButton && longest < 0.08)
     ) {
@@ -566,6 +719,7 @@ async function start() {
       frameObjects(center, half);
     }
     tally();
+    updatePhysics();
   }
   $("spawn").onclick = () => batch();
   const direction = new T.Vector3(),
@@ -587,30 +741,39 @@ async function start() {
   renderer.domElement.addEventListener("pointerdown", (e) => {
     if (!mode || e.button !== 0) return;
     aim(e);
-    const hit = world.castRay(
-      new R.Ray(ray.ray.origin, ray.ray.direction),
-      camera.far,
-      true,
-    );
-    const point = hit ? ray.ray.at(hit.timeOfImpact, new T.Vector3()) : null;
+    let picked, distance, position, rotation;
+    if (densePhysics) {
+      const hit = densePhysics.pick(ray.ray, camera.far, R.Ray);
+      if (hit) ({ body: picked, distance, position, rotation } = hit);
+    } else {
+      const hit = world.castRay(
+        new R.Ray(ray.ray.origin, ray.ray.direction),
+        camera.far,
+        true,
+      );
+      picked = hit?.collider.parent();
+      distance = hit?.timeOfImpact;
+    }
+    const point = picked ? ray.ray.at(distance, new T.Vector3()) : null;
     if (mode === 1) {
       if (point) batch(point);
       return;
     }
-    const picked = hit?.collider.parent();
     if (picked?.isDynamic()) {
       held = picked;
+      position ??= held.translation();
+      rotation ??= held.rotation();
+      densePhysics?.send("grab", null, held.handle);
       plane.setFromNormalAndCoplanarPoint(
         camera.getWorldDirection(direction),
         point,
       );
-      offset.copy(held.translation()).sub(point);
-      last.copy(held.translation());
+      offset.copy(position).sub(point);
+      last.copy(position);
       heldHeight = -assets[held.userData.type].geometry.boundingBox
         .clone()
-        .applyMatrix4(
-          new T.Matrix4().makeRotationFromQuaternion(held.rotation()),
-        ).min.y;
+        .applyMatrix4(new T.Matrix4().makeRotationFromQuaternion(rotation)).min
+        .y;
       v.setScalar(0);
       stamp = performance.now();
       held.setBodyType(R.RigidBodyType.KinematicPositionBased, true);
@@ -633,13 +796,16 @@ async function start() {
       last.copy(anchor);
       stamp = now;
       held.setNextKinematicTranslation(anchor);
+      densePhysics?.send("drag", anchor, held.handle);
     }
   });
   function release() {
     if (held) {
       held.setBodyType(R.RigidBodyType.Dynamic, true);
       if (v.lengthSq() > 1) held.enableCcd(true);
-      held.setLinvel(performance.now() - stamp < 130 ? v : zeroVelocity, true);
+      const velocity = performance.now() - stamp < 130 ? v : zeroVelocity;
+      held.setLinvel(velocity, true);
+      densePhysics?.send("release", velocity, held.handle);
       if (performance.now() - stamp < 130 && v.length() > 1)
         audio.whoosh(v.length());
       held = null;
@@ -674,22 +840,32 @@ async function start() {
   }
   slider("Gravity", 0, 24, 0.01, gravity, " m/s²", (n) => {
     gravity = n;
+    densePhysics?.send("gravity", n);
     world.gravity = { x: 0, y: -n, z: 0 };
     world.forEachRigidBody((b) => {
       if (b.isDynamic()) b.wakeUp();
     });
   });
-  slider("Time scale", 0.1, 2, 0.05, speed, "×", (n) => (speed = n));
+  slider("Time scale", 0.1, 2, 0.05, speed, "×", (n) => {
+    speed = n;
+    densePhysics?.send("speed", n);
+  });
   slider("Friction", 0, 2, 0.05, friction, "", (n) => {
     friction = n;
+    densePhysics?.send("friction", n);
     world.forEachRigidBody((b) => {
       if (!b.isDynamic()) return;
       for (let j = 0; j < b.numColliders(); j++) b.collider(j).setFriction(n);
     });
   });
   slider("Sound volume", 0, 100, 1, 65, "%", (n) => audio.setVolume(n / 100));
+  function syncPause() {
+    densePhysics?.send("pause", paused || document.hidden);
+  }
+  document.addEventListener("visibilitychange", syncPause);
   function pause() {
     paused = !paused;
+    syncPause();
     $("pause").innerHTML =
       icon(paused ? "play" : "pause") + (paused ? "Resume" : "Pause");
     $("state").textContent = paused ? "PAUSED" : "LIVE";
@@ -711,52 +887,24 @@ async function start() {
     requestAnimationFrame(frame);
     const dt = Math.min(0.08, (now - prev) / 1000);
     prev = now;
-    if (!paused) {
+    if (densePhysics) {
+      const enabled = !!audio.enabled();
+      if (audible !== enabled) densePhysics.send("audio", enabled);
+      audible = enabled;
+      if (!paused) densePhysics.render(now);
+      acc = 0;
+    } else if (!paused && !assembling) {
       // A long frame should not trigger a chain of expensive catch-up steps.
       // Keep fixed timesteps and let simulation time slow down under pressure.
       const frameBudget = total > 2000 ? Math.ceil(speed) : 5;
       acc = Math.min(acc + dt * speed, frameBudget / 60);
       while (acc >= 1 / 60) {
-        let impacts = 0;
         world.step(events);
-        events.drainCollisionEvents((a, b, started) => {
-          if (!started || impacts >= 8 || !audio.enabled()) return;
-          const c1 = world.getCollider(a),
-            c2 = world.getCollider(b);
-          if (!c1 || !c2) return;
-          const one = c1.parent(),
-            two = c2.parent();
-          const moving =
-            one.isDynamic() &&
-            (!two.isDynamic() || one.linvel().y < two.linvel().y)
-              ? one
-              : two;
-          if (moving.userData == null) return;
-          let impulse = 0;
-          world.contactPair(c1, c2, (manifold) => {
-            for (let j = 0; j < manifold.numContacts(); j++)
-              impulse += manifold.contactImpulse(j);
-          });
-          // A small prop needs less impulse to make its characteristic sound.
-          impulse /= Math.max(
-            0.002,
-            Math.min(1, items[moving.userData.type].kg),
-          );
-          if (impulse < 0.14) return;
-          const position = direction.copy(moving.translation()),
-            distance = position.distanceTo(camera.position);
-          impacts++;
-          audio.hit(
-            items[moving.userData.type],
-            impulse,
-            position.project(camera).x,
-            distance,
-          );
-        });
+        readImpacts(world, events, audio.enabled(), playImpact);
         acc -= 1 / 60;
       }
     }
-    if (!paused) world.forEachActiveRigidBody(syncBody);
+    if (!paused && !densePhysics) world.forEachActiveRigidBody(syncBody);
     for (const mesh of dirty) {
       mesh.instanceMatrix.clearUpdateRanges();
       mesh.instanceMatrix.addUpdateRange(0, mesh.count * 16);
@@ -768,7 +916,9 @@ async function start() {
     renderer.render(scene, camera);
     frames++;
     if (now - since >= 800) {
-      $("fps").textContent = Math.round((frames * 1000) / (now - since));
+      const frameMs = (now - since) / frames;
+      $("fps").textContent = Math.round(1000 / frameMs);
+      adjustResolution(frameMs);
       since = now;
       frames = 0;
     }

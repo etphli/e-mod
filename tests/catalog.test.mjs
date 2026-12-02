@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readFileSync, existsSync } from "node:fs";
 import { test } from "node:test";
 import * as T from "three";
-import R from "@dimforge/rapier3d-compat";
+import R from "@dimforge/rapier3d-simd-compat";
 import { names, hullPoints, hullCollider } from "../models.js";
 
 const catalog = JSON.parse(

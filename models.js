@@ -1,5 +1,5 @@
 import * as T from "three";
-import R from "@dimforge/rapier3d-compat";
+import R from "@dimforge/rapier3d-simd-compat";
 import { mergeGeometries } from "three/addons/utils/BufferGeometryUtils.js";
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 export const names = [
@@ -14,7 +14,7 @@ export const names = [
 ];
 const box = (x, y, z) => new T.BoxGeometry(x, y, z),
   cyl = (rt, rb, h, n = 32) => new T.CylinderGeometry(rt, rb, h, n);
-function primitive(type) {
+function primitive(type, lowDetail) {
   const parts = [];
   function part(g, color, x = 0, y = 0, z = 0, rx = 0, ry = 0, rz = 0) {
     if (g.index) g = g.toNonIndexed();
@@ -40,14 +40,30 @@ function primitive(type) {
       [0.58, 0.16, 0.2, 0.15, 0xfff3d9],
       [0.74, 0.11, 0.16, 0.17, 0xf76727],
     ])
-      part(cyl(r1, r2, h), c, 0, y);
+      part(cyl(r1, r2, h, lowDetail ? 8 : 32), c, 0, y);
   }
   if (type === 4) {
-    part(new T.SphereGeometry(0.62, 32, 22), 0xe69239);
-    for (const ry of [0, Math.PI / 2])
-      part(new T.TorusGeometry(0.62, 0.011, 5, 60), 0x423c30, 0, 0, 0, 0, ry);
     part(
-      new T.TorusGeometry(0.62, 0.011, 5, 60),
+      new T.SphereGeometry(0.62, lowDetail ? 12 : 32, lowDetail ? 8 : 22),
+      0xe69239,
+    );
+    for (const ry of [0, Math.PI / 2])
+      part(
+        new T.TorusGeometry(
+          0.62,
+          0.011,
+          lowDetail ? 3 : 5,
+          lowDetail ? 16 : 60,
+        ),
+        0x423c30,
+        0,
+        0,
+        0,
+        0,
+        ry,
+      );
+    part(
+      new T.TorusGeometry(0.62, 0.011, lowDetail ? 3 : 5, lowDetail ? 16 : 60),
       0x423c30,
       0,
       0,
@@ -89,7 +105,7 @@ export async function loadModel(i, lowDetail = false, referenceSize) {
     parts.forEach((g) => g.dispose());
     if (i === 3) geometry.rotateX(Math.PI / 2);
   } else {
-    geometry = primitive(i);
+    geometry = primitive(i, lowDetail);
     material = new T.MeshStandardMaterial({
       vertexColors: true,
       roughness: 0.76,

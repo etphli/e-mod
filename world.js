@@ -1,5 +1,5 @@
 import * as T from "three";
-import R from "@dimforge/rapier3d-compat";
+import R from "@dimforge/rapier3d-simd-compat";
 export const FIELD_HALF_SIZE = 1024;
 export const ROOM_HALF_SIZE = 32;
 export const ROOM_HEIGHT = 7.85;

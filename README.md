@@ -27,7 +27,7 @@ Use `npm test` to check the catalog and its mesh dimensions, `npm run build` for
 - **Clear all** — empty the scene while keeping the environment and physics settings.
 - **Reset** — restore the starting object layout and camera.
 
-The simulation uses WebGL 2 and WebAssembly. Performance at maximum capacity depends on the device and the number of simultaneous contacts. Models and materials are served with the app.
+At 450 objects, a Web Worker runs Rapier independently of the camera. The renderer interpolates positions and rotations between physics updates. Repeated models share draw calls and use lower-detail meshes in crowded scenes. Large tire batches use a cylindrical collision shape with the original rolling radius, width, and mass. The simulation uses WebGL 2 and SIMD-enabled WebAssembly. Performance at maximum capacity depends on the device and the number of simultaneous contacts. Models and materials are served with the app.
 
 ## Asset credits
 
