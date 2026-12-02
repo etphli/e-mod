@@ -4,8 +4,11 @@ import * as T from "three";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 import { HDRLoader } from "three/addons/loaders/HDRLoader.js";
 import R from "@dimforge/rapier3d-compat";
+import { setupLibrary } from "./library.js";
+import { items, loadCatalogModel } from "./catalog-models.js";
 import { names, loadModel } from "./models.js";
 import { environments, buildEnvironment } from "./world.js";
+const LIMIT = 5000;
 const $ = (id) => document.getElementById(id);
 const icon = (id) =>
   '<i class="ico" aria-hidden="true" style="--icon:url(/icons/' +
@@ -84,16 +87,65 @@ async function start() {
   camera.position.set(9.5, 5.3, 12.8);
   controls.update();
   controls.saveState();
-  const bodies = names.map(() => []),
-    meshes = assets.map(({ geometry, material }) => {
-      const mesh = new T.InstancedMesh(geometry, material, 2000);
-      mesh.count = 0;
-      mesh.castShadow = mesh.receiveShadow = true;
-      mesh.frustumCulled = false;
-      mesh.instanceMatrix.setUsage(T.DynamicDrawUsage);
-      scene.add(mesh);
-      return mesh;
-    });
+  const buckets = new Map(),
+    pending = new Map(),
+    dirty = new Set();
+  let held = null;
+  let generation = 0,
+    loadedScene = false;
+  function createBucket(t, capacity) {
+    const { geometry, material } = assets[t],
+      old = buckets.get(t);
+    const mesh = new T.InstancedMesh(
+      loadedScene && assets[t].lod ? assets[t].lod : geometry,
+      material,
+      capacity,
+    );
+    mesh.frustumCulled = false;
+    mesh.castShadow = mesh.receiveShadow = true;
+    mesh.instanceMatrix.setUsage(T.DynamicDrawUsage);
+    mesh.count = old?.mesh.count ?? 0;
+    if (old) {
+      mesh.instanceMatrix.array.set(old.mesh.instanceMatrix.array);
+      scene.remove(old.mesh);
+      dirty.delete(old.mesh);
+      old.mesh.dispose();
+    }
+    const bucket = { mesh, capacity, bodies: old?.bodies ?? [] };
+    buckets.set(t, bucket);
+    scene.add(mesh);
+    dirty.add(mesh);
+    return bucket;
+  }
+  async function ensureAsset(t) {
+    if (assets[t]) return;
+    if (!pending.has(t))
+      pending.set(
+        t,
+        loadCatalogModel(items[t])
+          .then((asset) => (assets[t] = asset))
+          .finally(() => pending.delete(t)),
+      );
+    await pending.get(t);
+  }
+  function quality() {
+    const dense = total >= 450;
+    if (dense === loadedScene) return;
+    loadedScene = dense;
+    renderer.setPixelRatio(dense ? 1 : Math.min(devicePixelRatio, 1.75));
+    sun.castShadow = !dense;
+    for (const [t, { mesh }] of buckets)
+      mesh.geometry = (dense && assets[t].lod) || assets[t].geometry;
+  }
+  Promise.all(
+    [0, 1, 3, 5, 6, 7].map(async (t) => {
+      const lod = await loadModel(t, true);
+      assets[t].lod = lod.geometry;
+      lod.material.dispose();
+      if (loadedScene && buckets.has(t))
+        buckets.get(t).mesh.geometry = lod.geometry;
+    }),
+  ).catch(console.warn);
   let selected = 0,
     mode = 0,
     total = 0,
@@ -117,24 +169,13 @@ async function start() {
     const obj = new T.Mesh(assets[i].geometry, assets[i].material);
     previews.add(obj);
     renderer.render(previews, cam);
-    const b = document.createElement("button");
-    b.innerHTML =
-      '<img alt="" src="' +
-      renderer.domElement.toDataURL() +
-      '"><span>' +
-      n +
-      "</span>";
-    b.onclick = () => {
-      selected = i;
-      [...$("library").children].forEach((el, j) => {
-        el.classList.toggle("active", i === j);
-        el.setAttribute("aria-pressed", i === j);
-      });
-    };
-    $("library").append(b);
+    items[i].thumbnail = renderer.domElement.toDataURL();
     previews.remove(obj);
   });
-  $("library").firstChild.click();
+  setupLibrary(items, (i) => {
+    selected = i;
+    ensureAsset(i).catch(() => notify("Model could not load. Spawn to retry."));
+  });
   function resize() {
     const { width: w, height: h } = $("scene").getBoundingClientRect();
     camera.aspect = w / h;
@@ -145,7 +186,7 @@ async function start() {
   new ResizeObserver(resize).observe($("scene"));
   resize();
   function add(t, x, y, z, angle = 0, velocity) {
-    if (total >= 2000) return;
+    if (total >= LIMIT) return;
     const desc = R.RigidBodyDesc.dynamic()
       .setTranslation(x, y, z)
       .setRotation(
@@ -153,7 +194,11 @@ async function start() {
       )
       .setCcdEnabled(!!velocity);
     const rb = world.createRigidBody(desc);
-    rb.userData = t;
+    let bucket = buckets.get(t);
+    if (!bucket || bucket.bodies.length === bucket.capacity)
+      bucket = createBucket(t, Math.min(LIMIT, (bucket?.capacity ?? 8) * 2));
+    const slot = bucket.bodies.length;
+    rb.userData = { type: t, slot };
     const shapes = [
       () => R.ColliderDesc.cuboid(1.15, 0.56, 0.66),
       () => R.ColliderDesc.cylinder(0.945, 0.654),
@@ -174,28 +219,71 @@ async function start() {
                 new T.Quaternion().setFromAxisAngle(new T.Vector3(0, 1, 0), a),
               );
           })
-        : [shapes[t]()];
+        : t < 8
+          ? [shapes[t]()]
+          : [
+              R.ColliderDesc.convexHull(assets[t].hull) ??
+                R.ColliderDesc.cuboid(
+                  ...assets[t].size
+                    .toArray()
+                    .map((v) => Math.max(0.015, v / 2)),
+                ),
+            ];
     for (const collider of colliders)
       world.createCollider(
         collider
           .setActiveEvents(R.ActiveEvents.COLLISION_EVENTS)
-          .setDensity([1.7, 2.2, 0.8, 1.5, 0.55, 4, 0.32, 2.6][t])
+          .setMass(items[t].kg / colliders.length)
           .setFriction(friction)
-          .setRestitution([0.09, 0.18, 0.2, 0.48, 0.77, 0.04, 0.04, 0.12][t]),
+          .setRestitution(
+            [0.09, 0.18, 0.2, 0.48, 0.77, 0.04, 0.04, 0.12][t] ?? 0.18,
+          ),
         rb,
       );
     if (velocity) rb.setLinvel(velocity, true);
-    bodies[t].push(rb);
-    meshes[t].count = bodies[t].length;
-    $("count").textContent = (++total).toLocaleString();
+    bucket.bodies.push(rb);
+    bucket.mesh.count++;
+    total++;
+    syncBody(rb);
   }
-  function seed() {
-    for (const a of bodies) {
-      a.forEach((b) => world.removeRigidBody(b));
-      a.length = 0;
+  function syncBody(rb) {
+    if (!rb.userData) return;
+    proxy.position.copy(rb.translation());
+    if (proxy.position.y < -12) {
+      proxy.position.set(0, 4, 0);
+      rb.setTranslation(proxy.position, true);
+      rb.setLinvel({ x: 0, y: 0, z: 0 }, true);
     }
-    meshes.forEach((m) => (m.count = 0));
+    const mesh = buckets.get(rb.userData.type).mesh;
+    proxy.quaternion.copy(rb.rotation());
+    proxy.updateMatrix();
+    mesh.setMatrixAt(rb.userData.slot, proxy.matrix);
+    dirty.add(mesh);
+  }
+  function tally() {
+    $("count").textContent = total.toLocaleString();
+    quality();
+  }
+  function clear() {
+    generation++;
+    held = null;
+    for (const { mesh, bodies } of buckets.values()) {
+      for (const body of bodies) world.removeRigidBody(body);
+      scene.remove(mesh);
+      mesh.dispose();
+    }
+    buckets.clear();
+    dirty.clear();
+    events.clear();
     total = 0;
+    tally();
+  }
+  $("clear-all").onclick = () => {
+    clear();
+    notify("Scene cleared");
+  };
+  function seed() {
+    clear();
     for (let j = 0; j < 2; j++)
       for (let k = 0; k < 3; k++)
         add(0, -3.5 + k * 2.32, 0.57, -1.7 + j * 1.35);
@@ -220,6 +308,7 @@ async function start() {
     add(5, 4, 0.77, -5.6, -0.1);
     add(6, -2.7, 0.56, 2.2, 0.1);
     add(7, 1.5, 0.42, 1.5, -0.4);
+    tally();
   }
   environments.forEach((v, i) => $("environment").add(new Option(v, i)));
   function setEnv(i) {
@@ -228,7 +317,9 @@ async function start() {
     cleanup = buildEnvironment(i, scene, world, assets[5]);
     document.querySelector("h1").textContent = environments[i];
     $("number").textContent = String(i + 1).padStart(2, "0") + " / 08";
-    bodies.flat().forEach((b) => b.wakeUp());
+    world.forEachRigidBody((b) => {
+      if (b.isDynamic()) b.wakeUp();
+    });
   }
   setEnv(0);
   seed();
@@ -260,32 +351,51 @@ async function start() {
     $("modes").append(b);
   });
   setMode(0);
-  const quantity = () => clip(parseInt($("quantity").value) || 1, 1, 2000);
+  const quantity = () => clip(parseInt($("quantity").value) || 1, 1, LIMIT);
   $("quantity").onchange = () => ($("quantity").value = quantity());
   $("minus").onclick = () =>
     ($("quantity").value = Math.max(1, quantity() - 1));
   $("plus").onclick = () =>
-    ($("quantity").value = Math.min(2000, quantity() + 1));
-  function batch(pos, velocity) {
-    const n = Math.min(quantity(), 2000 - total);
+    ($("quantity").value = Math.min(LIMIT, quantity() + 1));
+  async function batch(pos, velocity) {
+    const t = selected,
+      version = generation,
+      amount = quantity();
+    if (!assets[t]) {
+      try {
+        await ensureAsset(t);
+      } catch {
+        notify("Model could not load. Please retry.");
+        return;
+      }
+    }
+    if (version !== generation) return;
+    const n = Math.min(amount, LIMIT - total);
     if (!n) {
-      notify("2,000 object limit reached");
+      notify("5,000 object limit reached");
       return;
     }
     if (velocity) audio.whoosh(velocity.length());
-    const pitch = [2.55, 1.5, 1.45, 1.7, 1.35, 3.05, 1.85, 1.7][selected];
-    const side = Math.min(14, Math.ceil(Math.cbrt(n))),
+    const size = assets[t].size;
+    const pitch = size
+      ? Math.max(size.x, size.z) * 1.12 + 0.02
+      : [2.55, 1.5, 1.45, 1.7, 1.35, 3.05, 1.85, 1.7][t];
+    const height = size ? size.y + 0.06 : 1.95;
+    const side = Math.max(
+        1,
+        Math.min(Math.floor(55 / pitch), Math.ceil(Math.cbrt(n))),
+      ),
       rows = Math.min(side, Math.ceil(n / side));
     for (let i = 0; i < n; i++)
       add(
-        selected,
+        t,
         clip(
           pos.x,
           -30 + ((side - 1) * pitch) / 2,
           30 - ((side - 1) * pitch) / 2,
         ) +
           ((i % side) - (side - 1) / 2) * pitch,
-        pos.y + 1 + Math.floor(i / (side * rows)) * 1.95,
+        pos.y + height / 2 + Math.floor(i / (side * rows)) * height,
         clip(
           pos.z,
           -30 + ((rows - 1) * pitch) / 2,
@@ -295,6 +405,7 @@ async function start() {
         Math.random() * 0.15,
         velocity,
       );
+    tally();
   }
   $("spawn").onclick = () =>
     batch(new T.Vector3(Math.random() * 3, 4, Math.random() * 2));
@@ -303,8 +414,7 @@ async function start() {
     anchor = new T.Vector3(),
     last = new T.Vector3(),
     v = new T.Vector3();
-  let held = null,
-    stamp = 0,
+  let stamp = 0,
     offset = new T.Vector3();
   function aim(e) {
     const r = renderer.domElement.getBoundingClientRect();
@@ -317,21 +427,24 @@ async function start() {
   renderer.domElement.addEventListener("pointerdown", (e) => {
     if (!mode || e.button !== 0) return;
     aim(e);
-    const hit = ray
-      .intersectObjects(scene.children, true)
-      .find((h) => h.object.isMesh);
+    const hit = world.castRay(
+      new R.Ray(ray.ray.origin, ray.ray.direction),
+      250,
+      true,
+    );
+    const point = hit ? ray.ray.at(hit.timeOfImpact, new T.Vector3()) : null;
     if (mode === 1) {
-      if (hit) batch(hit.point);
+      if (point) batch(point);
       return;
     }
-    const idx = meshes.indexOf(hit?.object);
-    if (idx >= 0) {
-      held = bodies[idx][hit.instanceId];
+    const picked = hit?.collider.parent();
+    if (picked?.isDynamic()) {
+      held = picked;
       plane.setFromNormalAndCoplanarPoint(
         camera.getWorldDirection(direction),
-        hit.point,
+        point,
       );
-      offset.copy(held.translation()).sub(hit.point);
+      offset.copy(held.translation()).sub(point);
       last.copy(held.translation());
       v.setScalar(0);
       stamp = performance.now();
@@ -400,12 +513,15 @@ async function start() {
   slider("Gravity", 0, 24, 0.01, gravity, " m/s²", (n) => {
     gravity = n;
     world.gravity = { x: 0, y: -n, z: 0 };
-    bodies.flat().forEach((b) => b.wakeUp());
+    world.forEachRigidBody((b) => {
+      if (b.isDynamic()) b.wakeUp();
+    });
   });
   slider("Time scale", 0.1, 2, 0.05, speed, "×", (n) => (speed = n));
   slider("Friction", 0, 2, 0.05, friction, "", (n) => {
     friction = n;
-    bodies.flat().forEach((b) => {
+    world.forEachRigidBody((b) => {
+      if (!b.isDynamic()) return;
       for (let j = 0; j < b.numColliders(); j++) b.collider(j).setFriction(n);
     });
   });
@@ -436,9 +552,10 @@ async function start() {
     if (!paused) {
       acc += dt * speed;
       while (acc >= 1 / 60) {
+        let impacts = 0;
         world.step(events);
         events.drainCollisionEvents((a, b, started) => {
-          if (!started || !audio.enabled()) return;
+          if (!started || impacts >= 8 || !audio.enabled()) return;
           const c1 = world.getCollider(a),
             c2 = world.getCollider(b);
           if (!c1 || !c2) return;
@@ -455,11 +572,17 @@ async function start() {
             for (let j = 0; j < manifold.numContacts(); j++)
               impulse += manifold.contactImpulse(j);
           });
+          // A small prop needs less impulse to make its characteristic sound.
+          impulse /= Math.max(
+            0.002,
+            Math.min(1, items[moving.userData.type].kg),
+          );
           if (impulse < 0.14) return;
           const position = direction.copy(moving.translation()),
             distance = position.distanceTo(camera.position);
+          impacts++;
           audio.hit(
-            moving.userData,
+            items[moving.userData.type],
             impulse,
             position.project(camera).x,
             distance,
@@ -468,20 +591,13 @@ async function start() {
         acc -= 1 / 60;
       }
     }
-    bodies.forEach((arr, i) => {
-      arr.forEach((rb, j) => {
-        if (rb.translation().y < -12) {
-          rb.setTranslation({ x: 0, y: 4, z: 0 }, true);
-          rb.setLinvel({ x: 0, y: 0, z: 0 }, true);
-        }
-        proxy.position.copy(rb.translation());
-        proxy.quaternion.copy(rb.rotation());
-        proxy.updateMatrix();
-        meshes[i].setMatrixAt(j, proxy.matrix);
-      });
-      meshes[i].instanceMatrix.needsUpdate = true;
-      meshes[i].boundingSphere = null;
-    });
+    if (!paused) world.forEachActiveRigidBody(syncBody);
+    for (const mesh of dirty) {
+      mesh.instanceMatrix.clearUpdateRanges();
+      mesh.instanceMatrix.addUpdateRange(0, mesh.count * 16);
+      mesh.instanceMatrix.needsUpdate = true;
+    }
+    dirty.clear();
     controls.update();
     renderer.render(scene, camera);
     frames++;

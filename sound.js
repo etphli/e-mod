@@ -1,22 +1,47 @@
-// Damped resonances and a filtered noise transient model the struck material.
-const materials = [
-  { modes: [155, 384, 622], decay: 0.14, cutoff: 1900 },
-  { modes: [106, 294, 579, 1044], decay: 0.64, cutoff: 3800 },
-  { modes: [196, 357], decay: 0.1, cutoff: 1430 },
-  { modes: [66, 97], decay: 0.095, cutoff: 710 },
-  { modes: [91, 177, 229], decay: 0.17, cutoff: 1200 },
-  { modes: [72, 207, 460], decay: 0.09, cutoff: 2500 },
-  { modes: [105, 261], decay: 0.065, cutoff: 1750 },
-  { modes: [265, 619, 981, 1559], decay: 0.38, cutoff: 4100 },
-];
+import { impactProfile } from "./sound-profiles.js";
+
+const sampleRate = 22050;
+const clamp = (n, min, max) => Math.max(min, Math.min(max, n));
+
+// Bake each struck object's modes and contact noises once. A busy pile-up
+// then needs just one sample player, gain and panner per audible collision.
+function renderImpact(ctx, p) {
+  const duration = p.seconds + (p.taps - 1) * p.spacing;
+  const buffer = ctx.createBuffer(1, Math.ceil(duration * sampleRate) + 1, sampleRate);
+  const samples = buffer.getChannelData(0);
+  const noiseAlpha = 1 - Math.exp(-2 * Math.PI * p.cutoff / sampleRate);
+  const frames = Math.ceil(p.seconds * sampleRate);
+  for (let tap = 0; tap < p.taps; tap++) {
+    const offset = Math.floor(tap * p.spacing * sampleRate);
+    let noise = 0;
+    let phase = 0;
+    for (let i = 0; i < frames; i++) {
+      const t = i / sampleRate;
+      const u = t / p.seconds;
+      const pitch = (1 + (p.bend - 1) * Math.exp(-6 * u))
+        * (1 + p.wobble * Math.sin(2 * Math.PI * 16 * t) * Math.exp(-3 * u));
+      phase += 2 * Math.PI * pitch * (1 + tap * .043) / sampleRate;
+      let tone = 0;
+      for (let k = 0; k < p.tones.length; k++) {
+        tone += Math.sin(phase * p.tones[k]) * Math.exp(-(5 + k) * u) / (k + 1);
+      }
+      noise += noiseAlpha * (Math.random() * 2 - 1 - noise);
+      const transient = noise * p.hiss * Math.exp(-9 * u);
+      const edge = Math.min(1, t * 800, (1 - u) * 25);
+      samples[offset + i] += (tone + transient) * edge * Math.pow(.66, tap);
+    }
+  }
+  let peak = .001;
+  for (const sample of samples) peak = Math.max(peak, Math.abs(sample));
+  for (let i = 0; i < samples.length; i++) samples[i] *= .9 / peak;
+  return buffer;
+}
 
 export function createSound() {
-  let ctx,
-    master,
-    noise,
-    muted = false,
-    volume = 0.65;
-  const recent = [];
+  let ctx, master, wind;
+  let muted = false, volume = .65, active = 0, lastThrow = -Infinity;
+  const buffers = new Map();
+  const recentHits = [];
   function unlock() {
     if (!ctx) {
       const Audio = window.AudioContext || window.webkitAudioContext;
@@ -28,85 +53,65 @@ export function createSound() {
       compressor.threshold.value = -15;
       compressor.ratio.value = 7;
       master.connect(compressor).connect(ctx.destination);
-      noise = ctx.createBuffer(1, ctx.sampleRate, ctx.sampleRate);
-      const samples = noise.getChannelData(0);
-      for (let j = 0; j < samples.length; j++)
-        samples[j] = Math.random() * 2 - 1;
+      wind = ctx.createBuffer(1, Math.ceil(sampleRate * .22), sampleRate);
+      const samples = wind.getChannelData(0);
+      for (let i = 0; i < samples.length; i++) {
+        samples[i] = (Math.random() * 2 - 1) * Math.sin(Math.PI * i / samples.length) ** 2;
+      }
     }
     if (ctx.state === "suspended") ctx.resume().catch(() => {});
   }
   for (const event of ["pointerdown", "keydown"])
     window.addEventListener(event, unlock, { capture: true, once: true });
+
   function gain() {
-    if (master)
-      master.gain.setTargetAtTime(muted ? 0 : volume, ctx.currentTime, 0.015);
-  }
-  function envelope(source, dest, level, length) {
-    const amp = ctx.createGain(),
-      now = ctx.currentTime;
-    amp.gain.setValueAtTime(0.00001, now);
-    amp.gain.exponentialRampToValueAtTime(Math.max(0.0001, level), now + 0.003);
-    amp.gain.exponentialRampToValueAtTime(0.00001, now + length);
-    source.connect(amp).connect(dest);
-    source.start(now);
-    source.stop(now + length + 0.01);
-    source.onended = () => {
-      source.disconnect();
-      amp.disconnect();
-    };
-  }
-  function burst(out, frequency, strength, duration, filterType = "lowpass") {
-    const source = ctx.createBufferSource(),
-      filter = ctx.createBiquadFilter();
-    source.buffer = noise;
-    filter.type = filterType;
-    filter.frequency.value = frequency;
-    filter.connect(out);
-    envelope(source, filter, strength, duration);
+    if (master) master.gain.setTargetAtTime(muted ? 0 : volume, ctx.currentTime, .015);
   }
   function enabled() {
     return ctx?.state === "running" && !muted && volume > 0;
   }
-  function hit(type, impulse, pan, distance) {
-    if (!enabled() || impulse < 0.14) return;
+  function play(buffer, rate, level, effect) {
+    const source = ctx.createBufferSource();
+    const amp = ctx.createGain();
+    source.buffer = buffer;
+    source.playbackRate.value = rate;
+    amp.gain.value = level;
+    source.connect(amp).connect(effect).connect(master);
+    active++;
+    source.onended = () => {
+      active--;
+      source.disconnect();
+      amp.disconnect();
+      effect.disconnect();
+    };
+    source.start();
+  }
+  function hit(item, impulse, pan = 0, distance = 0) {
+    if (!enabled() || active >= 16 || !Number.isFinite(impulse) || impulse < .14) return;
     const now = ctx.currentTime;
-    while (recent.length && recent[0] < now - 0.1) recent.shift();
-    if (recent.length >= 5) return;
-    recent.push(now);
-    const profile = materials[type],
-      level = Math.min(0.8, Math.sqrt(impulse) * 0.18) / (1 + distance * 0.047);
-    const out = ctx.createStereoPanner();
-    out.pan.value = Math.max(-1, Math.min(1, pan));
-    out.connect(master);
-    const variation = 0.93 + Math.random() * 0.14;
-    profile.modes.forEach((freq, i) => {
-      const osc = ctx.createOscillator();
-      osc.frequency.setValueAtTime(
-        freq * variation * (i === 0 ? 1.13 : 1),
-        now,
-      );
-      osc.frequency.exponentialRampToValueAtTime(freq * variation, now + 0.032);
-      envelope(osc, out, level / (i + 1), profile.decay / (1 + i * 0.13));
-    });
-    burst(out, profile.cutoff, level * 1.6, 0.045 + profile.decay * 0.12);
-    setTimeout(() => out.disconnect(), (profile.decay + 0.2) * 1000);
+    while (recentHits.length && recentHits[0] <= now - .1) recentHits.shift();
+    if (recentHits.length >= 5) return;
+    recentHits.push(now);
+    const profile = impactProfile(item);
+    if (!buffers.has(profile)) buffers.set(profile, renderImpact(ctx, profile));
+    const level = Math.min(.85, Math.sqrt(impulse) * .25) / (1 + Math.max(0, distance) * .047);
+    const panner = ctx.createStereoPanner();
+    panner.pan.value = clamp(pan, -1, 1);
+    play(buffers.get(profile), .94 + Math.random() * .12, level, panner);
   }
   function whoosh(speed) {
-    if (enabled())
-      burst(
-        master,
-        1000 + speed * 42,
-        Math.min(0.29, speed * 0.014),
-        0.19,
-        "bandpass",
-      );
+    if (!enabled() || active >= 16 || !(speed > 0) || ctx.currentTime - lastThrow < .07) return;
+    lastThrow = ctx.currentTime;
+    const filter = ctx.createBiquadFilter();
+    filter.type = "bandpass";
+    filter.frequency.setValueAtTime(Math.min(6500, 1000 + speed * 42), lastThrow);
+    filter.frequency.exponentialRampToValueAtTime(410, lastThrow + .19);
+    play(wind, 1, Math.min(.48, speed * .023), filter);
   }
   return {
-    hit,
-    whoosh,
-    enabled,
+    hit, whoosh, enabled,
     setVolume(n) {
-      volume = n;
+      volume = clamp(n, 0, 1);
       gain();
     },
     toggle() {

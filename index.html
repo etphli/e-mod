@@ -25,7 +25,13 @@
         <div class="tally" aria-live="polite">
           <i class="lamp" aria-hidden="true"></i><span id="state">LIVE</span>
         </div>
-        <button id="reset" class="tool"><i data-i="rotate-ccw"></i>Reset</button
+        <button
+          id="clear-all"
+          class="tool clear"
+          title="Remove every object from this scene"
+        >
+          <svg class="svg-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 11v6"/><path d="M14 11v6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M3 6h18"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>Clear all</button
+        ><button id="reset" class="tool"><i data-i="rotate-ccw"></i>Reset</button
         ><button id="pause" class="tool"><i data-i="pause"></i>Pause</button>
       </div>
     </header>
@@ -60,29 +66,31 @@
             <i data-i="x"></i>
           </button>
         </div>
-        <div class="panel-body">
+        <div class="panel-body lib-body">
           <div id="library" role="group" aria-label="Choose an object"></div>
-          <div class="field quantity">
-            <label for="quantity">Quantity</label>
-            <div class="stepper">
-              <button id="minus" aria-label="Decrease quantity">−</button
-              ><input
-                id="quantity"
-                type="number"
-                inputmode="numeric"
-                min="1"
-                max="2000"
-                value="1"
-              /><button id="plus" aria-label="Increase quantity">+</button>
+          <div class="lib-foot">
+            <div class="field quantity">
+              <label for="quantity">Quantity</label>
+              <div class="stepper">
+                <button id="minus" aria-label="Decrease quantity">−</button
+                ><input
+                  id="quantity"
+                  type="number"
+                  inputmode="numeric"
+                  min="1"
+                  max="5000"
+                  value="1"
+                /><button id="plus" aria-label="Increase quantity">+</button>
+              </div>
             </div>
+            <div class="presets" role="group" aria-label="Quantity presets"></div>
+            <button id="spawn" class="primary">
+              <i data-i="plus"></i>Spawn object
+            </button>
+            <p class="aside-note">
+              Or switch to Place <kbd>2</kbd> and click any surface in the scene.
+            </p>
           </div>
-          <div class="presets" role="group" aria-label="Quantity presets"></div>
-          <button id="spawn" class="primary">
-            <i data-i="plus"></i>Spawn object
-          </button>
-          <p class="aside-note">
-            Or switch to Place and click any surface in the scene.
-          </p>
         </div>
       </section>
 
@@ -168,8 +176,9 @@
 
     <footer class="bar bottom">
       <small id="hint">Drag to orbit · Scroll to zoom</small>
+      <span id="selected-readout" class="readout selected" aria-live="polite"></span>
       <span class="readout"
-        ><b id="count">0</b><span class="of"> / 2,000 objects</span></span
+        ><b id="count">0</b><span class="of"> / 5,000 objects</span></span
       ><span class="readout"><b id="fps">—</b> fps</span
       ><span class="readout engine">Rapier 3D</span>
     </footer>
@@ -202,6 +211,10 @@
         <div>
           <dt><kbd>L</kbd></dt>
           <dd>Object library</dd>
+        </div>
+        <div>
+          <dt><kbd>/</kbd></dt>
+          <dd>Search objects</dd>
         </div>
         <div>
           <dt><kbd>E</kbd></dt>

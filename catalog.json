@@ -1,0 +1,7938 @@
+[
+ {
+  "name": "Penguin",
+  "category": "Cube Pets",
+  "kg": 15.0,
+  "path": "3d/cube-pets/animal-penguin.glb",
+  "thumbnail": "/catalog/0.webp",
+  "file": "/catalog/0.glb"
+ },
+ {
+  "name": "Anvil",
+  "category": "Survival",
+  "kg": 160,
+  "path": "3d/survival/workbench-anvil.glb",
+  "thumbnail": "/catalog/1.webp",
+  "file": "/catalog/1.glb"
+ },
+ {
+  "name": "Ambulance",
+  "category": "Car",
+  "kg": 3500.0,
+  "path": "3d/car/ambulance.glb",
+  "thumbnail": "/catalog/2.webp",
+  "file": "/catalog/2.glb"
+ },
+ {
+  "name": "Cone flat",
+  "category": "Car",
+  "kg": 2.0,
+  "path": "3d/car/cone-flat.glb",
+  "thumbnail": "/catalog/3.webp",
+  "file": "/catalog/3.glb"
+ },
+ {
+  "name": "Cone",
+  "category": "Car",
+  "kg": 2.0,
+  "path": "3d/car/cone.glb",
+  "thumbnail": "/catalog/4.webp",
+  "file": "/catalog/4.glb"
+ },
+ {
+  "name": "Debris bolt",
+  "category": "Car",
+  "kg": 0.1,
+  "path": "3d/car/debris-bolt.glb",
+  "thumbnail": "/catalog/5.webp",
+  "file": "/catalog/5.glb"
+ },
+ {
+  "name": "Debris bumper",
+  "category": "Car",
+  "kg": 6.0,
+  "path": "3d/car/debris-bumper.glb",
+  "thumbnail": "/catalog/6.webp",
+  "file": "/catalog/6.glb"
+ },
+ {
+  "name": "Debris door window",
+  "category": "Car",
+  "kg": 5.0,
+  "path": "3d/car/debris-door-window.glb",
+  "thumbnail": "/catalog/7.webp",
+  "file": "/catalog/7.glb"
+ },
+ {
+  "name": "Debris door",
+  "category": "Car",
+  "kg": 25.0,
+  "path": "3d/car/debris-door.glb",
+  "thumbnail": "/catalog/8.webp",
+  "file": "/catalog/8.glb"
+ },
+ {
+  "name": "Debris drivetrain axle",
+  "category": "Car",
+  "kg": 18.0,
+  "path": "3d/car/debris-drivetrain-axle.glb",
+  "thumbnail": "/catalog/9.webp",
+  "file": "/catalog/9.glb"
+ },
+ {
+  "name": "Debris drivetrain",
+  "category": "Car",
+  "kg": 70.0,
+  "path": "3d/car/debris-drivetrain.glb",
+  "thumbnail": "/catalog/10.webp",
+  "file": "/catalog/10.glb"
+ },
+ {
+  "name": "Debris nut",
+  "category": "Car",
+  "kg": 0.03,
+  "path": "3d/car/debris-nut.glb",
+  "thumbnail": "/catalog/11.webp",
+  "file": "/catalog/11.glb"
+ },
+ {
+  "name": "Debris plate a",
+  "category": "Car",
+  "kg": 3.0,
+  "path": "3d/car/debris-plate-a.glb",
+  "thumbnail": "/catalog/12.webp",
+  "file": "/catalog/12.glb"
+ },
+ {
+  "name": "Debris plate b",
+  "category": "Car",
+  "kg": 3.0,
+  "path": "3d/car/debris-plate-b.glb",
+  "thumbnail": "/catalog/13.webp",
+  "file": "/catalog/13.glb"
+ },
+ {
+  "name": "Debris plate small a",
+  "category": "Car",
+  "kg": 1.0,
+  "path": "3d/car/debris-plate-small-a.glb",
+  "thumbnail": "/catalog/14.webp",
+  "file": "/catalog/14.glb"
+ },
+ {
+  "name": "Debris plate small b",
+  "category": "Car",
+  "kg": 1.0,
+  "path": "3d/car/debris-plate-small-b.glb",
+  "thumbnail": "/catalog/15.webp",
+  "file": "/catalog/15.glb"
+ },
+ {
+  "name": "Debris spoiler a",
+  "category": "Car",
+  "kg": 5.0,
+  "path": "3d/car/debris-spoiler-a.glb",
+  "thumbnail": "/catalog/16.webp",
+  "file": "/catalog/16.glb"
+ },
+ {
+  "name": "Debris spoiler b",
+  "category": "Car",
+  "kg": 5.0,
+  "path": "3d/car/debris-spoiler-b.glb",
+  "thumbnail": "/catalog/17.webp",
+  "file": "/catalog/17.glb"
+ },
+ {
+  "name": "Debris tire",
+  "category": "Car",
+  "kg": 10.0,
+  "path": "3d/car/debris-tire.glb",
+  "thumbnail": "/catalog/18.webp",
+  "file": "/catalog/18.glb"
+ },
+ {
+  "name": "Delivery flat",
+  "category": "Car",
+  "kg": 3000.0,
+  "path": "3d/car/delivery-flat.glb",
+  "thumbnail": "/catalog/19.webp",
+  "file": "/catalog/19.glb"
+ },
+ {
+  "name": "Delivery",
+  "category": "Car",
+  "kg": 3000.0,
+  "path": "3d/car/delivery.glb",
+  "thumbnail": "/catalog/20.webp",
+  "file": "/catalog/20.glb"
+ },
+ {
+  "name": "Firetruck",
+  "category": "Car",
+  "kg": 15000.0,
+  "path": "3d/car/firetruck.glb",
+  "thumbnail": "/catalog/21.webp",
+  "file": "/catalog/21.glb"
+ },
+ {
+  "name": "Garbage truck",
+  "category": "Car",
+  "kg": 18000.0,
+  "path": "3d/car/garbage-truck.glb",
+  "thumbnail": "/catalog/22.webp",
+  "file": "/catalog/22.glb"
+ },
+ {
+  "name": "Hatchback sports",
+  "category": "Car",
+  "kg": 1350.0,
+  "path": "3d/car/hatchback-sports.glb",
+  "thumbnail": "/catalog/23.webp",
+  "file": "/catalog/23.glb"
+ },
+ {
+  "name": "Kart oobi",
+  "category": "Car",
+  "kg": 160.0,
+  "path": "3d/car/kart-oobi.glb",
+  "thumbnail": "/catalog/24.webp",
+  "file": "/catalog/24.glb"
+ },
+ {
+  "name": "Kart oodi",
+  "category": "Car",
+  "kg": 160.0,
+  "path": "3d/car/kart-oodi.glb",
+  "thumbnail": "/catalog/25.webp",
+  "file": "/catalog/25.glb"
+ },
+ {
+  "name": "Kart ooli",
+  "category": "Car",
+  "kg": 160.0,
+  "path": "3d/car/kart-ooli.glb",
+  "thumbnail": "/catalog/26.webp",
+  "file": "/catalog/26.glb"
+ },
+ {
+  "name": "Kart oopi",
+  "category": "Car",
+  "kg": 160.0,
+  "path": "3d/car/kart-oopi.glb",
+  "thumbnail": "/catalog/27.webp",
+  "file": "/catalog/27.glb"
+ },
+ {
+  "name": "Kart oozi",
+  "category": "Car",
+  "kg": 160.0,
+  "path": "3d/car/kart-oozi.glb",
+  "thumbnail": "/catalog/28.webp",
+  "file": "/catalog/28.glb"
+ },
+ {
+  "name": "Police",
+  "category": "Car",
+  "kg": 1800.0,
+  "path": "3d/car/police.glb",
+  "thumbnail": "/catalog/29.webp",
+  "file": "/catalog/29.glb"
+ },
+ {
+  "name": "Race future",
+  "category": "Car",
+  "kg": 900.0,
+  "path": "3d/car/race-future.glb",
+  "thumbnail": "/catalog/30.webp",
+  "file": "/catalog/30.glb"
+ },
+ {
+  "name": "Race",
+  "category": "Car",
+  "kg": 800.0,
+  "path": "3d/car/race.glb",
+  "thumbnail": "/catalog/31.webp",
+  "file": "/catalog/31.glb"
+ },
+ {
+  "name": "Sedan sports",
+  "category": "Car",
+  "kg": 1600.0,
+  "path": "3d/car/sedan-sports.glb",
+  "thumbnail": "/catalog/32.webp",
+  "file": "/catalog/32.glb"
+ },
+ {
+  "name": "Sedan",
+  "category": "Car",
+  "kg": 1500.0,
+  "path": "3d/car/sedan.glb",
+  "thumbnail": "/catalog/33.webp",
+  "file": "/catalog/33.glb"
+ },
+ {
+  "name": "Suv luxury",
+  "category": "Car",
+  "kg": 2500.0,
+  "path": "3d/car/suv-luxury.glb",
+  "thumbnail": "/catalog/34.webp",
+  "file": "/catalog/34.glb"
+ },
+ {
+  "name": "Suv",
+  "category": "Car",
+  "kg": 2100.0,
+  "path": "3d/car/suv.glb",
+  "thumbnail": "/catalog/35.webp",
+  "file": "/catalog/35.glb"
+ },
+ {
+  "name": "Taxi",
+  "category": "Car",
+  "kg": 1600.0,
+  "path": "3d/car/taxi.glb",
+  "thumbnail": "/catalog/36.webp",
+  "file": "/catalog/36.glb"
+ },
+ {
+  "name": "Tractor police",
+  "category": "Car",
+  "kg": 4500.0,
+  "path": "3d/car/tractor-police.glb",
+  "thumbnail": "/catalog/37.webp",
+  "file": "/catalog/37.glb"
+ },
+ {
+  "name": "Tractor shovel",
+  "category": "Car",
+  "kg": 5500.0,
+  "path": "3d/car/tractor-shovel.glb",
+  "thumbnail": "/catalog/38.webp",
+  "file": "/catalog/38.glb"
+ },
+ {
+  "name": "Tractor",
+  "category": "Car",
+  "kg": 4500.0,
+  "path": "3d/car/tractor.glb",
+  "thumbnail": "/catalog/39.webp",
+  "file": "/catalog/39.glb"
+ },
+ {
+  "name": "Truck flat",
+  "category": "Car",
+  "kg": 8000.0,
+  "path": "3d/car/truck-flat.glb",
+  "thumbnail": "/catalog/40.webp",
+  "file": "/catalog/40.glb"
+ },
+ {
+  "name": "Truck",
+  "category": "Car",
+  "kg": 8000.0,
+  "path": "3d/car/truck.glb",
+  "thumbnail": "/catalog/41.webp",
+  "file": "/catalog/41.glb"
+ },
+ {
+  "name": "Van",
+  "category": "Car",
+  "kg": 2500.0,
+  "path": "3d/car/van.glb",
+  "thumbnail": "/catalog/42.webp",
+  "file": "/catalog/42.glb"
+ },
+ {
+  "name": "Wheel dark",
+  "category": "Car",
+  "kg": 20.0,
+  "path": "3d/car/wheel-dark.glb",
+  "thumbnail": "/catalog/43.webp",
+  "file": "/catalog/43.glb"
+ },
+ {
+  "name": "Wheel default",
+  "category": "Car",
+  "kg": 20.0,
+  "path": "3d/car/wheel-default.glb",
+  "thumbnail": "/catalog/44.webp",
+  "file": "/catalog/44.glb"
+ },
+ {
+  "name": "Wheel racing",
+  "category": "Car",
+  "kg": 18.0,
+  "path": "3d/car/wheel-racing.glb",
+  "thumbnail": "/catalog/45.webp",
+  "file": "/catalog/45.glb"
+ },
+ {
+  "name": "Wheel tractor back",
+  "category": "Car",
+  "kg": 180.0,
+  "path": "3d/car/wheel-tractor-back.glb",
+  "thumbnail": "/catalog/46.webp",
+  "file": "/catalog/46.glb"
+ },
+ {
+  "name": "Wheel tractor dark back",
+  "category": "Car",
+  "kg": 180.0,
+  "path": "3d/car/wheel-tractor-dark-back.glb",
+  "thumbnail": "/catalog/47.webp",
+  "file": "/catalog/47.glb"
+ },
+ {
+  "name": "Wheel tractor dark front",
+  "category": "Car",
+  "kg": 50.0,
+  "path": "3d/car/wheel-tractor-dark-front.glb",
+  "thumbnail": "/catalog/48.webp",
+  "file": "/catalog/48.glb"
+ },
+ {
+  "name": "Wheel tractor front",
+  "category": "Car",
+  "kg": 50.0,
+  "path": "3d/car/wheel-tractor-front.glb",
+  "thumbnail": "/catalog/49.webp",
+  "file": "/catalog/49.glb"
+ },
+ {
+  "name": "Wheel truck",
+  "category": "Car",
+  "kg": 70.0,
+  "path": "3d/car/wheel-truck.glb",
+  "thumbnail": "/catalog/50.webp",
+  "file": "/catalog/50.glb"
+ },
+ {
+  "name": "Beaver",
+  "category": "Cube Pets",
+  "kg": 20.0,
+  "path": "3d/cube-pets/animal-beaver.glb",
+  "thumbnail": "/catalog/51.webp",
+  "file": "/catalog/51.glb"
+ },
+ {
+  "name": "Bee",
+  "category": "Cube Pets",
+  "kg": 0.0001,
+  "path": "3d/cube-pets/animal-bee.glb",
+  "thumbnail": "/catalog/52.webp",
+  "file": "/catalog/52.glb"
+ },
+ {
+  "name": "Bunny",
+  "category": "Cube Pets",
+  "kg": 2.0,
+  "path": "3d/cube-pets/animal-bunny.glb",
+  "thumbnail": "/catalog/53.webp",
+  "file": "/catalog/53.glb"
+ },
+ {
+  "name": "Cat",
+  "category": "Cube Pets",
+  "kg": 4.0,
+  "path": "3d/cube-pets/animal-cat.glb",
+  "thumbnail": "/catalog/54.webp",
+  "file": "/catalog/54.glb"
+ },
+ {
+  "name": "Caterpillar",
+  "category": "Cube Pets",
+  "kg": 0.003,
+  "path": "3d/cube-pets/animal-caterpillar.glb",
+  "thumbnail": "/catalog/55.webp",
+  "file": "/catalog/55.glb"
+ },
+ {
+  "name": "Chick",
+  "category": "Cube Pets",
+  "kg": 0.04,
+  "path": "3d/cube-pets/animal-chick.glb",
+  "thumbnail": "/catalog/56.webp",
+  "file": "/catalog/56.glb"
+ },
+ {
+  "name": "Cow",
+  "category": "Cube Pets",
+  "kg": 650.0,
+  "path": "3d/cube-pets/animal-cow.glb",
+  "thumbnail": "/catalog/57.webp",
+  "file": "/catalog/57.glb"
+ },
+ {
+  "name": "Crab",
+  "category": "Cube Pets",
+  "kg": 0.5,
+  "path": "3d/cube-pets/animal-crab.glb",
+  "thumbnail": "/catalog/58.webp",
+  "file": "/catalog/58.glb"
+ },
+ {
+  "name": "Deer",
+  "category": "Cube Pets",
+  "kg": 100.0,
+  "path": "3d/cube-pets/animal-deer.glb",
+  "thumbnail": "/catalog/59.webp",
+  "file": "/catalog/59.glb"
+ },
+ {
+  "name": "Dog",
+  "category": "Cube Pets",
+  "kg": 25.0,
+  "path": "3d/cube-pets/animal-dog.glb",
+  "thumbnail": "/catalog/60.webp",
+  "file": "/catalog/60.glb"
+ },
+ {
+  "name": "Elephant",
+  "category": "Cube Pets",
+  "kg": 5000.0,
+  "path": "3d/cube-pets/animal-elephant.glb",
+  "thumbnail": "/catalog/61.webp",
+  "file": "/catalog/61.glb"
+ },
+ {
+  "name": "Fish",
+  "category": "Cube Pets",
+  "kg": 1.0,
+  "path": "3d/cube-pets/animal-fish.glb",
+  "thumbnail": "/catalog/62.webp",
+  "file": "/catalog/62.glb"
+ },
+ {
+  "name": "Fox",
+  "category": "Cube Pets",
+  "kg": 6.0,
+  "path": "3d/cube-pets/animal-fox.glb",
+  "thumbnail": "/catalog/63.webp",
+  "file": "/catalog/63.glb"
+ },
+ {
+  "name": "Giraffe",
+  "category": "Cube Pets",
+  "kg": 1000.0,
+  "path": "3d/cube-pets/animal-giraffe.glb",
+  "thumbnail": "/catalog/64.webp",
+  "file": "/catalog/64.glb"
+ },
+ {
+  "name": "Hog",
+  "category": "Cube Pets",
+  "kg": 90.0,
+  "path": "3d/cube-pets/animal-hog.glb",
+  "thumbnail": "/catalog/65.webp",
+  "file": "/catalog/65.glb"
+ },
+ {
+  "name": "Koala",
+  "category": "Cube Pets",
+  "kg": 10.0,
+  "path": "3d/cube-pets/animal-koala.glb",
+  "thumbnail": "/catalog/66.webp",
+  "file": "/catalog/66.glb"
+ },
+ {
+  "name": "Lion",
+  "category": "Cube Pets",
+  "kg": 190.0,
+  "path": "3d/cube-pets/animal-lion.glb",
+  "thumbnail": "/catalog/67.webp",
+  "file": "/catalog/67.glb"
+ },
+ {
+  "name": "Monkey",
+  "category": "Cube Pets",
+  "kg": 8.0,
+  "path": "3d/cube-pets/animal-monkey.glb",
+  "thumbnail": "/catalog/68.webp",
+  "file": "/catalog/68.glb"
+ },
+ {
+  "name": "Panda",
+  "category": "Cube Pets",
+  "kg": 100.0,
+  "path": "3d/cube-pets/animal-panda.glb",
+  "thumbnail": "/catalog/69.webp",
+  "file": "/catalog/69.glb"
+ },
+ {
+  "name": "Parrot",
+  "category": "Cube Pets",
+  "kg": 1.0,
+  "path": "3d/cube-pets/animal-parrot.glb",
+  "thumbnail": "/catalog/70.webp",
+  "file": "/catalog/70.glb"
+ },
+ {
+  "name": "Pig",
+  "category": "Cube Pets",
+  "kg": 150.0,
+  "path": "3d/cube-pets/animal-pig.glb",
+  "thumbnail": "/catalog/71.webp",
+  "file": "/catalog/71.glb"
+ },
+ {
+  "name": "Polar",
+  "category": "Cube Pets",
+  "kg": 450.0,
+  "path": "3d/cube-pets/animal-polar.glb",
+  "thumbnail": "/catalog/72.webp",
+  "file": "/catalog/72.glb"
+ },
+ {
+  "name": "Tiger",
+  "category": "Cube Pets",
+  "kg": 220.0,
+  "path": "3d/cube-pets/animal-tiger.glb",
+  "thumbnail": "/catalog/73.webp",
+  "file": "/catalog/73.glb"
+ },
+ {
+  "name": "Arrow basic",
+  "category": "Factory",
+  "kg": 2.0,
+  "path": "3d/factory/arrow-basic.glb",
+  "thumbnail": "/catalog/74.webp",
+  "file": "/catalog/74.glb"
+ },
+ {
+  "name": "Arrow rounded",
+  "category": "Factory",
+  "kg": 2.0,
+  "path": "3d/factory/arrow-rounded.glb",
+  "thumbnail": "/catalog/75.webp",
+  "file": "/catalog/75.glb"
+ },
+ {
+  "name": "Box long",
+  "category": "Factory",
+  "kg": 20.0,
+  "path": "3d/factory/box-long.glb",
+  "thumbnail": "/catalog/76.webp",
+  "file": "/catalog/76.glb"
+ },
+ {
+  "name": "Box small",
+  "category": "Factory",
+  "kg": 5.0,
+  "path": "3d/factory/box-small.glb",
+  "thumbnail": "/catalog/77.webp",
+  "file": "/catalog/77.glb"
+ },
+ {
+  "name": "Catwalk junction",
+  "category": "Factory",
+  "kg": 250.0,
+  "path": "3d/factory/catwalk-junction.glb",
+  "thumbnail": "/catalog/78.webp",
+  "file": "/catalog/78.glb"
+ },
+ {
+  "name": "Catwalk stairs loop",
+  "category": "Factory",
+  "kg": 500.0,
+  "path": "3d/factory/catwalk-stairs-loop.glb",
+  "thumbnail": "/catalog/79.webp",
+  "file": "/catalog/79.glb"
+ },
+ {
+  "name": "Catwalk stairs",
+  "category": "Factory",
+  "kg": 250.0,
+  "path": "3d/factory/catwalk-stairs.glb",
+  "thumbnail": "/catalog/80.webp",
+  "file": "/catalog/80.glb"
+ },
+ {
+  "name": "Cog b",
+  "category": "Factory",
+  "kg": 15.0,
+  "path": "3d/factory/cog-b.glb",
+  "thumbnail": "/catalog/81.webp",
+  "file": "/catalog/81.glb"
+ },
+ {
+  "name": "Cog c",
+  "category": "Factory",
+  "kg": 20.0,
+  "path": "3d/factory/cog-c.glb",
+  "thumbnail": "/catalog/82.webp",
+  "file": "/catalog/82.glb"
+ },
+ {
+  "name": "Cog d",
+  "category": "Factory",
+  "kg": 30.0,
+  "path": "3d/factory/cog-d.glb",
+  "thumbnail": "/catalog/83.webp",
+  "file": "/catalog/83.glb"
+ },
+ {
+  "name": "Cog e",
+  "category": "Factory",
+  "kg": 40.0,
+  "path": "3d/factory/cog-e.glb",
+  "thumbnail": "/catalog/84.webp",
+  "file": "/catalog/84.glb"
+ },
+ {
+  "name": "Conveyor bars high",
+  "category": "Factory",
+  "kg": 250.0,
+  "path": "3d/factory/conveyor-bars-high.glb",
+  "thumbnail": "/catalog/85.webp",
+  "file": "/catalog/85.glb"
+ },
+ {
+  "name": "Conveyor bars sides",
+  "category": "Factory",
+  "kg": 220.0,
+  "path": "3d/factory/conveyor-bars-sides.glb",
+  "thumbnail": "/catalog/86.webp",
+  "file": "/catalog/86.glb"
+ },
+ {
+  "name": "Conveyor bars stripe",
+  "category": "Factory",
+  "kg": 220.0,
+  "path": "3d/factory/conveyor-bars-stripe.glb",
+  "thumbnail": "/catalog/87.webp",
+  "file": "/catalog/87.glb"
+ },
+ {
+  "name": "Conveyor cross",
+  "category": "Factory",
+  "kg": 400.0,
+  "path": "3d/factory/conveyor-cross.glb",
+  "thumbnail": "/catalog/88.webp",
+  "file": "/catalog/88.glb"
+ },
+ {
+  "name": "Conveyor junction t",
+  "category": "Factory",
+  "kg": 350.0,
+  "path": "3d/factory/conveyor-junction-t.glb",
+  "thumbnail": "/catalog/89.webp",
+  "file": "/catalog/89.glb"
+ },
+ {
+  "name": "Conveyor long part end",
+  "category": "Factory",
+  "kg": 180.0,
+  "path": "3d/factory/conveyor-long-part-end.glb",
+  "thumbnail": "/catalog/90.webp",
+  "file": "/catalog/90.glb"
+ },
+ {
+  "name": "Conveyor long part middle",
+  "category": "Factory",
+  "kg": 150.0,
+  "path": "3d/factory/conveyor-long-part-middle.glb",
+  "thumbnail": "/catalog/91.webp",
+  "file": "/catalog/91.glb"
+ },
+ {
+  "name": "Conveyor long sides part end",
+  "category": "Factory",
+  "kg": 200.0,
+  "path": "3d/factory/conveyor-long-sides-part-end.glb",
+  "thumbnail": "/catalog/92.webp",
+  "file": "/catalog/92.glb"
+ },
+ {
+  "name": "Conveyor long stripe sides",
+  "category": "Factory",
+  "kg": 450.0,
+  "path": "3d/factory/conveyor-long-stripe-sides.glb",
+  "thumbnail": "/catalog/93.webp",
+  "file": "/catalog/93.glb"
+ },
+ {
+  "name": "Conveyor long stripe",
+  "category": "Factory",
+  "kg": 400.0,
+  "path": "3d/factory/conveyor-long-stripe.glb",
+  "thumbnail": "/catalog/94.webp",
+  "file": "/catalog/94.glb"
+ },
+ {
+  "name": "Conveyor long",
+  "category": "Factory",
+  "kg": 400.0,
+  "path": "3d/factory/conveyor-long.glb",
+  "thumbnail": "/catalog/95.webp",
+  "file": "/catalog/95.glb"
+ },
+ {
+  "name": "Conveyor sides cross",
+  "category": "Factory",
+  "kg": 420.0,
+  "path": "3d/factory/conveyor-sides-cross.glb",
+  "thumbnail": "/catalog/96.webp",
+  "file": "/catalog/96.glb"
+ },
+ {
+  "name": "Conveyor sides",
+  "category": "Factory",
+  "kg": 220.0,
+  "path": "3d/factory/conveyor-sides.glb",
+  "thumbnail": "/catalog/97.webp",
+  "file": "/catalog/97.glb"
+ },
+ {
+  "name": "Conveyor stripe cross",
+  "category": "Factory",
+  "kg": 400.0,
+  "path": "3d/factory/conveyor-stripe-cross.glb",
+  "thumbnail": "/catalog/98.webp",
+  "file": "/catalog/98.glb"
+ },
+ {
+  "name": "Conveyor stripe part middle",
+  "category": "Factory",
+  "kg": 150.0,
+  "path": "3d/factory/conveyor-stripe-part-middle.glb",
+  "thumbnail": "/catalog/99.webp",
+  "file": "/catalog/99.glb"
+ },
+ {
+  "name": "Conveyor stripe sides cross",
+  "category": "Factory",
+  "kg": 420.0,
+  "path": "3d/factory/conveyor-stripe-sides-cross.glb",
+  "thumbnail": "/catalog/100.webp",
+  "file": "/catalog/100.glb"
+ },
+ {
+  "name": "Conveyor",
+  "category": "Factory",
+  "kg": 200.0,
+  "path": "3d/factory/conveyor.glb",
+  "thumbnail": "/catalog/101.webp",
+  "file": "/catalog/101.glb"
+ },
+ {
+  "name": "Crane lift",
+  "category": "Factory",
+  "kg": 500.0,
+  "path": "3d/factory/crane-lift.glb",
+  "thumbnail": "/catalog/102.webp",
+  "file": "/catalog/102.glb"
+ },
+ {
+  "name": "Crane",
+  "category": "Factory",
+  "kg": 5000.0,
+  "path": "3d/factory/crane.glb",
+  "thumbnail": "/catalog/103.webp",
+  "file": "/catalog/103.glb"
+ },
+ {
+  "name": "Door wide closed",
+  "category": "Factory",
+  "kg": 300.0,
+  "path": "3d/factory/door-wide-closed.glb",
+  "thumbnail": "/catalog/104.webp",
+  "file": "/catalog/104.glb"
+ },
+ {
+  "name": "Door",
+  "category": "Factory",
+  "kg": 150.0,
+  "path": "3d/factory/door.glb",
+  "thumbnail": "/catalog/105.webp",
+  "file": "/catalog/105.glb"
+ },
+ {
+  "name": "Hopper high square",
+  "category": "Factory",
+  "kg": 500.0,
+  "path": "3d/factory/hopper-high-square.glb",
+  "thumbnail": "/catalog/106.webp",
+  "file": "/catalog/106.glb"
+ },
+ {
+  "name": "Hopper round",
+  "category": "Factory",
+  "kg": 350.0,
+  "path": "3d/factory/hopper-round.glb",
+  "thumbnail": "/catalog/107.webp",
+  "file": "/catalog/107.glb"
+ },
+ {
+  "name": "Indicator special cross",
+  "category": "Factory",
+  "kg": 2.0,
+  "path": "3d/factory/indicator-special-cross.glb",
+  "thumbnail": "/catalog/108.webp",
+  "file": "/catalog/108.glb"
+ },
+ {
+  "name": "Lever single",
+  "category": "Factory",
+  "kg": 2.0,
+  "path": "3d/factory/lever-single.glb",
+  "thumbnail": "/catalog/109.webp",
+  "file": "/catalog/109.glb"
+ },
+ {
+  "name": "Machine connection hole",
+  "category": "Factory",
+  "kg": 200.0,
+  "path": "3d/factory/machine-connection-hole.glb",
+  "thumbnail": "/catalog/110.webp",
+  "file": "/catalog/110.glb"
+ },
+ {
+  "name": "Machine fortified",
+  "category": "Factory",
+  "kg": 1000.0,
+  "path": "3d/factory/machine-fortified.glb",
+  "thumbnail": "/catalog/111.webp",
+  "file": "/catalog/111.glb"
+ },
+ {
+  "name": "Machine window bar",
+  "category": "Factory",
+  "kg": 500.0,
+  "path": "3d/factory/machine-window-bar.glb",
+  "thumbnail": "/catalog/112.webp",
+  "file": "/catalog/112.glb"
+ },
+ {
+  "name": "Piston square",
+  "category": "Factory",
+  "kg": 150.0,
+  "path": "3d/factory/piston-square.glb",
+  "thumbnail": "/catalog/113.webp",
+  "file": "/catalog/113.glb"
+ },
+ {
+  "name": "Piston thin round",
+  "category": "Factory",
+  "kg": 30.0,
+  "path": "3d/factory/piston-thin-round.glb",
+  "thumbnail": "/catalog/114.webp",
+  "file": "/catalog/114.glb"
+ },
+ {
+  "name": "Piston thin square",
+  "category": "Factory",
+  "kg": 40.0,
+  "path": "3d/factory/piston-thin-square.glb",
+  "thumbnail": "/catalog/115.webp",
+  "file": "/catalog/115.glb"
+ },
+ {
+  "name": "Robot arm a",
+  "category": "Factory",
+  "kg": 500.0,
+  "path": "3d/factory/robot-arm-a.glb",
+  "thumbnail": "/catalog/116.webp",
+  "file": "/catalog/116.glb"
+ },
+ {
+  "name": "Robot arm b",
+  "category": "Factory",
+  "kg": 500.0,
+  "path": "3d/factory/robot-arm-b.glb",
+  "thumbnail": "/catalog/117.webp",
+  "file": "/catalog/117.glb"
+ },
+ {
+  "name": "Scanner high",
+  "category": "Factory",
+  "kg": 300.0,
+  "path": "3d/factory/scanner-high.glb",
+  "thumbnail": "/catalog/118.webp",
+  "file": "/catalog/118.glb"
+ },
+ {
+  "name": "Screen hanging small",
+  "category": "Factory",
+  "kg": 10.0,
+  "path": "3d/factory/screen-hanging-small.glb",
+  "thumbnail": "/catalog/119.webp",
+  "file": "/catalog/119.glb"
+ },
+ {
+  "name": "Screen panel flat",
+  "category": "Factory",
+  "kg": 15.0,
+  "path": "3d/factory/screen-panel-flat.glb",
+  "thumbnail": "/catalog/120.webp",
+  "file": "/catalog/120.glb"
+ },
+ {
+  "name": "Screen panel small",
+  "category": "Factory",
+  "kg": 15.0,
+  "path": "3d/factory/screen-panel-small.glb",
+  "thumbnail": "/catalog/121.webp",
+  "file": "/catalog/121.glb"
+ },
+ {
+  "name": "Screen panel wide",
+  "category": "Factory",
+  "kg": 30.0,
+  "path": "3d/factory/screen-panel-wide.glb",
+  "thumbnail": "/catalog/122.webp",
+  "file": "/catalog/122.glb"
+ },
+ {
+  "name": "Screen small",
+  "category": "Factory",
+  "kg": 10.0,
+  "path": "3d/factory/screen-small.glb",
+  "thumbnail": "/catalog/123.webp",
+  "file": "/catalog/123.glb"
+ },
+ {
+  "name": "Screen wide",
+  "category": "Factory",
+  "kg": 25.0,
+  "path": "3d/factory/screen-wide.glb",
+  "thumbnail": "/catalog/124.webp",
+  "file": "/catalog/124.glb"
+ },
+ {
+  "name": "Structure doorway wide",
+  "category": "Factory",
+  "kg": 500.0,
+  "path": "3d/factory/structure-doorway-wide.glb",
+  "thumbnail": "/catalog/125.webp",
+  "file": "/catalog/125.glb"
+ },
+ {
+  "name": "Structure medium",
+  "category": "Factory",
+  "kg": 500.0,
+  "path": "3d/factory/structure-medium.glb",
+  "thumbnail": "/catalog/126.webp",
+  "file": "/catalog/126.glb"
+ },
+ {
+  "name": "Structure window",
+  "category": "Factory",
+  "kg": 400.0,
+  "path": "3d/factory/structure-window.glb",
+  "thumbnail": "/catalog/127.webp",
+  "file": "/catalog/127.glb"
+ },
+ {
+  "name": "Structure yellow high",
+  "category": "Factory",
+  "kg": 600.0,
+  "path": "3d/factory/structure-yellow-high.glb",
+  "thumbnail": "/catalog/128.webp",
+  "file": "/catalog/128.glb"
+ },
+ {
+  "name": "Structure yellow medium",
+  "category": "Factory",
+  "kg": 400.0,
+  "path": "3d/factory/structure-yellow-medium.glb",
+  "thumbnail": "/catalog/129.webp",
+  "file": "/catalog/129.glb"
+ },
+ {
+  "name": "Top large",
+  "category": "Factory",
+  "kg": 150.0,
+  "path": "3d/factory/top-large.glb",
+  "thumbnail": "/catalog/130.webp",
+  "file": "/catalog/130.glb"
+ },
+ {
+  "name": "Top",
+  "category": "Factory",
+  "kg": 80.0,
+  "path": "3d/factory/top.glb",
+  "thumbnail": "/catalog/131.webp",
+  "file": "/catalog/131.glb"
+ },
+ {
+  "name": "Warning orange",
+  "category": "Factory",
+  "kg": 2.0,
+  "path": "3d/factory/warning-orange.glb",
+  "thumbnail": "/catalog/132.webp",
+  "file": "/catalog/132.glb"
+ },
+ {
+  "name": "Cart high",
+  "category": "Fantasy Town",
+  "kg": 200.0,
+  "path": "3d/fantasy-town/cart-high.glb",
+  "thumbnail": "/catalog/133.webp",
+  "file": "/catalog/133.glb"
+ },
+ {
+  "name": "Cart",
+  "category": "Fantasy Town",
+  "kg": 120.0,
+  "path": "3d/fantasy-town/cart.glb",
+  "thumbnail": "/catalog/134.webp",
+  "file": "/catalog/134.glb"
+ },
+ {
+  "name": "Chimney base",
+  "category": "Fantasy Town",
+  "kg": 500.0,
+  "path": "3d/fantasy-town/chimney-base.glb",
+  "thumbnail": "/catalog/135.webp",
+  "file": "/catalog/135.glb"
+ },
+ {
+  "name": "Fountain center",
+  "category": "Fantasy Town",
+  "kg": 1500.0,
+  "path": "3d/fantasy-town/fountain-center.glb",
+  "thumbnail": "/catalog/136.webp",
+  "file": "/catalog/136.glb"
+ },
+ {
+  "name": "Fountain round",
+  "category": "Fantasy Town",
+  "kg": 4000.0,
+  "path": "3d/fantasy-town/fountain-round.glb",
+  "thumbnail": "/catalog/137.webp",
+  "file": "/catalog/137.glb"
+ },
+ {
+  "name": "Hedge large",
+  "category": "Fantasy Town",
+  "kg": 150.0,
+  "path": "3d/fantasy-town/hedge-large.glb",
+  "thumbnail": "/catalog/138.webp",
+  "file": "/catalog/138.glb"
+ },
+ {
+  "name": "Pillar stone",
+  "category": "Fantasy Town",
+  "kg": 800.0,
+  "path": "3d/fantasy-town/pillar-stone.glb",
+  "thumbnail": "/catalog/139.webp",
+  "file": "/catalog/139.glb"
+ },
+ {
+  "name": "Pillar wood",
+  "category": "Fantasy Town",
+  "kg": 100.0,
+  "path": "3d/fantasy-town/pillar-wood.glb",
+  "thumbnail": "/catalog/140.webp",
+  "file": "/catalog/140.glb"
+ },
+ {
+  "name": "Planks",
+  "category": "Fantasy Town",
+  "kg": 30.0,
+  "path": "3d/fantasy-town/planks.glb",
+  "thumbnail": "/catalog/141.webp",
+  "file": "/catalog/141.glb"
+ },
+ {
+  "name": "Stairs stone",
+  "category": "Fantasy Town",
+  "kg": 1000.0,
+  "path": "3d/fantasy-town/stairs-stone.glb",
+  "thumbnail": "/catalog/142.webp",
+  "file": "/catalog/142.glb"
+ },
+ {
+  "name": "Stairs wide stone handrail",
+  "category": "Fantasy Town",
+  "kg": 2500.0,
+  "path": "3d/fantasy-town/stairs-wide-stone-handrail.glb",
+  "thumbnail": "/catalog/143.webp",
+  "file": "/catalog/143.glb"
+ },
+ {
+  "name": "Stairs wood",
+  "category": "Fantasy Town",
+  "kg": 150.0,
+  "path": "3d/fantasy-town/stairs-wood.glb",
+  "thumbnail": "/catalog/144.webp",
+  "file": "/catalog/144.glb"
+ },
+ {
+  "name": "Stall bench",
+  "category": "Fantasy Town",
+  "kg": 25.0,
+  "path": "3d/fantasy-town/stall-bench.glb",
+  "thumbnail": "/catalog/145.webp",
+  "file": "/catalog/145.glb"
+ },
+ {
+  "name": "Stall stool",
+  "category": "Fantasy Town",
+  "kg": 5.0,
+  "path": "3d/fantasy-town/stall-stool.glb",
+  "thumbnail": "/catalog/146.webp",
+  "file": "/catalog/146.glb"
+ },
+ {
+  "name": "Stall",
+  "category": "Fantasy Town",
+  "kg": 200.0,
+  "path": "3d/fantasy-town/stall.glb",
+  "thumbnail": "/catalog/147.webp",
+  "file": "/catalog/147.glb"
+ },
+ {
+  "name": "Tree crooked",
+  "category": "Fantasy Town",
+  "kg": 2000.0,
+  "path": "3d/fantasy-town/tree-crooked.glb",
+  "thumbnail": "/catalog/148.webp",
+  "file": "/catalog/148.glb"
+ },
+ {
+  "name": "Watermill wide",
+  "category": "Fantasy Town",
+  "kg": 12000.0,
+  "path": "3d/fantasy-town/watermill-wide.glb",
+  "thumbnail": "/catalog/149.webp",
+  "file": "/catalog/149.glb"
+ },
+ {
+  "name": "Watermill",
+  "category": "Fantasy Town",
+  "kg": 8000.0,
+  "path": "3d/fantasy-town/watermill.glb",
+  "thumbnail": "/catalog/150.webp",
+  "file": "/catalog/150.glb"
+ },
+ {
+  "name": "Wheel",
+  "category": "Fantasy Town",
+  "kg": 80.0,
+  "path": "3d/fantasy-town/wheel.glb",
+  "thumbnail": "/catalog/151.webp",
+  "file": "/catalog/151.glb"
+ },
+ {
+  "name": "Windmill",
+  "category": "Fantasy Town",
+  "kg": 15000.0,
+  "path": "3d/fantasy-town/windmill.glb",
+  "thumbnail": "/catalog/152.webp",
+  "file": "/catalog/152.glb"
+ },
+ {
+  "name": "Avocado half",
+  "category": "Food",
+  "kg": 0.1,
+  "path": "3d/food/advocado-half.glb",
+  "thumbnail": "/catalog/153.webp",
+  "file": "/catalog/153.glb"
+ },
+ {
+  "name": "Apple half",
+  "category": "Food",
+  "kg": 0.09,
+  "path": "3d/food/apple-half.glb",
+  "thumbnail": "/catalog/154.webp",
+  "file": "/catalog/154.glb"
+ },
+ {
+  "name": "Apple",
+  "category": "Food",
+  "kg": 0.18,
+  "path": "3d/food/apple.glb",
+  "thumbnail": "/catalog/155.webp",
+  "file": "/catalog/155.glb"
+ },
+ {
+  "name": "Avocado",
+  "category": "Food",
+  "kg": 0.2,
+  "path": "3d/food/avocado.glb",
+  "thumbnail": "/catalog/156.webp",
+  "file": "/catalog/156.glb"
+ },
+ {
+  "name": "Bacon raw",
+  "category": "Food",
+  "kg": 0.03,
+  "path": "3d/food/bacon-raw.glb",
+  "thumbnail": "/catalog/157.webp",
+  "file": "/catalog/157.glb"
+ },
+ {
+  "name": "Bacon",
+  "category": "Food",
+  "kg": 0.02,
+  "path": "3d/food/bacon.glb",
+  "thumbnail": "/catalog/158.webp",
+  "file": "/catalog/158.glb"
+ },
+ {
+  "name": "Bag flat",
+  "category": "Food",
+  "kg": 0.02,
+  "path": "3d/food/bag-flat.glb",
+  "thumbnail": "/catalog/159.webp",
+  "file": "/catalog/159.glb"
+ },
+ {
+  "name": "Bag",
+  "category": "Food",
+  "kg": 0.04,
+  "path": "3d/food/bag.glb",
+  "thumbnail": "/catalog/160.webp",
+  "file": "/catalog/160.glb"
+ },
+ {
+  "name": "Banana",
+  "category": "Food",
+  "kg": 0.12,
+  "path": "3d/food/banana.glb",
+  "thumbnail": "/catalog/161.webp",
+  "file": "/catalog/161.glb"
+ },
+ {
+  "name": "Barrel",
+  "category": "Food",
+  "kg": 100.0,
+  "path": "3d/food/barrel.glb",
+  "thumbnail": "/catalog/162.webp",
+  "file": "/catalog/162.glb"
+ },
+ {
+  "name": "Beet",
+  "category": "Food",
+  "kg": 0.15,
+  "path": "3d/food/beet.glb",
+  "thumbnail": "/catalog/163.webp",
+  "file": "/catalog/163.glb"
+ },
+ {
+  "name": "Bottle ketchup",
+  "category": "Food",
+  "kg": 0.6,
+  "path": "3d/food/bottle-ketchup.glb",
+  "thumbnail": "/catalog/164.webp",
+  "file": "/catalog/164.glb"
+ },
+ {
+  "name": "Bottle mustard",
+  "category": "Food",
+  "kg": 0.5,
+  "path": "3d/food/bottle-musterd.glb",
+  "thumbnail": "/catalog/165.webp",
+  "file": "/catalog/165.glb"
+ },
+ {
+  "name": "Bottle oil",
+  "category": "Food",
+  "kg": 0.9,
+  "path": "3d/food/bottle-oil.glb",
+  "thumbnail": "/catalog/166.webp",
+  "file": "/catalog/166.glb"
+ },
+ {
+  "name": "Bowl broth",
+  "category": "Food",
+  "kg": 0.7,
+  "path": "3d/food/bowl-broth.glb",
+  "thumbnail": "/catalog/167.webp",
+  "file": "/catalog/167.glb"
+ },
+ {
+  "name": "Bowl cereal",
+  "category": "Food",
+  "kg": 0.65,
+  "path": "3d/food/bowl-cereal.glb",
+  "thumbnail": "/catalog/168.webp",
+  "file": "/catalog/168.glb"
+ },
+ {
+  "name": "Bowl soup",
+  "category": "Food",
+  "kg": 0.7,
+  "path": "3d/food/bowl-soup.glb",
+  "thumbnail": "/catalog/169.webp",
+  "file": "/catalog/169.glb"
+ },
+ {
+  "name": "Bowl",
+  "category": "Food",
+  "kg": 0.4,
+  "path": "3d/food/bowl.glb",
+  "thumbnail": "/catalog/170.webp",
+  "file": "/catalog/170.glb"
+ },
+ {
+  "name": "Bread",
+  "category": "Food",
+  "kg": 0.5,
+  "path": "3d/food/bread.glb",
+  "thumbnail": "/catalog/171.webp",
+  "file": "/catalog/171.glb"
+ },
+ {
+  "name": "Broccoli",
+  "category": "Food",
+  "kg": 0.3,
+  "path": "3d/food/broccoli.glb",
+  "thumbnail": "/catalog/172.webp",
+  "file": "/catalog/172.glb"
+ },
+ {
+  "name": "Burger cheese double",
+  "category": "Food",
+  "kg": 0.35,
+  "path": "3d/food/burger-cheese-double.glb",
+  "thumbnail": "/catalog/173.webp",
+  "file": "/catalog/173.glb"
+ },
+ {
+  "name": "Burger cheese",
+  "category": "Food",
+  "kg": 0.25,
+  "path": "3d/food/burger-cheese.glb",
+  "thumbnail": "/catalog/174.webp",
+  "file": "/catalog/174.glb"
+ },
+ {
+  "name": "Burger double",
+  "category": "Food",
+  "kg": 0.32,
+  "path": "3d/food/burger-double.glb",
+  "thumbnail": "/catalog/175.webp",
+  "file": "/catalog/175.glb"
+ },
+ {
+  "name": "Burger",
+  "category": "Food",
+  "kg": 0.22,
+  "path": "3d/food/burger.glb",
+  "thumbnail": "/catalog/176.webp",
+  "file": "/catalog/176.glb"
+ },
+ {
+  "name": "Cabbage",
+  "category": "Food",
+  "kg": 1.0,
+  "path": "3d/food/cabbage.glb",
+  "thumbnail": "/catalog/177.webp",
+  "file": "/catalog/177.glb"
+ },
+ {
+  "name": "Cake birthday",
+  "category": "Food",
+  "kg": 2.0,
+  "path": "3d/food/cake-birthday.glb",
+  "thumbnail": "/catalog/178.webp",
+  "file": "/catalog/178.glb"
+ },
+ {
+  "name": "Cake slicer",
+  "category": "Food",
+  "kg": 0.15,
+  "path": "3d/food/cake-slicer.glb",
+  "thumbnail": "/catalog/179.webp",
+  "file": "/catalog/179.glb"
+ },
+ {
+  "name": "Cake",
+  "category": "Food",
+  "kg": 1.5,
+  "path": "3d/food/cake.glb",
+  "thumbnail": "/catalog/180.webp",
+  "file": "/catalog/180.glb"
+ },
+ {
+  "name": "Can open",
+  "category": "Food",
+  "kg": 0.05,
+  "path": "3d/food/can-open.glb",
+  "thumbnail": "/catalog/181.webp",
+  "file": "/catalog/181.glb"
+ },
+ {
+  "name": "Can small",
+  "category": "Food",
+  "kg": 0.2,
+  "path": "3d/food/can-small.glb",
+  "thumbnail": "/catalog/182.webp",
+  "file": "/catalog/182.glb"
+ },
+ {
+  "name": "Can",
+  "category": "Food",
+  "kg": 0.45,
+  "path": "3d/food/can.glb",
+  "thumbnail": "/catalog/183.webp",
+  "file": "/catalog/183.glb"
+ },
+ {
+  "name": "Candy bar wrapper",
+  "category": "Food",
+  "kg": 0.005,
+  "path": "3d/food/candy-bar-wrapper.glb",
+  "thumbnail": "/catalog/184.webp",
+  "file": "/catalog/184.glb"
+ },
+ {
+  "name": "Candy bar",
+  "category": "Food",
+  "kg": 0.06,
+  "path": "3d/food/candy-bar.glb",
+  "thumbnail": "/catalog/185.webp",
+  "file": "/catalog/185.glb"
+ },
+ {
+  "name": "Carrot",
+  "category": "Food",
+  "kg": 0.1,
+  "path": "3d/food/carrot.glb",
+  "thumbnail": "/catalog/186.webp",
+  "file": "/catalog/186.glb"
+ },
+ {
+  "name": "Carton small",
+  "category": "Food",
+  "kg": 0.25,
+  "path": "3d/food/carton-small.glb",
+  "thumbnail": "/catalog/187.webp",
+  "file": "/catalog/187.glb"
+ },
+ {
+  "name": "Carton",
+  "category": "Food",
+  "kg": 1.05,
+  "path": "3d/food/carton.glb",
+  "thumbnail": "/catalog/188.webp",
+  "file": "/catalog/188.glb"
+ },
+ {
+  "name": "Cauliflower",
+  "category": "Food",
+  "kg": 0.8,
+  "path": "3d/food/cauliflower.glb",
+  "thumbnail": "/catalog/189.webp",
+  "file": "/catalog/189.glb"
+ },
+ {
+  "name": "Celery stick",
+  "category": "Food",
+  "kg": 0.05,
+  "path": "3d/food/celery-stick.glb",
+  "thumbnail": "/catalog/190.webp",
+  "file": "/catalog/190.glb"
+ },
+ {
+  "name": "Cheese cut",
+  "category": "Food",
+  "kg": 0.2,
+  "path": "3d/food/cheese-cut.glb",
+  "thumbnail": "/catalog/191.webp",
+  "file": "/catalog/191.glb"
+ },
+ {
+  "name": "Cheese slicer",
+  "category": "Food",
+  "kg": 0.1,
+  "path": "3d/food/cheese-slicer.glb",
+  "thumbnail": "/catalog/192.webp",
+  "file": "/catalog/192.glb"
+ },
+ {
+  "name": "Cheese",
+  "category": "Food",
+  "kg": 0.5,
+  "path": "3d/food/cheese.glb",
+  "thumbnail": "/catalog/193.webp",
+  "file": "/catalog/193.glb"
+ },
+ {
+  "name": "Cherries",
+  "category": "Food",
+  "kg": 0.1,
+  "path": "3d/food/cherries.glb",
+  "thumbnail": "/catalog/194.webp",
+  "file": "/catalog/194.glb"
+ },
+ {
+  "name": "Chinese",
+  "category": "Food",
+  "kg": 0.5,
+  "path": "3d/food/chinese.glb",
+  "thumbnail": "/catalog/195.webp",
+  "file": "/catalog/195.glb"
+ },
+ {
+  "name": "Chocolate wrapper",
+  "category": "Food",
+  "kg": 0.005,
+  "path": "3d/food/chocolate-wrapper.glb",
+  "thumbnail": "/catalog/196.webp",
+  "file": "/catalog/196.glb"
+ },
+ {
+  "name": "Chocolate",
+  "category": "Food",
+  "kg": 0.1,
+  "path": "3d/food/chocolate.glb",
+  "thumbnail": "/catalog/197.webp",
+  "file": "/catalog/197.glb"
+ },
+ {
+  "name": "Chopstic decorative",
+  "category": "Food",
+  "kg": 0.04,
+  "path": "3d/food/chopstic-decorative.glb",
+  "thumbnail": "/catalog/198.webp",
+  "file": "/catalog/198.glb"
+ },
+ {
+  "name": "Chopstick",
+  "category": "Food",
+  "kg": 0.03,
+  "path": "3d/food/chopstick.glb",
+  "thumbnail": "/catalog/199.webp",
+  "file": "/catalog/199.glb"
+ },
+ {
+  "name": "Cocktail",
+  "category": "Food",
+  "kg": 0.3,
+  "path": "3d/food/cocktail.glb",
+  "thumbnail": "/catalog/200.webp",
+  "file": "/catalog/200.glb"
+ },
+ {
+  "name": "Coconut half",
+  "category": "Food",
+  "kg": 0.7,
+  "path": "3d/food/coconut-half.glb",
+  "thumbnail": "/catalog/201.webp",
+  "file": "/catalog/201.glb"
+ },
+ {
+  "name": "Coconut",
+  "category": "Food",
+  "kg": 1.4,
+  "path": "3d/food/coconut.glb",
+  "thumbnail": "/catalog/202.webp",
+  "file": "/catalog/202.glb"
+ },
+ {
+  "name": "Cookie chocolate",
+  "category": "Food",
+  "kg": 0.025,
+  "path": "3d/food/cookie-chocolate.glb",
+  "thumbnail": "/catalog/203.webp",
+  "file": "/catalog/203.glb"
+ },
+ {
+  "name": "Cookie",
+  "category": "Food",
+  "kg": 0.025,
+  "path": "3d/food/cookie.glb",
+  "thumbnail": "/catalog/204.webp",
+  "file": "/catalog/204.glb"
+ },
+ {
+  "name": "Cooking fork",
+  "category": "Food",
+  "kg": 0.15,
+  "path": "3d/food/cooking-fork.glb",
+  "thumbnail": "/catalog/205.webp",
+  "file": "/catalog/205.glb"
+ },
+ {
+  "name": "Cooking knife chopping",
+  "category": "Food",
+  "kg": 0.3,
+  "path": "3d/food/cooking-knife-chopping.glb",
+  "thumbnail": "/catalog/206.webp",
+  "file": "/catalog/206.glb"
+ },
+ {
+  "name": "Cooking knife",
+  "category": "Food",
+  "kg": 0.2,
+  "path": "3d/food/cooking-knife.glb",
+  "thumbnail": "/catalog/207.webp",
+  "file": "/catalog/207.glb"
+ },
+ {
+  "name": "Cooking spatula",
+  "category": "Food",
+  "kg": 0.15,
+  "path": "3d/food/cooking-spatula.glb",
+  "thumbnail": "/catalog/208.webp",
+  "file": "/catalog/208.glb"
+ },
+ {
+  "name": "Cooking spoon",
+  "category": "Food",
+  "kg": 0.15,
+  "path": "3d/food/cooking-spoon.glb",
+  "thumbnail": "/catalog/209.webp",
+  "file": "/catalog/209.glb"
+ },
+ {
+  "name": "Corn dog",
+  "category": "Food",
+  "kg": 0.12,
+  "path": "3d/food/corn-dog.glb",
+  "thumbnail": "/catalog/210.webp",
+  "file": "/catalog/210.glb"
+ },
+ {
+  "name": "Corn",
+  "category": "Food",
+  "kg": 0.25,
+  "path": "3d/food/corn.glb",
+  "thumbnail": "/catalog/211.webp",
+  "file": "/catalog/211.glb"
+ },
+ {
+  "name": "Croissant",
+  "category": "Food",
+  "kg": 0.07,
+  "path": "3d/food/croissant.glb",
+  "thumbnail": "/catalog/212.webp",
+  "file": "/catalog/212.glb"
+ },
+ {
+  "name": "Cup coffee",
+  "category": "Food",
+  "kg": 0.35,
+  "path": "3d/food/cup-coffee.glb",
+  "thumbnail": "/catalog/213.webp",
+  "file": "/catalog/213.glb"
+ },
+ {
+  "name": "Cup saucer",
+  "category": "Food",
+  "kg": 0.2,
+  "path": "3d/food/cup-saucer.glb",
+  "thumbnail": "/catalog/214.webp",
+  "file": "/catalog/214.glb"
+ },
+ {
+  "name": "Cup tea",
+  "category": "Food",
+  "kg": 0.35,
+  "path": "3d/food/cup-tea.glb",
+  "thumbnail": "/catalog/215.webp",
+  "file": "/catalog/215.glb"
+ },
+ {
+  "name": "Cup",
+  "category": "Food",
+  "kg": 0.25,
+  "path": "3d/food/cup.glb",
+  "thumbnail": "/catalog/216.webp",
+  "file": "/catalog/216.glb"
+ },
+ {
+  "name": "Cupcake",
+  "category": "Food",
+  "kg": 0.1,
+  "path": "3d/food/cupcake.glb",
+  "thumbnail": "/catalog/217.webp",
+  "file": "/catalog/217.glb"
+ },
+ {
+  "name": "Cutting board japanese",
+  "category": "Food",
+  "kg": 0.8,
+  "path": "3d/food/cutting-board-japanese.glb",
+  "thumbnail": "/catalog/218.webp",
+  "file": "/catalog/218.glb"
+ },
+ {
+  "name": "Cutting board round",
+  "category": "Food",
+  "kg": 0.8,
+  "path": "3d/food/cutting-board-round.glb",
+  "thumbnail": "/catalog/219.webp",
+  "file": "/catalog/219.glb"
+ },
+ {
+  "name": "Cutting board",
+  "category": "Food",
+  "kg": 1.0,
+  "path": "3d/food/cutting-board.glb",
+  "thumbnail": "/catalog/220.webp",
+  "file": "/catalog/220.glb"
+ },
+ {
+  "name": "Dim sum",
+  "category": "Food",
+  "kg": 0.04,
+  "path": "3d/food/dim-sum.glb",
+  "thumbnail": "/catalog/221.webp",
+  "file": "/catalog/221.glb"
+ },
+ {
+  "name": "Donut chocolate",
+  "category": "Food",
+  "kg": 0.07,
+  "path": "3d/food/donut-chocolate.glb",
+  "thumbnail": "/catalog/222.webp",
+  "file": "/catalog/222.glb"
+ },
+ {
+  "name": "Donut sprinkles",
+  "category": "Food",
+  "kg": 0.07,
+  "path": "3d/food/donut-sprinkles.glb",
+  "thumbnail": "/catalog/223.webp",
+  "file": "/catalog/223.glb"
+ },
+ {
+  "name": "Donut",
+  "category": "Food",
+  "kg": 0.07,
+  "path": "3d/food/donut.glb",
+  "thumbnail": "/catalog/224.webp",
+  "file": "/catalog/224.glb"
+ },
+ {
+  "name": "Egg cooked",
+  "category": "Food",
+  "kg": 0.05,
+  "path": "3d/food/egg-cooked.glb",
+  "thumbnail": "/catalog/225.webp",
+  "file": "/catalog/225.glb"
+ },
+ {
+  "name": "Egg cup",
+  "category": "Food",
+  "kg": 0.1,
+  "path": "3d/food/egg-cup.glb",
+  "thumbnail": "/catalog/226.webp",
+  "file": "/catalog/226.glb"
+ },
+ {
+  "name": "Egg half",
+  "category": "Food",
+  "kg": 0.03,
+  "path": "3d/food/egg-half.glb",
+  "thumbnail": "/catalog/227.webp",
+  "file": "/catalog/227.glb"
+ },
+ {
+  "name": "Egg",
+  "category": "Food",
+  "kg": 0.06,
+  "path": "3d/food/egg.glb",
+  "thumbnail": "/catalog/228.webp",
+  "file": "/catalog/228.glb"
+ },
+ {
+  "name": "Eggplant",
+  "category": "Food",
+  "kg": 0.3,
+  "path": "3d/food/eggplant.glb",
+  "thumbnail": "/catalog/229.webp",
+  "file": "/catalog/229.glb"
+ },
+ {
+  "name": "Fish bones",
+  "category": "Food",
+  "kg": 0.05,
+  "path": "3d/food/fish-bones.glb",
+  "thumbnail": "/catalog/230.webp",
+  "file": "/catalog/230.glb"
+ },
+ {
+  "name": "Fish",
+  "category": "Food",
+  "kg": 0.6,
+  "path": "3d/food/fish.glb",
+  "thumbnail": "/catalog/231.webp",
+  "file": "/catalog/231.glb"
+ },
+ {
+  "name": "Frappe",
+  "category": "Food",
+  "kg": 0.45,
+  "path": "3d/food/frappe.glb",
+  "thumbnail": "/catalog/232.webp",
+  "file": "/catalog/232.glb"
+ },
+ {
+  "name": "Fries empty",
+  "category": "Food",
+  "kg": 0.01,
+  "path": "3d/food/fries-empty.glb",
+  "thumbnail": "/catalog/233.webp",
+  "file": "/catalog/233.glb"
+ },
+ {
+  "name": "Fries",
+  "category": "Food",
+  "kg": 0.15,
+  "path": "3d/food/fries.glb",
+  "thumbnail": "/catalog/234.webp",
+  "file": "/catalog/234.glb"
+ },
+ {
+  "name": "Frikandel speciaal",
+  "category": "Food",
+  "kg": 0.2,
+  "path": "3d/food/frikandel-speciaal.glb",
+  "thumbnail": "/catalog/235.webp",
+  "file": "/catalog/235.glb"
+ },
+ {
+  "name": "Frying pan lid",
+  "category": "Food",
+  "kg": 1.0,
+  "path": "3d/food/frying-pan-lid.glb",
+  "thumbnail": "/catalog/236.webp",
+  "file": "/catalog/236.glb"
+ },
+ {
+  "name": "Frying pan",
+  "category": "Food",
+  "kg": 1.0,
+  "path": "3d/food/frying-pan.glb",
+  "thumbnail": "/catalog/237.webp",
+  "file": "/catalog/237.glb"
+ },
+ {
+  "name": "Ginger bread cutter",
+  "category": "Food",
+  "kg": 0.03,
+  "path": "3d/food/ginger-bread-cutter.glb",
+  "thumbnail": "/catalog/238.webp",
+  "file": "/catalog/238.glb"
+ },
+ {
+  "name": "Ginger bread",
+  "category": "Food",
+  "kg": 0.03,
+  "path": "3d/food/ginger-bread.glb",
+  "thumbnail": "/catalog/239.webp",
+  "file": "/catalog/239.glb"
+ },
+ {
+  "name": "Glass wine",
+  "category": "Food",
+  "kg": 0.2,
+  "path": "3d/food/glass-wine.glb",
+  "thumbnail": "/catalog/240.webp",
+  "file": "/catalog/240.glb"
+ },
+ {
+  "name": "Glass",
+  "category": "Food",
+  "kg": 0.2,
+  "path": "3d/food/glass.glb",
+  "thumbnail": "/catalog/241.webp",
+  "file": "/catalog/241.glb"
+ },
+ {
+  "name": "Grapes",
+  "category": "Food",
+  "kg": 0.3,
+  "path": "3d/food/grapes.glb",
+  "thumbnail": "/catalog/242.webp",
+  "file": "/catalog/242.glb"
+ },
+ {
+  "name": "Honey",
+  "category": "Food",
+  "kg": 0.5,
+  "path": "3d/food/honey.glb",
+  "thumbnail": "/catalog/243.webp",
+  "file": "/catalog/243.glb"
+ },
+ {
+  "name": "Hot dog raw",
+  "category": "Food",
+  "kg": 0.08,
+  "path": "3d/food/hot-dog-raw.glb",
+  "thumbnail": "/catalog/244.webp",
+  "file": "/catalog/244.glb"
+ },
+ {
+  "name": "Hot dog",
+  "category": "Food",
+  "kg": 0.2,
+  "path": "3d/food/hot-dog.glb",
+  "thumbnail": "/catalog/245.webp",
+  "file": "/catalog/245.glb"
+ },
+ {
+  "name": "Ice cream cne",
+  "category": "Food",
+  "kg": 0.1,
+  "path": "3d/food/ice-cream-cne.glb",
+  "thumbnail": "/catalog/246.webp",
+  "file": "/catalog/246.glb"
+ },
+ {
+  "name": "Ice cream cup",
+  "category": "Food",
+  "kg": 0.15,
+  "path": "3d/food/ice-cream-cup.glb",
+  "thumbnail": "/catalog/247.webp",
+  "file": "/catalog/247.glb"
+ },
+ {
+  "name": "Ice cream scoop chocolate",
+  "category": "Food",
+  "kg": 0.06,
+  "path": "3d/food/ice-cream-scoop-chocolate.glb",
+  "thumbnail": "/catalog/248.webp",
+  "file": "/catalog/248.glb"
+ },
+ {
+  "name": "Ice cream scoop mint",
+  "category": "Food",
+  "kg": 0.06,
+  "path": "3d/food/ice-cream-scoop-mint.glb",
+  "thumbnail": "/catalog/249.webp",
+  "file": "/catalog/249.glb"
+ },
+ {
+  "name": "Ice cream",
+  "category": "Food",
+  "kg": 0.12,
+  "path": "3d/food/ice-cream.glb",
+  "thumbnail": "/catalog/250.webp",
+  "file": "/catalog/250.glb"
+ },
+ {
+  "name": "Knife block",
+  "category": "Food",
+  "kg": 1.5,
+  "path": "3d/food/knife-block.glb",
+  "thumbnail": "/catalog/251.webp",
+  "file": "/catalog/251.glb"
+ },
+ {
+  "name": "Leek",
+  "category": "Food",
+  "kg": 0.25,
+  "path": "3d/food/leek.glb",
+  "thumbnail": "/catalog/252.webp",
+  "file": "/catalog/252.glb"
+ },
+ {
+  "name": "Lemon half",
+  "category": "Food",
+  "kg": 0.06,
+  "path": "3d/food/lemon-half.glb",
+  "thumbnail": "/catalog/253.webp",
+  "file": "/catalog/253.glb"
+ },
+ {
+  "name": "Lemon",
+  "category": "Food",
+  "kg": 0.12,
+  "path": "3d/food/lemon.glb",
+  "thumbnail": "/catalog/254.webp",
+  "file": "/catalog/254.glb"
+ },
+ {
+  "name": "Loaf baguette",
+  "category": "Food",
+  "kg": 0.25,
+  "path": "3d/food/loaf-baguette.glb",
+  "thumbnail": "/catalog/255.webp",
+  "file": "/catalog/255.glb"
+ },
+ {
+  "name": "Loaf round",
+  "category": "Food",
+  "kg": 0.6,
+  "path": "3d/food/loaf-round.glb",
+  "thumbnail": "/catalog/256.webp",
+  "file": "/catalog/256.glb"
+ },
+ {
+  "name": "Loaf",
+  "category": "Food",
+  "kg": 0.5,
+  "path": "3d/food/loaf.glb",
+  "thumbnail": "/catalog/257.webp",
+  "file": "/catalog/257.glb"
+ },
+ {
+  "name": "Lollypop",
+  "category": "Food",
+  "kg": 0.03,
+  "path": "3d/food/lollypop.glb",
+  "thumbnail": "/catalog/258.webp",
+  "file": "/catalog/258.glb"
+ },
+ {
+  "name": "Maki roe",
+  "category": "Food",
+  "kg": 0.03,
+  "path": "3d/food/maki-roe.glb",
+  "thumbnail": "/catalog/259.webp",
+  "file": "/catalog/259.glb"
+ },
+ {
+  "name": "Maki salmon",
+  "category": "Food",
+  "kg": 0.03,
+  "path": "3d/food/maki-salmon.glb",
+  "thumbnail": "/catalog/260.webp",
+  "file": "/catalog/260.glb"
+ },
+ {
+  "name": "Maki vegetable",
+  "category": "Food",
+  "kg": 0.03,
+  "path": "3d/food/maki-vegetable.glb",
+  "thumbnail": "/catalog/261.webp",
+  "file": "/catalog/261.glb"
+ },
+ {
+  "name": "Meat cooked",
+  "category": "Food",
+  "kg": 0.25,
+  "path": "3d/food/meat-cooked.glb",
+  "thumbnail": "/catalog/262.webp",
+  "file": "/catalog/262.glb"
+ },
+ {
+  "name": "Meat patty",
+  "category": "Food",
+  "kg": 0.12,
+  "path": "3d/food/meat-patty.glb",
+  "thumbnail": "/catalog/263.webp",
+  "file": "/catalog/263.glb"
+ },
+ {
+  "name": "Meat raw",
+  "category": "Food",
+  "kg": 0.3,
+  "path": "3d/food/meat-raw.glb",
+  "thumbnail": "/catalog/264.webp",
+  "file": "/catalog/264.glb"
+ },
+ {
+  "name": "Meat ribs",
+  "category": "Food",
+  "kg": 0.8,
+  "path": "3d/food/meat-ribs.glb",
+  "thumbnail": "/catalog/265.webp",
+  "file": "/catalog/265.glb"
+ },
+ {
+  "name": "Meat sausage",
+  "category": "Food",
+  "kg": 0.1,
+  "path": "3d/food/meat-sausage.glb",
+  "thumbnail": "/catalog/266.webp",
+  "file": "/catalog/266.glb"
+ },
+ {
+  "name": "Meat tenderizer",
+  "category": "Food",
+  "kg": 0.5,
+  "path": "3d/food/meat-tenderizer.glb",
+  "thumbnail": "/catalog/267.webp",
+  "file": "/catalog/267.glb"
+ },
+ {
+  "name": "Mincemeat pie",
+  "category": "Food",
+  "kg": 0.2,
+  "path": "3d/food/mincemeat-pie.glb",
+  "thumbnail": "/catalog/268.webp",
+  "file": "/catalog/268.glb"
+ },
+ {
+  "name": "Mortar pestle",
+  "category": "Food",
+  "kg": 1.5,
+  "path": "3d/food/mortar-pestle.glb",
+  "thumbnail": "/catalog/269.webp",
+  "file": "/catalog/269.glb"
+ },
+ {
+  "name": "Mortar",
+  "category": "Food",
+  "kg": 0.8,
+  "path": "3d/food/mortar.glb",
+  "thumbnail": "/catalog/270.webp",
+  "file": "/catalog/270.glb"
+ },
+ {
+  "name": "Muffin",
+  "category": "Food",
+  "kg": 0.1,
+  "path": "3d/food/muffin.glb",
+  "thumbnail": "/catalog/271.webp",
+  "file": "/catalog/271.glb"
+ },
+ {
+  "name": "Mug",
+  "category": "Food",
+  "kg": 0.35,
+  "path": "3d/food/mug.glb",
+  "thumbnail": "/catalog/272.webp",
+  "file": "/catalog/272.glb"
+ },
+ {
+  "name": "Mushroom half",
+  "category": "Food",
+  "kg": 0.01,
+  "path": "3d/food/mushroom-half.glb",
+  "thumbnail": "/catalog/273.webp",
+  "file": "/catalog/273.glb"
+ },
+ {
+  "name": "Mushroom",
+  "category": "Food",
+  "kg": 0.02,
+  "path": "3d/food/mushroom.glb",
+  "thumbnail": "/catalog/274.webp",
+  "file": "/catalog/274.glb"
+ },
+ {
+  "name": "Mussel open",
+  "category": "Food",
+  "kg": 0.03,
+  "path": "3d/food/mussel-open.glb",
+  "thumbnail": "/catalog/275.webp",
+  "file": "/catalog/275.glb"
+ },
+ {
+  "name": "Mussel",
+  "category": "Food",
+  "kg": 0.03,
+  "path": "3d/food/mussel.glb",
+  "thumbnail": "/catalog/276.webp",
+  "file": "/catalog/276.glb"
+ },
+ {
+  "name": "Onion half",
+  "category": "Food",
+  "kg": 0.08,
+  "path": "3d/food/onion-half.glb",
+  "thumbnail": "/catalog/277.webp",
+  "file": "/catalog/277.glb"
+ },
+ {
+  "name": "Onion",
+  "category": "Food",
+  "kg": 0.15,
+  "path": "3d/food/onion.glb",
+  "thumbnail": "/catalog/278.webp",
+  "file": "/catalog/278.glb"
+ },
+ {
+  "name": "Orange",
+  "category": "Food",
+  "kg": 0.18,
+  "path": "3d/food/orange.glb",
+  "thumbnail": "/catalog/279.webp",
+  "file": "/catalog/279.glb"
+ },
+ {
+  "name": "Pan stew",
+  "category": "Food",
+  "kg": 3.0,
+  "path": "3d/food/pan-stew.glb",
+  "thumbnail": "/catalog/280.webp",
+  "file": "/catalog/280.glb"
+ },
+ {
+  "name": "Pan",
+  "category": "Food",
+  "kg": 1.5,
+  "path": "3d/food/pan.glb",
+  "thumbnail": "/catalog/281.webp",
+  "file": "/catalog/281.glb"
+ },
+ {
+  "name": "Pancakes",
+  "category": "Food",
+  "kg": 0.3,
+  "path": "3d/food/pancakes.glb",
+  "thumbnail": "/catalog/282.webp",
+  "file": "/catalog/282.glb"
+ },
+ {
+  "name": "Paprika slice",
+  "category": "Food",
+  "kg": 0.02,
+  "path": "3d/food/paprika-slice.glb",
+  "thumbnail": "/catalog/283.webp",
+  "file": "/catalog/283.glb"
+ },
+ {
+  "name": "Paprika",
+  "category": "Food",
+  "kg": 0.15,
+  "path": "3d/food/paprika.glb",
+  "thumbnail": "/catalog/284.webp",
+  "file": "/catalog/284.glb"
+ },
+ {
+  "name": "Peanut butter",
+  "category": "Food",
+  "kg": 0.5,
+  "path": "3d/food/peanut-butter.glb",
+  "thumbnail": "/catalog/285.webp",
+  "file": "/catalog/285.glb"
+ },
+ {
+  "name": "Pear half",
+  "category": "Food",
+  "kg": 0.09,
+  "path": "3d/food/pear-half.glb",
+  "thumbnail": "/catalog/286.webp",
+  "file": "/catalog/286.glb"
+ },
+ {
+  "name": "Pear",
+  "category": "Food",
+  "kg": 0.18,
+  "path": "3d/food/pear.glb",
+  "thumbnail": "/catalog/287.webp",
+  "file": "/catalog/287.glb"
+ },
+ {
+  "name": "Pepper mill",
+  "category": "Food",
+  "kg": 0.2,
+  "path": "3d/food/pepper-mill.glb",
+  "thumbnail": "/catalog/288.webp",
+  "file": "/catalog/288.glb"
+ },
+ {
+  "name": "Pepper",
+  "category": "Food",
+  "kg": 0.05,
+  "path": "3d/food/pepper.glb",
+  "thumbnail": "/catalog/289.webp",
+  "file": "/catalog/289.glb"
+ },
+ {
+  "name": "Pie",
+  "category": "Food",
+  "kg": 1.0,
+  "path": "3d/food/pie.glb",
+  "thumbnail": "/catalog/290.webp",
+  "file": "/catalog/290.glb"
+ },
+ {
+  "name": "Pineapple",
+  "category": "Food",
+  "kg": 1.5,
+  "path": "3d/food/pineapple.glb",
+  "thumbnail": "/catalog/291.webp",
+  "file": "/catalog/291.glb"
+ },
+ {
+  "name": "Pizza box",
+  "category": "Food",
+  "kg": 0.1,
+  "path": "3d/food/pizza-box.glb",
+  "thumbnail": "/catalog/292.webp",
+  "file": "/catalog/292.glb"
+ },
+ {
+  "name": "Pizza cutter",
+  "category": "Food",
+  "kg": 0.15,
+  "path": "3d/food/pizza-cutter.glb",
+  "thumbnail": "/catalog/293.webp",
+  "file": "/catalog/293.glb"
+ },
+ {
+  "name": "Pizza",
+  "category": "Food",
+  "kg": 0.7,
+  "path": "3d/food/pizza.glb",
+  "thumbnail": "/catalog/294.webp",
+  "file": "/catalog/294.glb"
+ },
+ {
+  "name": "Plate broken",
+  "category": "Food",
+  "kg": 0.2,
+  "path": "3d/food/plate-broken.glb",
+  "thumbnail": "/catalog/295.webp",
+  "file": "/catalog/295.glb"
+ },
+ {
+  "name": "Plate deep",
+  "category": "Food",
+  "kg": 0.6,
+  "path": "3d/food/plate-deep.glb",
+  "thumbnail": "/catalog/296.webp",
+  "file": "/catalog/296.glb"
+ },
+ {
+  "name": "Plate dinner",
+  "category": "Food",
+  "kg": 0.7,
+  "path": "3d/food/plate-dinner.glb",
+  "thumbnail": "/catalog/297.webp",
+  "file": "/catalog/297.glb"
+ },
+ {
+  "name": "Plate rectangle",
+  "category": "Food",
+  "kg": 0.8,
+  "path": "3d/food/plate-rectangle.glb",
+  "thumbnail": "/catalog/298.webp",
+  "file": "/catalog/298.glb"
+ },
+ {
+  "name": "Plate sauerkraut",
+  "category": "Food",
+  "kg": 1.0,
+  "path": "3d/food/plate-sauerkraut.glb",
+  "thumbnail": "/catalog/299.webp",
+  "file": "/catalog/299.glb"
+ },
+ {
+  "name": "Plate",
+  "category": "Food",
+  "kg": 0.5,
+  "path": "3d/food/plate.glb",
+  "thumbnail": "/catalog/300.webp",
+  "file": "/catalog/300.glb"
+ },
+ {
+  "name": "Popsicle chocolate",
+  "category": "Food",
+  "kg": 0.08,
+  "path": "3d/food/popsicle-chocolate.glb",
+  "thumbnail": "/catalog/301.webp",
+  "file": "/catalog/301.glb"
+ },
+ {
+  "name": "Popsicle stick",
+  "category": "Food",
+  "kg": 0.005,
+  "path": "3d/food/popsicle-stick.glb",
+  "thumbnail": "/catalog/302.webp",
+  "file": "/catalog/302.glb"
+ },
+ {
+  "name": "Popsicle",
+  "category": "Food",
+  "kg": 0.08,
+  "path": "3d/food/popsicle.glb",
+  "thumbnail": "/catalog/303.webp",
+  "file": "/catalog/303.glb"
+ },
+ {
+  "name": "Pot lid",
+  "category": "Food",
+  "kg": 0.7,
+  "path": "3d/food/pot-lid.glb",
+  "thumbnail": "/catalog/304.webp",
+  "file": "/catalog/304.glb"
+ },
+ {
+  "name": "Pot stew lid",
+  "category": "Food",
+  "kg": 3.0,
+  "path": "3d/food/pot-stew-lid.glb",
+  "thumbnail": "/catalog/305.webp",
+  "file": "/catalog/305.glb"
+ },
+ {
+  "name": "Pot stew",
+  "category": "Food",
+  "kg": 2.5,
+  "path": "3d/food/pot-stew.glb",
+  "thumbnail": "/catalog/306.webp",
+  "file": "/catalog/306.glb"
+ },
+ {
+  "name": "Pot",
+  "category": "Food",
+  "kg": 2.0,
+  "path": "3d/food/pot.glb",
+  "thumbnail": "/catalog/307.webp",
+  "file": "/catalog/307.glb"
+ },
+ {
+  "name": "Pudding",
+  "category": "Food",
+  "kg": 0.15,
+  "path": "3d/food/pudding.glb",
+  "thumbnail": "/catalog/308.webp",
+  "file": "/catalog/308.glb"
+ },
+ {
+  "name": "Pumpkin basic",
+  "category": "Food",
+  "kg": 4.0,
+  "path": "3d/food/pumpkin-basic.glb",
+  "thumbnail": "/catalog/309.webp",
+  "file": "/catalog/309.glb"
+ },
+ {
+  "name": "Pumpkin",
+  "category": "Food",
+  "kg": 4.0,
+  "path": "3d/food/pumpkin.glb",
+  "thumbnail": "/catalog/310.webp",
+  "file": "/catalog/310.glb"
+ },
+ {
+  "name": "Radish",
+  "category": "Food",
+  "kg": 0.03,
+  "path": "3d/food/radish.glb",
+  "thumbnail": "/catalog/311.webp",
+  "file": "/catalog/311.glb"
+ },
+ {
+  "name": "Rice ball",
+  "category": "Food",
+  "kg": 0.1,
+  "path": "3d/food/rice-ball.glb",
+  "thumbnail": "/catalog/312.webp",
+  "file": "/catalog/312.glb"
+ },
+ {
+  "name": "Rolling pin",
+  "category": "Food",
+  "kg": 0.7,
+  "path": "3d/food/rollingPin.glb",
+  "thumbnail": "/catalog/313.webp",
+  "file": "/catalog/313.glb"
+ },
+ {
+  "name": "Salad",
+  "category": "Food",
+  "kg": 0.5,
+  "path": "3d/food/salad.glb",
+  "thumbnail": "/catalog/314.webp",
+  "file": "/catalog/314.glb"
+ },
+ {
+  "name": "Sandwich",
+  "category": "Food",
+  "kg": 0.2,
+  "path": "3d/food/sandwich.glb",
+  "thumbnail": "/catalog/315.webp",
+  "file": "/catalog/315.glb"
+ },
+ {
+  "name": "Sausage half",
+  "category": "Food",
+  "kg": 0.05,
+  "path": "3d/food/sausage-half.glb",
+  "thumbnail": "/catalog/316.webp",
+  "file": "/catalog/316.glb"
+ },
+ {
+  "name": "Sausage",
+  "category": "Food",
+  "kg": 0.1,
+  "path": "3d/food/sausage.glb",
+  "thumbnail": "/catalog/317.webp",
+  "file": "/catalog/317.glb"
+ },
+ {
+  "name": "Shaker pepper",
+  "category": "Food",
+  "kg": 0.15,
+  "path": "3d/food/shaker-pepper.glb",
+  "thumbnail": "/catalog/318.webp",
+  "file": "/catalog/318.glb"
+ },
+ {
+  "name": "Shaker salt",
+  "category": "Food",
+  "kg": 0.15,
+  "path": "3d/food/shaker-salt.glb",
+  "thumbnail": "/catalog/319.webp",
+  "file": "/catalog/319.glb"
+ },
+ {
+  "name": "Skewer vegetables",
+  "category": "Food",
+  "kg": 0.15,
+  "path": "3d/food/skewer-vegetables.glb",
+  "thumbnail": "/catalog/320.webp",
+  "file": "/catalog/320.glb"
+ },
+ {
+  "name": "Skewer",
+  "category": "Food",
+  "kg": 0.2,
+  "path": "3d/food/skewer.glb",
+  "thumbnail": "/catalog/321.webp",
+  "file": "/catalog/321.glb"
+ },
+ {
+  "name": "Soda bottle",
+  "category": "Food",
+  "kg": 2.1,
+  "path": "3d/food/soda-bottle.glb",
+  "thumbnail": "/catalog/322.webp",
+  "file": "/catalog/322.glb"
+ },
+ {
+  "name": "Soda can crushed",
+  "category": "Food",
+  "kg": 0.015,
+  "path": "3d/food/soda-can-crushed.glb",
+  "thumbnail": "/catalog/323.webp",
+  "file": "/catalog/323.glb"
+ },
+ {
+  "name": "Soda can",
+  "category": "Food",
+  "kg": 0.37,
+  "path": "3d/food/soda-can.glb",
+  "thumbnail": "/catalog/324.webp",
+  "file": "/catalog/324.glb"
+ },
+ {
+  "name": "Soda glass",
+  "category": "Food",
+  "kg": 0.4,
+  "path": "3d/food/soda-glass.glb",
+  "thumbnail": "/catalog/325.webp",
+  "file": "/catalog/325.glb"
+ },
+ {
+  "name": "Soda",
+  "category": "Food",
+  "kg": 0.5,
+  "path": "3d/food/soda.glb",
+  "thumbnail": "/catalog/326.webp",
+  "file": "/catalog/326.glb"
+ },
+ {
+  "name": "Soy",
+  "category": "Food",
+  "kg": 0.25,
+  "path": "3d/food/soy.glb",
+  "thumbnail": "/catalog/327.webp",
+  "file": "/catalog/327.glb"
+ },
+ {
+  "name": "Steamer",
+  "category": "Food",
+  "kg": 0.5,
+  "path": "3d/food/steamer.glb",
+  "thumbnail": "/catalog/328.webp",
+  "file": "/catalog/328.glb"
+ },
+ {
+  "name": "Strawberry",
+  "category": "Food",
+  "kg": 0.015,
+  "path": "3d/food/strawberry.glb",
+  "thumbnail": "/catalog/329.webp",
+  "file": "/catalog/329.glb"
+ },
+ {
+  "name": "Styrofoam dinner",
+  "category": "Food",
+  "kg": 0.4,
+  "path": "3d/food/styrofoam-dinner.glb",
+  "thumbnail": "/catalog/330.webp",
+  "file": "/catalog/330.glb"
+ },
+ {
+  "name": "Styrofoam",
+  "category": "Food",
+  "kg": 0.02,
+  "path": "3d/food/styrofoam.glb",
+  "thumbnail": "/catalog/331.webp",
+  "file": "/catalog/331.glb"
+ },
+ {
+  "name": "Sub",
+  "category": "Food",
+  "kg": 0.3,
+  "path": "3d/food/sub.glb",
+  "thumbnail": "/catalog/332.webp",
+  "file": "/catalog/332.glb"
+ },
+ {
+  "name": "Sundae",
+  "category": "Food",
+  "kg": 0.35,
+  "path": "3d/food/sundae.glb",
+  "thumbnail": "/catalog/333.webp",
+  "file": "/catalog/333.glb"
+ },
+ {
+  "name": "Sushi egg",
+  "category": "Food",
+  "kg": 0.04,
+  "path": "3d/food/sushi-egg.glb",
+  "thumbnail": "/catalog/334.webp",
+  "file": "/catalog/334.glb"
+ },
+ {
+  "name": "Sushi salmon",
+  "category": "Food",
+  "kg": 0.04,
+  "path": "3d/food/sushi-salmon.glb",
+  "thumbnail": "/catalog/335.webp",
+  "file": "/catalog/335.glb"
+ },
+ {
+  "name": "Taco",
+  "category": "Food",
+  "kg": 0.2,
+  "path": "3d/food/taco.glb",
+  "thumbnail": "/catalog/336.webp",
+  "file": "/catalog/336.glb"
+ },
+ {
+  "name": "Tajine lid",
+  "category": "Food",
+  "kg": 1.2,
+  "path": "3d/food/tajine-lid.glb",
+  "thumbnail": "/catalog/337.webp",
+  "file": "/catalog/337.glb"
+ },
+ {
+  "name": "Tajine",
+  "category": "Food",
+  "kg": 3,
+  "path": "3d/food/tajine.glb",
+  "thumbnail": "/catalog/338.webp",
+  "file": "/catalog/338.glb"
+ },
+ {
+  "name": "Tomato slice",
+  "category": "Food",
+  "kg": 0.02,
+  "path": "3d/food/tomato-slice.glb",
+  "thumbnail": "/catalog/339.webp",
+  "file": "/catalog/339.glb"
+ },
+ {
+  "name": "Tomato",
+  "category": "Food",
+  "kg": 0.15,
+  "path": "3d/food/tomato.glb",
+  "thumbnail": "/catalog/340.webp",
+  "file": "/catalog/340.glb"
+ },
+ {
+  "name": "Turkey",
+  "category": "Food",
+  "kg": 5,
+  "path": "3d/food/turkey.glb",
+  "thumbnail": "/catalog/341.webp",
+  "file": "/catalog/341.glb"
+ },
+ {
+  "name": "Utensil fork",
+  "category": "Food",
+  "kg": 0.04,
+  "path": "3d/food/utensil-fork.glb",
+  "thumbnail": "/catalog/342.webp",
+  "file": "/catalog/342.glb"
+ },
+ {
+  "name": "Utensil knife",
+  "category": "Food",
+  "kg": 0.07,
+  "path": "3d/food/utensil-knife.glb",
+  "thumbnail": "/catalog/343.webp",
+  "file": "/catalog/343.glb"
+ },
+ {
+  "name": "Utensil spoon",
+  "category": "Food",
+  "kg": 0.05,
+  "path": "3d/food/utensil-spoon.glb",
+  "thumbnail": "/catalog/344.webp",
+  "file": "/catalog/344.glb"
+ },
+ {
+  "name": "Waffle",
+  "category": "Food",
+  "kg": 0.1,
+  "path": "3d/food/waffle.glb",
+  "thumbnail": "/catalog/345.webp",
+  "file": "/catalog/345.glb"
+ },
+ {
+  "name": "Watermelon",
+  "category": "Food",
+  "kg": 5,
+  "path": "3d/food/watermelon.glb",
+  "thumbnail": "/catalog/346.webp",
+  "file": "/catalog/346.glb"
+ },
+ {
+  "name": "Whipped cream",
+  "category": "Food",
+  "kg": 0.05,
+  "path": "3d/food/whipped-cream.glb",
+  "thumbnail": "/catalog/347.webp",
+  "file": "/catalog/347.glb"
+ },
+ {
+  "name": "Whisk",
+  "category": "Food",
+  "kg": 0.12,
+  "path": "3d/food/whisk.glb",
+  "thumbnail": "/catalog/348.webp",
+  "file": "/catalog/348.glb"
+ },
+ {
+  "name": "Whole ham",
+  "category": "Food",
+  "kg": 7,
+  "path": "3d/food/whole-ham.glb",
+  "thumbnail": "/catalog/349.webp",
+  "file": "/catalog/349.glb"
+ },
+ {
+  "name": "Wholer ham",
+  "category": "Food",
+  "kg": 9,
+  "path": "3d/food/wholer-ham.glb",
+  "thumbnail": "/catalog/350.webp",
+  "file": "/catalog/350.glb"
+ },
+ {
+  "name": "Wine red",
+  "category": "Food",
+  "kg": 0.35,
+  "path": "3d/food/wine-red.glb",
+  "thumbnail": "/catalog/351.webp",
+  "file": "/catalog/351.glb"
+ },
+ {
+  "name": "Wine white",
+  "category": "Food",
+  "kg": 0.35,
+  "path": "3d/food/wine-white.glb",
+  "thumbnail": "/catalog/352.webp",
+  "file": "/catalog/352.glb"
+ },
+ {
+  "name": "Bathroom cabinet",
+  "category": "Furniture",
+  "kg": 25,
+  "path": "3d/furniture/bathroomCabinet.glb",
+  "thumbnail": "/catalog/353.webp",
+  "file": "/catalog/353.glb"
+ },
+ {
+  "name": "Bathroom cabinet drawer",
+  "category": "Furniture",
+  "kg": 4,
+  "path": "3d/furniture/bathroomCabinetDrawer.glb",
+  "thumbnail": "/catalog/354.webp",
+  "file": "/catalog/354.glb"
+ },
+ {
+  "name": "Bathroom mirror",
+  "category": "Furniture",
+  "kg": 6,
+  "path": "3d/furniture/bathroomMirror.glb",
+  "thumbnail": "/catalog/355.webp",
+  "file": "/catalog/355.glb"
+ },
+ {
+  "name": "Bathroom sink",
+  "category": "Furniture",
+  "kg": 15,
+  "path": "3d/furniture/bathroomSink.glb",
+  "thumbnail": "/catalog/356.webp",
+  "file": "/catalog/356.glb"
+ },
+ {
+  "name": "Bathroom sink square",
+  "category": "Furniture",
+  "kg": 18,
+  "path": "3d/furniture/bathroomSinkSquare.glb",
+  "thumbnail": "/catalog/357.webp",
+  "file": "/catalog/357.glb"
+ },
+ {
+  "name": "Bathtub",
+  "category": "Furniture",
+  "kg": 80,
+  "path": "3d/furniture/bathtub.glb",
+  "thumbnail": "/catalog/358.webp",
+  "file": "/catalog/358.glb"
+ },
+ {
+  "name": "Bear",
+  "category": "Furniture",
+  "kg": 0.7,
+  "path": "3d/furniture/bear.glb",
+  "thumbnail": "/catalog/359.webp",
+  "file": "/catalog/359.glb"
+ },
+ {
+  "name": "Bed bunk",
+  "category": "Furniture",
+  "kg": 75,
+  "path": "3d/furniture/bedBunk.glb",
+  "thumbnail": "/catalog/360.webp",
+  "file": "/catalog/360.glb"
+ },
+ {
+  "name": "Bed double",
+  "category": "Furniture",
+  "kg": 65,
+  "path": "3d/furniture/bedDouble.glb",
+  "thumbnail": "/catalog/361.webp",
+  "file": "/catalog/361.glb"
+ },
+ {
+  "name": "Bed single",
+  "category": "Furniture",
+  "kg": 35,
+  "path": "3d/furniture/bedSingle.glb",
+  "thumbnail": "/catalog/362.webp",
+  "file": "/catalog/362.glb"
+ },
+ {
+  "name": "Bench",
+  "category": "Furniture",
+  "kg": 18,
+  "path": "3d/furniture/bench.glb",
+  "thumbnail": "/catalog/363.webp",
+  "file": "/catalog/363.glb"
+ },
+ {
+  "name": "Bench cushion",
+  "category": "Furniture",
+  "kg": 3,
+  "path": "3d/furniture/benchCushion.glb",
+  "thumbnail": "/catalog/364.webp",
+  "file": "/catalog/364.glb"
+ },
+ {
+  "name": "Bench cushion low",
+  "category": "Furniture",
+  "kg": 2,
+  "path": "3d/furniture/benchCushionLow.glb",
+  "thumbnail": "/catalog/365.webp",
+  "file": "/catalog/365.glb"
+ },
+ {
+  "name": "Bookcase closed",
+  "category": "Furniture",
+  "kg": 45,
+  "path": "3d/furniture/bookcaseClosed.glb",
+  "thumbnail": "/catalog/366.webp",
+  "file": "/catalog/366.glb"
+ },
+ {
+  "name": "Bookcase closed doors",
+  "category": "Furniture",
+  "kg": 48,
+  "path": "3d/furniture/bookcaseClosedDoors.glb",
+  "thumbnail": "/catalog/367.webp",
+  "file": "/catalog/367.glb"
+ },
+ {
+  "name": "Bookcase closed wide",
+  "category": "Furniture",
+  "kg": 65,
+  "path": "3d/furniture/bookcaseClosedWide.glb",
+  "thumbnail": "/catalog/368.webp",
+  "file": "/catalog/368.glb"
+ },
+ {
+  "name": "Bookcase open",
+  "category": "Furniture",
+  "kg": 35,
+  "path": "3d/furniture/bookcaseOpen.glb",
+  "thumbnail": "/catalog/369.webp",
+  "file": "/catalog/369.glb"
+ },
+ {
+  "name": "Bookcase open low",
+  "category": "Furniture",
+  "kg": 20,
+  "path": "3d/furniture/bookcaseOpenLow.glb",
+  "thumbnail": "/catalog/370.webp",
+  "file": "/catalog/370.glb"
+ },
+ {
+  "name": "Books",
+  "category": "Furniture",
+  "kg": 4,
+  "path": "3d/furniture/books.glb",
+  "thumbnail": "/catalog/371.webp",
+  "file": "/catalog/371.glb"
+ },
+ {
+  "name": "Cabinet bed",
+  "category": "Furniture",
+  "kg": 15,
+  "path": "3d/furniture/cabinetBed.glb",
+  "thumbnail": "/catalog/372.webp",
+  "file": "/catalog/372.glb"
+ },
+ {
+  "name": "Cabinet bed drawer",
+  "category": "Furniture",
+  "kg": 3,
+  "path": "3d/furniture/cabinetBedDrawer.glb",
+  "thumbnail": "/catalog/373.webp",
+  "file": "/catalog/373.glb"
+ },
+ {
+  "name": "Cabinet bed drawer table",
+  "category": "Furniture",
+  "kg": 18,
+  "path": "3d/furniture/cabinetBedDrawerTable.glb",
+  "thumbnail": "/catalog/374.webp",
+  "file": "/catalog/374.glb"
+ },
+ {
+  "name": "Cabinet television",
+  "category": "Furniture",
+  "kg": 30,
+  "path": "3d/furniture/cabinetTelevision.glb",
+  "thumbnail": "/catalog/375.webp",
+  "file": "/catalog/375.glb"
+ },
+ {
+  "name": "Cabinet television doors",
+  "category": "Furniture",
+  "kg": 35,
+  "path": "3d/furniture/cabinetTelevisionDoors.glb",
+  "thumbnail": "/catalog/376.webp",
+  "file": "/catalog/376.glb"
+ },
+ {
+  "name": "Cardboard box closed",
+  "category": "Furniture",
+  "kg": 0.6,
+  "path": "3d/furniture/cardboardBoxClosed.glb",
+  "thumbnail": "/catalog/377.webp",
+  "file": "/catalog/377.glb"
+ },
+ {
+  "name": "Cardboard box open",
+  "category": "Furniture",
+  "kg": 0.6,
+  "path": "3d/furniture/cardboardBoxOpen.glb",
+  "thumbnail": "/catalog/378.webp",
+  "file": "/catalog/378.glb"
+ },
+ {
+  "name": "Ceiling fan",
+  "category": "Furniture",
+  "kg": 6,
+  "path": "3d/furniture/ceilingFan.glb",
+  "thumbnail": "/catalog/379.webp",
+  "file": "/catalog/379.glb"
+ },
+ {
+  "name": "Chair",
+  "category": "Furniture",
+  "kg": 6,
+  "path": "3d/furniture/chair.glb",
+  "thumbnail": "/catalog/380.webp",
+  "file": "/catalog/380.glb"
+ },
+ {
+  "name": "Chair cushion",
+  "category": "Furniture",
+  "kg": 7,
+  "path": "3d/furniture/chairCushion.glb",
+  "thumbnail": "/catalog/381.webp",
+  "file": "/catalog/381.glb"
+ },
+ {
+  "name": "Chair desk",
+  "category": "Furniture",
+  "kg": 12,
+  "path": "3d/furniture/chairDesk.glb",
+  "thumbnail": "/catalog/382.webp",
+  "file": "/catalog/382.glb"
+ },
+ {
+  "name": "Chair modern cushion",
+  "category": "Furniture",
+  "kg": 7,
+  "path": "3d/furniture/chairModernCushion.glb",
+  "thumbnail": "/catalog/383.webp",
+  "file": "/catalog/383.glb"
+ },
+ {
+  "name": "Chair modern frame cushion",
+  "category": "Furniture",
+  "kg": 7,
+  "path": "3d/furniture/chairModernFrameCushion.glb",
+  "thumbnail": "/catalog/384.webp",
+  "file": "/catalog/384.glb"
+ },
+ {
+  "name": "Chair rounded",
+  "category": "Furniture",
+  "kg": 6,
+  "path": "3d/furniture/chairRounded.glb",
+  "thumbnail": "/catalog/385.webp",
+  "file": "/catalog/385.glb"
+ },
+ {
+  "name": "Computer keyboard",
+  "category": "Furniture",
+  "kg": 0.7,
+  "path": "3d/furniture/computerKeyboard.glb",
+  "thumbnail": "/catalog/386.webp",
+  "file": "/catalog/386.glb"
+ },
+ {
+  "name": "Computer mouse",
+  "category": "Furniture",
+  "kg": 0.1,
+  "path": "3d/furniture/computerMouse.glb",
+  "thumbnail": "/catalog/387.webp",
+  "file": "/catalog/387.glb"
+ },
+ {
+  "name": "Computer screen",
+  "category": "Furniture",
+  "kg": 5,
+  "path": "3d/furniture/computerScreen.glb",
+  "thumbnail": "/catalog/388.webp",
+  "file": "/catalog/388.glb"
+ },
+ {
+  "name": "Desk",
+  "category": "Furniture",
+  "kg": 35,
+  "path": "3d/furniture/desk.glb",
+  "thumbnail": "/catalog/389.webp",
+  "file": "/catalog/389.glb"
+ },
+ {
+  "name": "Doorway",
+  "category": "Furniture",
+  "kg": 35,
+  "path": "3d/furniture/doorway.glb",
+  "thumbnail": "/catalog/390.webp",
+  "file": "/catalog/390.glb"
+ },
+ {
+  "name": "Doorway front",
+  "category": "Furniture",
+  "kg": 45,
+  "path": "3d/furniture/doorwayFront.glb",
+  "thumbnail": "/catalog/391.webp",
+  "file": "/catalog/391.glb"
+ },
+ {
+  "name": "Doorway open",
+  "category": "Furniture",
+  "kg": 25,
+  "path": "3d/furniture/doorwayOpen.glb",
+  "thumbnail": "/catalog/392.webp",
+  "file": "/catalog/392.glb"
+ },
+ {
+  "name": "Dryer",
+  "category": "Furniture",
+  "kg": 55,
+  "path": "3d/furniture/dryer.glb",
+  "thumbnail": "/catalog/393.webp",
+  "file": "/catalog/393.glb"
+ },
+ {
+  "name": "Hood large",
+  "category": "Furniture",
+  "kg": 18,
+  "path": "3d/furniture/hoodLarge.glb",
+  "thumbnail": "/catalog/394.webp",
+  "file": "/catalog/394.glb"
+ },
+ {
+  "name": "Hood modern",
+  "category": "Furniture",
+  "kg": 15,
+  "path": "3d/furniture/hoodModern.glb",
+  "thumbnail": "/catalog/395.webp",
+  "file": "/catalog/395.glb"
+ },
+ {
+  "name": "Kitchen bar",
+  "category": "Furniture",
+  "kg": 35,
+  "path": "3d/furniture/kitchenBar.glb",
+  "thumbnail": "/catalog/396.webp",
+  "file": "/catalog/396.glb"
+ },
+ {
+  "name": "Kitchen bar end",
+  "category": "Furniture",
+  "kg": 20,
+  "path": "3d/furniture/kitchenBarEnd.glb",
+  "thumbnail": "/catalog/397.webp",
+  "file": "/catalog/397.glb"
+ },
+ {
+  "name": "Kitchen blender",
+  "category": "Furniture",
+  "kg": 3,
+  "path": "3d/furniture/kitchenBlender.glb",
+  "thumbnail": "/catalog/398.webp",
+  "file": "/catalog/398.glb"
+ },
+ {
+  "name": "Kitchen cabinet",
+  "category": "Furniture",
+  "kg": 25,
+  "path": "3d/furniture/kitchenCabinet.glb",
+  "thumbnail": "/catalog/399.webp",
+  "file": "/catalog/399.glb"
+ },
+ {
+  "name": "Kitchen cabinet drawer",
+  "category": "Furniture",
+  "kg": 4,
+  "path": "3d/furniture/kitchenCabinetDrawer.glb",
+  "thumbnail": "/catalog/400.webp",
+  "file": "/catalog/400.glb"
+ },
+ {
+  "name": "Kitchen cabinet upper",
+  "category": "Furniture",
+  "kg": 15,
+  "path": "3d/furniture/kitchenCabinetUpper.glb",
+  "thumbnail": "/catalog/401.webp",
+  "file": "/catalog/401.glb"
+ },
+ {
+  "name": "Kitchen cabinet upper double",
+  "category": "Furniture",
+  "kg": 25,
+  "path": "3d/furniture/kitchenCabinetUpperDouble.glb",
+  "thumbnail": "/catalog/402.webp",
+  "file": "/catalog/402.glb"
+ },
+ {
+  "name": "Kitchen cabinet upper low",
+  "category": "Furniture",
+  "kg": 15,
+  "path": "3d/furniture/kitchenCabinetUpperLow.glb",
+  "thumbnail": "/catalog/403.webp",
+  "file": "/catalog/403.glb"
+ },
+ {
+  "name": "Kitchen coffee machine",
+  "category": "Furniture",
+  "kg": 4,
+  "path": "3d/furniture/kitchenCoffeeMachine.glb",
+  "thumbnail": "/catalog/404.webp",
+  "file": "/catalog/404.glb"
+ },
+ {
+  "name": "Kitchen fridge",
+  "category": "Furniture",
+  "kg": 75,
+  "path": "3d/furniture/kitchenFridge.glb",
+  "thumbnail": "/catalog/405.webp",
+  "file": "/catalog/405.glb"
+ },
+ {
+  "name": "Kitchen fridge built in",
+  "category": "Furniture",
+  "kg": 80,
+  "path": "3d/furniture/kitchenFridgeBuiltIn.glb",
+  "thumbnail": "/catalog/406.webp",
+  "file": "/catalog/406.glb"
+ },
+ {
+  "name": "Kitchen fridge large",
+  "category": "Furniture",
+  "kg": 110,
+  "path": "3d/furniture/kitchenFridgeLarge.glb",
+  "thumbnail": "/catalog/407.webp",
+  "file": "/catalog/407.glb"
+ },
+ {
+  "name": "Kitchen fridge small",
+  "category": "Furniture",
+  "kg": 30,
+  "path": "3d/furniture/kitchenFridgeSmall.glb",
+  "thumbnail": "/catalog/408.webp",
+  "file": "/catalog/408.glb"
+ },
+ {
+  "name": "Kitchen microwave",
+  "category": "Furniture",
+  "kg": 15,
+  "path": "3d/furniture/kitchenMicrowave.glb",
+  "thumbnail": "/catalog/409.webp",
+  "file": "/catalog/409.glb"
+ },
+ {
+  "name": "Kitchen sink",
+  "category": "Furniture",
+  "kg": 20,
+  "path": "3d/furniture/kitchenSink.glb",
+  "thumbnail": "/catalog/410.webp",
+  "file": "/catalog/410.glb"
+ },
+ {
+  "name": "Kitchen stove",
+  "category": "Furniture",
+  "kg": 50,
+  "path": "3d/furniture/kitchenStove.glb",
+  "thumbnail": "/catalog/411.webp",
+  "file": "/catalog/411.glb"
+ },
+ {
+  "name": "Kitchen stove electric",
+  "category": "Furniture",
+  "kg": 50,
+  "path": "3d/furniture/kitchenStoveElectric.glb",
+  "thumbnail": "/catalog/412.webp",
+  "file": "/catalog/412.glb"
+ },
+ {
+  "name": "Lamp round table",
+  "category": "Furniture",
+  "kg": 2,
+  "path": "3d/furniture/lampRoundTable.glb",
+  "thumbnail": "/catalog/413.webp",
+  "file": "/catalog/413.glb"
+ },
+ {
+  "name": "Lamp square ceiling",
+  "category": "Furniture",
+  "kg": 3,
+  "path": "3d/furniture/lampSquareCeiling.glb",
+  "thumbnail": "/catalog/414.webp",
+  "file": "/catalog/414.glb"
+ },
+ {
+  "name": "Lamp square table",
+  "category": "Furniture",
+  "kg": 2,
+  "path": "3d/furniture/lampSquareTable.glb",
+  "thumbnail": "/catalog/415.webp",
+  "file": "/catalog/415.glb"
+ },
+ {
+  "name": "Laptop",
+  "category": "Furniture",
+  "kg": 1.5,
+  "path": "3d/furniture/laptop.glb",
+  "thumbnail": "/catalog/416.webp",
+  "file": "/catalog/416.glb"
+ },
+ {
+  "name": "Lounge chair",
+  "category": "Furniture",
+  "kg": 25,
+  "path": "3d/furniture/loungeChair.glb",
+  "thumbnail": "/catalog/417.webp",
+  "file": "/catalog/417.glb"
+ },
+ {
+  "name": "Lounge chair relax",
+  "category": "Furniture",
+  "kg": 30,
+  "path": "3d/furniture/loungeChairRelax.glb",
+  "thumbnail": "/catalog/418.webp",
+  "file": "/catalog/418.glb"
+ },
+ {
+  "name": "Lounge design chair",
+  "category": "Furniture",
+  "kg": 22,
+  "path": "3d/furniture/loungeDesignChair.glb",
+  "thumbnail": "/catalog/419.webp",
+  "file": "/catalog/419.glb"
+ },
+ {
+  "name": "Lounge design sofa",
+  "category": "Furniture",
+  "kg": 60,
+  "path": "3d/furniture/loungeDesignSofa.glb",
+  "thumbnail": "/catalog/420.webp",
+  "file": "/catalog/420.glb"
+ },
+ {
+  "name": "Lounge sofa",
+  "category": "Furniture",
+  "kg": 60,
+  "path": "3d/furniture/loungeSofa.glb",
+  "thumbnail": "/catalog/421.webp",
+  "file": "/catalog/421.glb"
+ },
+ {
+  "name": "Lounge sofa long",
+  "category": "Furniture",
+  "kg": 80,
+  "path": "3d/furniture/loungeSofaLong.glb",
+  "thumbnail": "/catalog/422.webp",
+  "file": "/catalog/422.glb"
+ },
+ {
+  "name": "Lounge sofa ottoman",
+  "category": "Furniture",
+  "kg": 15,
+  "path": "3d/furniture/loungeSofaOttoman.glb",
+  "thumbnail": "/catalog/423.webp",
+  "file": "/catalog/423.glb"
+ },
+ {
+  "name": "Paneling",
+  "category": "Furniture",
+  "kg": 8,
+  "path": "3d/furniture/paneling.glb",
+  "thumbnail": "/catalog/424.webp",
+  "file": "/catalog/424.glb"
+ },
+ {
+  "name": "Pillow",
+  "category": "Furniture",
+  "kg": 0.5,
+  "path": "3d/furniture/pillow.glb",
+  "thumbnail": "/catalog/425.webp",
+  "file": "/catalog/425.glb"
+ },
+ {
+  "name": "Pillow blue",
+  "category": "Furniture",
+  "kg": 0.5,
+  "path": "3d/furniture/pillowBlue.glb",
+  "thumbnail": "/catalog/426.webp",
+  "file": "/catalog/426.glb"
+ },
+ {
+  "name": "Pillow blue long",
+  "category": "Furniture",
+  "kg": 0.8,
+  "path": "3d/furniture/pillowBlueLong.glb",
+  "thumbnail": "/catalog/427.webp",
+  "file": "/catalog/427.glb"
+ },
+ {
+  "name": "Pillow long",
+  "category": "Furniture",
+  "kg": 0.8,
+  "path": "3d/furniture/pillowLong.glb",
+  "thumbnail": "/catalog/428.webp",
+  "file": "/catalog/428.glb"
+ },
+ {
+  "name": "Plant small1",
+  "category": "Furniture",
+  "kg": 1,
+  "path": "3d/furniture/plantSmall1.glb",
+  "thumbnail": "/catalog/429.webp",
+  "file": "/catalog/429.glb"
+ },
+ {
+  "name": "Plant small2",
+  "category": "Furniture",
+  "kg": 1,
+  "path": "3d/furniture/plantSmall2.glb",
+  "thumbnail": "/catalog/430.webp",
+  "file": "/catalog/430.glb"
+ },
+ {
+  "name": "Plant small3",
+  "category": "Furniture",
+  "kg": 1,
+  "path": "3d/furniture/plantSmall3.glb",
+  "thumbnail": "/catalog/431.webp",
+  "file": "/catalog/431.glb"
+ },
+ {
+  "name": "Potted plant",
+  "category": "Furniture",
+  "kg": 10,
+  "path": "3d/furniture/pottedPlant.glb",
+  "thumbnail": "/catalog/432.webp",
+  "file": "/catalog/432.glb"
+ },
+ {
+  "name": "Radio",
+  "category": "Furniture",
+  "kg": 3,
+  "path": "3d/furniture/radio.glb",
+  "thumbnail": "/catalog/433.webp",
+  "file": "/catalog/433.glb"
+ },
+ {
+  "name": "Rug doormat",
+  "category": "Furniture",
+  "kg": 1,
+  "path": "3d/furniture/rugDoormat.glb",
+  "thumbnail": "/catalog/434.webp",
+  "file": "/catalog/434.glb"
+ },
+ {
+  "name": "Rug rectangle",
+  "category": "Furniture",
+  "kg": 8,
+  "path": "3d/furniture/rugRectangle.glb",
+  "thumbnail": "/catalog/435.webp",
+  "file": "/catalog/435.glb"
+ },
+ {
+  "name": "Rug round",
+  "category": "Furniture",
+  "kg": 6,
+  "path": "3d/furniture/rugRound.glb",
+  "thumbnail": "/catalog/436.webp",
+  "file": "/catalog/436.glb"
+ },
+ {
+  "name": "Rug rounded",
+  "category": "Furniture",
+  "kg": 7,
+  "path": "3d/furniture/rugRounded.glb",
+  "thumbnail": "/catalog/437.webp",
+  "file": "/catalog/437.glb"
+ },
+ {
+  "name": "Rug square",
+  "category": "Furniture",
+  "kg": 5,
+  "path": "3d/furniture/rugSquare.glb",
+  "thumbnail": "/catalog/438.webp",
+  "file": "/catalog/438.glb"
+ },
+ {
+  "name": "Shower",
+  "category": "Furniture",
+  "kg": 70,
+  "path": "3d/furniture/shower.glb",
+  "thumbnail": "/catalog/439.webp",
+  "file": "/catalog/439.glb"
+ },
+ {
+  "name": "Shower round",
+  "category": "Furniture",
+  "kg": 70,
+  "path": "3d/furniture/showerRound.glb",
+  "thumbnail": "/catalog/440.webp",
+  "file": "/catalog/440.glb"
+ },
+ {
+  "name": "Side table",
+  "category": "Furniture",
+  "kg": 10,
+  "path": "3d/furniture/sideTable.glb",
+  "thumbnail": "/catalog/441.webp",
+  "file": "/catalog/441.glb"
+ },
+ {
+  "name": "Side table drawers",
+  "category": "Furniture",
+  "kg": 15,
+  "path": "3d/furniture/sideTableDrawers.glb",
+  "thumbnail": "/catalog/442.webp",
+  "file": "/catalog/442.glb"
+ },
+ {
+  "name": "Speaker",
+  "category": "Furniture",
+  "kg": 12,
+  "path": "3d/furniture/speaker.glb",
+  "thumbnail": "/catalog/443.webp",
+  "file": "/catalog/443.glb"
+ },
+ {
+  "name": "Speaker small",
+  "category": "Furniture",
+  "kg": 3,
+  "path": "3d/furniture/speakerSmall.glb",
+  "thumbnail": "/catalog/444.webp",
+  "file": "/catalog/444.glb"
+ },
+ {
+  "name": "Stairs",
+  "category": "Furniture",
+  "kg": 150,
+  "path": "3d/furniture/stairs.glb",
+  "thumbnail": "/catalog/445.webp",
+  "file": "/catalog/445.glb"
+ },
+ {
+  "name": "Stairs open",
+  "category": "Furniture",
+  "kg": 100,
+  "path": "3d/furniture/stairsOpen.glb",
+  "thumbnail": "/catalog/446.webp",
+  "file": "/catalog/446.glb"
+ },
+ {
+  "name": "Stairs open single",
+  "category": "Furniture",
+  "kg": 25,
+  "path": "3d/furniture/stairsOpenSingle.glb",
+  "thumbnail": "/catalog/447.webp",
+  "file": "/catalog/447.glb"
+ },
+ {
+  "name": "Stool bar",
+  "category": "Furniture",
+  "kg": 6,
+  "path": "3d/furniture/stoolBar.glb",
+  "thumbnail": "/catalog/448.webp",
+  "file": "/catalog/448.glb"
+ },
+ {
+  "name": "Stool bar square",
+  "category": "Furniture",
+  "kg": 6,
+  "path": "3d/furniture/stoolBarSquare.glb",
+  "thumbnail": "/catalog/449.webp",
+  "file": "/catalog/449.glb"
+ },
+ {
+  "name": "Table",
+  "category": "Furniture",
+  "kg": 35,
+  "path": "3d/furniture/table.glb",
+  "thumbnail": "/catalog/450.webp",
+  "file": "/catalog/450.glb"
+ },
+ {
+  "name": "Table cloth",
+  "category": "Furniture",
+  "kg": 36,
+  "path": "3d/furniture/tableCloth.glb",
+  "thumbnail": "/catalog/451.webp",
+  "file": "/catalog/451.glb"
+ },
+ {
+  "name": "Table coffee",
+  "category": "Furniture",
+  "kg": 18,
+  "path": "3d/furniture/tableCoffee.glb",
+  "thumbnail": "/catalog/452.webp",
+  "file": "/catalog/452.glb"
+ },
+ {
+  "name": "Table coffee glass",
+  "category": "Furniture",
+  "kg": 25,
+  "path": "3d/furniture/tableCoffeeGlass.glb",
+  "thumbnail": "/catalog/453.webp",
+  "file": "/catalog/453.glb"
+ },
+ {
+  "name": "Table coffee glass square",
+  "category": "Furniture",
+  "kg": 20,
+  "path": "3d/furniture/tableCoffeeGlassSquare.glb",
+  "thumbnail": "/catalog/454.webp",
+  "file": "/catalog/454.glb"
+ },
+ {
+  "name": "Table coffee square",
+  "category": "Furniture",
+  "kg": 15,
+  "path": "3d/furniture/tableCoffeeSquare.glb",
+  "thumbnail": "/catalog/455.webp",
+  "file": "/catalog/455.glb"
+ },
+ {
+  "name": "Table cross",
+  "category": "Furniture",
+  "kg": 35,
+  "path": "3d/furniture/tableCross.glb",
+  "thumbnail": "/catalog/456.webp",
+  "file": "/catalog/456.glb"
+ },
+ {
+  "name": "Table cross cloth",
+  "category": "Furniture",
+  "kg": 36,
+  "path": "3d/furniture/tableCrossCloth.glb",
+  "thumbnail": "/catalog/457.webp",
+  "file": "/catalog/457.glb"
+ },
+ {
+  "name": "Table glass",
+  "category": "Furniture",
+  "kg": 30,
+  "path": "3d/furniture/tableGlass.glb",
+  "thumbnail": "/catalog/458.webp",
+  "file": "/catalog/458.glb"
+ },
+ {
+  "name": "Table round",
+  "category": "Furniture",
+  "kg": 30,
+  "path": "3d/furniture/tableRound.glb",
+  "thumbnail": "/catalog/459.webp",
+  "file": "/catalog/459.glb"
+ },
+ {
+  "name": "Television antenna",
+  "category": "Furniture",
+  "kg": 0.5,
+  "path": "3d/furniture/televisionAntenna.glb",
+  "thumbnail": "/catalog/460.webp",
+  "file": "/catalog/460.glb"
+ },
+ {
+  "name": "Television modern",
+  "category": "Furniture",
+  "kg": 12,
+  "path": "3d/furniture/televisionModern.glb",
+  "thumbnail": "/catalog/461.webp",
+  "file": "/catalog/461.glb"
+ },
+ {
+  "name": "Television vintage",
+  "category": "Furniture",
+  "kg": 25,
+  "path": "3d/furniture/televisionVintage.glb",
+  "thumbnail": "/catalog/462.webp",
+  "file": "/catalog/462.glb"
+ },
+ {
+  "name": "Toaster",
+  "category": "Furniture",
+  "kg": 2,
+  "path": "3d/furniture/toaster.glb",
+  "thumbnail": "/catalog/463.webp",
+  "file": "/catalog/463.glb"
+ },
+ {
+  "name": "Toilet",
+  "category": "Furniture",
+  "kg": 35,
+  "path": "3d/furniture/toilet.glb",
+  "thumbnail": "/catalog/464.webp",
+  "file": "/catalog/464.glb"
+ },
+ {
+  "name": "Toilet square",
+  "category": "Furniture",
+  "kg": 35,
+  "path": "3d/furniture/toiletSquare.glb",
+  "thumbnail": "/catalog/465.webp",
+  "file": "/catalog/465.glb"
+ },
+ {
+  "name": "Trashcan",
+  "category": "Furniture",
+  "kg": 2,
+  "path": "3d/furniture/trashcan.glb",
+  "thumbnail": "/catalog/466.webp",
+  "file": "/catalog/466.glb"
+ },
+ {
+  "name": "Washer",
+  "category": "Furniture",
+  "kg": 70,
+  "path": "3d/furniture/washer.glb",
+  "thumbnail": "/catalog/467.webp",
+  "file": "/catalog/467.glb"
+ },
+ {
+  "name": "Washer dryer stacked",
+  "category": "Furniture",
+  "kg": 130,
+  "path": "3d/furniture/washerDryerStacked.glb",
+  "thumbnail": "/catalog/468.webp",
+  "file": "/catalog/468.glb"
+ },
+ {
+  "name": "Altar wood",
+  "category": "Graveyard",
+  "kg": 20,
+  "path": "3d/graveyard/altar-wood.glb",
+  "thumbnail": "/catalog/469.webp",
+  "file": "/catalog/469.glb"
+ },
+ {
+  "name": "Candle",
+  "category": "Graveyard",
+  "kg": 0.15,
+  "path": "3d/graveyard/candle.glb",
+  "thumbnail": "/catalog/470.webp",
+  "file": "/catalog/470.glb"
+ },
+ {
+  "name": "Character ghost",
+  "category": "Graveyard",
+  "kg": 60,
+  "path": "3d/graveyard/character-ghost.glb",
+  "thumbnail": "/catalog/471.webp",
+  "file": "/catalog/471.glb"
+ },
+ {
+  "name": "Coffin",
+  "category": "Graveyard",
+  "kg": 60,
+  "path": "3d/graveyard/coffin.glb",
+  "thumbnail": "/catalog/472.webp",
+  "file": "/catalog/472.glb"
+ },
+ {
+  "name": "Cross column",
+  "category": "Graveyard",
+  "kg": 300,
+  "path": "3d/graveyard/cross-column.glb",
+  "thumbnail": "/catalog/473.webp",
+  "file": "/catalog/473.glb"
+ },
+ {
+  "name": "Cross wood",
+  "category": "Graveyard",
+  "kg": 25,
+  "path": "3d/graveyard/cross-wood.glb",
+  "thumbnail": "/catalog/474.webp",
+  "file": "/catalog/474.glb"
+ },
+ {
+  "name": "Crypt b",
+  "category": "Graveyard",
+  "kg": 6000,
+  "path": "3d/graveyard/crypt-b.glb",
+  "thumbnail": "/catalog/475.webp",
+  "file": "/catalog/475.glb"
+ },
+ {
+  "name": "Crypt door",
+  "category": "Graveyard",
+  "kg": 100,
+  "path": "3d/graveyard/crypt-door.glb",
+  "thumbnail": "/catalog/476.webp",
+  "file": "/catalog/476.glb"
+ },
+ {
+  "name": "Crypt large door",
+  "category": "Graveyard",
+  "kg": 180,
+  "path": "3d/graveyard/crypt-large-door.glb",
+  "thumbnail": "/catalog/477.webp",
+  "file": "/catalog/477.glb"
+ },
+ {
+  "name": "Crypt",
+  "category": "Graveyard",
+  "kg": 5000,
+  "path": "3d/graveyard/crypt.glb",
+  "thumbnail": "/catalog/478.webp",
+  "file": "/catalog/478.glb"
+ },
+ {
+  "name": "Detail bowl",
+  "category": "Graveyard",
+  "kg": 0.5,
+  "path": "3d/graveyard/detail-bowl.glb",
+  "thumbnail": "/catalog/479.webp",
+  "file": "/catalog/479.glb"
+ },
+ {
+  "name": "Detail plate",
+  "category": "Graveyard",
+  "kg": 0.4,
+  "path": "3d/graveyard/detail-plate.glb",
+  "thumbnail": "/catalog/480.webp",
+  "file": "/catalog/480.glb"
+ },
+ {
+  "name": "Fire basket",
+  "category": "Graveyard",
+  "kg": 20,
+  "path": "3d/graveyard/fire-basket.glb",
+  "thumbnail": "/catalog/481.webp",
+  "file": "/catalog/481.glb"
+ },
+ {
+  "name": "Grave border",
+  "category": "Graveyard",
+  "kg": 350,
+  "path": "3d/graveyard/grave-border.glb",
+  "thumbnail": "/catalog/482.webp",
+  "file": "/catalog/482.glb"
+ },
+ {
+  "name": "Grave",
+  "category": "Graveyard",
+  "kg": 500,
+  "path": "3d/graveyard/grave.glb",
+  "thumbnail": "/catalog/483.webp",
+  "file": "/catalog/483.glb"
+ },
+ {
+  "name": "Gravestone broken",
+  "category": "Graveyard",
+  "kg": 80,
+  "path": "3d/graveyard/gravestone-broken.glb",
+  "thumbnail": "/catalog/484.webp",
+  "file": "/catalog/484.glb"
+ },
+ {
+  "name": "Gravestone cross large",
+  "category": "Graveyard",
+  "kg": 350,
+  "path": "3d/graveyard/gravestone-cross-large.glb",
+  "thumbnail": "/catalog/485.webp",
+  "file": "/catalog/485.glb"
+ },
+ {
+  "name": "Gravestone round",
+  "category": "Graveyard",
+  "kg": 180,
+  "path": "3d/graveyard/gravestone-round.glb",
+  "thumbnail": "/catalog/486.webp",
+  "file": "/catalog/486.glb"
+ },
+ {
+  "name": "Hay bale bundled",
+  "category": "Graveyard",
+  "kg": 20,
+  "path": "3d/graveyard/hay-bale-bundled.glb",
+  "thumbnail": "/catalog/487.webp",
+  "file": "/catalog/487.glb"
+ },
+ {
+  "name": "Lantern candle",
+  "category": "Graveyard",
+  "kg": 2,
+  "path": "3d/graveyard/lantern-candle.glb",
+  "thumbnail": "/catalog/488.webp",
+  "file": "/catalog/488.glb"
+ },
+ {
+  "name": "Lightpost double",
+  "category": "Graveyard",
+  "kg": 70,
+  "path": "3d/graveyard/lightpost-double.glb",
+  "thumbnail": "/catalog/489.webp",
+  "file": "/catalog/489.glb"
+ },
+ {
+  "name": "Lightpost single",
+  "category": "Graveyard",
+  "kg": 45,
+  "path": "3d/graveyard/lightpost-single.glb",
+  "thumbnail": "/catalog/490.webp",
+  "file": "/catalog/490.glb"
+ },
+ {
+  "name": "Pillar large",
+  "category": "Graveyard",
+  "kg": 600,
+  "path": "3d/graveyard/pillar-large.glb",
+  "thumbnail": "/catalog/491.webp",
+  "file": "/catalog/491.glb"
+ },
+ {
+  "name": "Pillar square",
+  "category": "Graveyard",
+  "kg": 300,
+  "path": "3d/graveyard/pillar-square.glb",
+  "thumbnail": "/catalog/492.webp",
+  "file": "/catalog/492.glb"
+ },
+ {
+  "name": "Pine fall crooked",
+  "category": "Graveyard",
+  "kg": 500,
+  "path": "3d/graveyard/pine-fall-crooked.glb",
+  "thumbnail": "/catalog/493.webp",
+  "file": "/catalog/493.glb"
+ },
+ {
+  "name": "Pine",
+  "category": "Graveyard",
+  "kg": 800,
+  "path": "3d/graveyard/pine.glb",
+  "thumbnail": "/catalog/494.webp",
+  "file": "/catalog/494.glb"
+ },
+ {
+  "name": "Bench short",
+  "category": "Holiday",
+  "kg": 15,
+  "path": "3d/holiday/bench-short.glb",
+  "thumbnail": "/catalog/495.webp",
+  "file": "/catalog/495.glb"
+ },
+ {
+  "name": "Cabin door rotate",
+  "category": "Holiday",
+  "kg": 25,
+  "path": "3d/holiday/cabin-door-rotate.glb",
+  "thumbnail": "/catalog/496.webp",
+  "file": "/catalog/496.glb"
+ },
+ {
+  "name": "Cabin doorway left",
+  "category": "Holiday",
+  "kg": 35,
+  "path": "3d/holiday/cabin-doorway-left.glb",
+  "thumbnail": "/catalog/497.webp",
+  "file": "/catalog/497.glb"
+ },
+ {
+  "name": "Cabin window a",
+  "category": "Holiday",
+  "kg": 12,
+  "path": "3d/holiday/cabin-window-a.glb",
+  "thumbnail": "/catalog/498.webp",
+  "file": "/catalog/498.glb"
+ },
+ {
+  "name": "Cabin window b",
+  "category": "Holiday",
+  "kg": 12,
+  "path": "3d/holiday/cabin-window-b.glb",
+  "thumbnail": "/catalog/499.webp",
+  "file": "/catalog/499.glb"
+ },
+ {
+  "name": "Candy cane green",
+  "category": "Holiday",
+  "kg": 0.05,
+  "path": "3d/holiday/candy-cane-green.glb",
+  "thumbnail": "/catalog/500.webp",
+  "file": "/catalog/500.glb"
+ },
+ {
+  "name": "Candy cane red",
+  "category": "Holiday",
+  "kg": 0.05,
+  "path": "3d/holiday/candy-cane-red.glb",
+  "thumbnail": "/catalog/501.webp",
+  "file": "/catalog/501.glb"
+ },
+ {
+  "name": "Festivus pole",
+  "category": "Holiday",
+  "kg": 5,
+  "path": "3d/holiday/festivus-pole.glb",
+  "thumbnail": "/catalog/502.webp",
+  "file": "/catalog/502.glb"
+ },
+ {
+  "name": "Gingerbread woman",
+  "category": "Holiday",
+  "kg": 0.08,
+  "path": "3d/holiday/gingerbread-woman.glb",
+  "thumbnail": "/catalog/503.webp",
+  "file": "/catalog/503.glb"
+ },
+ {
+  "name": "Hanukkah dreidel",
+  "category": "Holiday",
+  "kg": 0.03,
+  "path": "3d/holiday/hanukkah-dreidel.glb",
+  "thumbnail": "/catalog/504.webp",
+  "file": "/catalog/504.glb"
+ },
+ {
+  "name": "Hanukkah menorah candles",
+  "category": "Holiday",
+  "kg": 1,
+  "path": "3d/holiday/hanukkah-menorah-candles.glb",
+  "thumbnail": "/catalog/505.webp",
+  "file": "/catalog/505.glb"
+ },
+ {
+  "name": "Hanukkah menorah",
+  "category": "Holiday",
+  "kg": 0.8,
+  "path": "3d/holiday/hanukkah-menorah.glb",
+  "thumbnail": "/catalog/506.webp",
+  "file": "/catalog/506.glb"
+ },
+ {
+  "name": "Kwanzaa kinara",
+  "category": "Holiday",
+  "kg": 1,
+  "path": "3d/holiday/kwanzaa-kinara.glb",
+  "thumbnail": "/catalog/507.webp",
+  "file": "/catalog/507.glb"
+ },
+ {
+  "name": "Lights colored",
+  "category": "Holiday",
+  "kg": 0.8,
+  "path": "3d/holiday/lights-colored.glb",
+  "thumbnail": "/catalog/508.webp",
+  "file": "/catalog/508.glb"
+ },
+ {
+  "name": "Nutcracker",
+  "category": "Holiday",
+  "kg": 2,
+  "path": "3d/holiday/nutcracker.glb",
+  "thumbnail": "/catalog/509.webp",
+  "file": "/catalog/509.glb"
+ },
+ {
+  "name": "Present a rectangle",
+  "category": "Holiday",
+  "kg": 1,
+  "path": "3d/holiday/present-a-rectangle.glb",
+  "thumbnail": "/catalog/510.webp",
+  "file": "/catalog/510.glb"
+ },
+ {
+  "name": "Present a round",
+  "category": "Holiday",
+  "kg": 1,
+  "path": "3d/holiday/present-a-round.glb",
+  "thumbnail": "/catalog/511.webp",
+  "file": "/catalog/511.glb"
+ },
+ {
+  "name": "Present b cube",
+  "category": "Holiday",
+  "kg": 1,
+  "path": "3d/holiday/present-b-cube.glb",
+  "thumbnail": "/catalog/512.webp",
+  "file": "/catalog/512.glb"
+ },
+ {
+  "name": "Present b rectangle",
+  "category": "Holiday",
+  "kg": 1,
+  "path": "3d/holiday/present-b-rectangle.glb",
+  "thumbnail": "/catalog/513.webp",
+  "file": "/catalog/513.glb"
+ },
+ {
+  "name": "Present b round",
+  "category": "Holiday",
+  "kg": 1,
+  "path": "3d/holiday/present-b-round.glb",
+  "thumbnail": "/catalog/514.webp",
+  "file": "/catalog/514.glb"
+ },
+ {
+  "name": "Reindeer",
+  "category": "Holiday",
+  "kg": 100,
+  "path": "3d/holiday/reindeer.glb",
+  "thumbnail": "/catalog/515.webp",
+  "file": "/catalog/515.glb"
+ },
+ {
+  "name": "Rocks medium",
+  "category": "Holiday",
+  "kg": 200,
+  "path": "3d/holiday/rocks-medium.glb",
+  "thumbnail": "/catalog/516.webp",
+  "file": "/catalog/516.glb"
+ },
+ {
+  "name": "Sled long",
+  "category": "Holiday",
+  "kg": 10,
+  "path": "3d/holiday/sled-long.glb",
+  "thumbnail": "/catalog/517.webp",
+  "file": "/catalog/517.glb"
+ },
+ {
+  "name": "Sled",
+  "category": "Holiday",
+  "kg": 6,
+  "path": "3d/holiday/sled.glb",
+  "thumbnail": "/catalog/518.webp",
+  "file": "/catalog/518.glb"
+ },
+ {
+  "name": "Snow flat",
+  "category": "Holiday",
+  "kg": 100,
+  "path": "3d/holiday/snow-flat.glb",
+  "thumbnail": "/catalog/519.webp",
+  "file": "/catalog/519.glb"
+ },
+ {
+  "name": "Snow pile",
+  "category": "Holiday",
+  "kg": 200,
+  "path": "3d/holiday/snow-pile.glb",
+  "thumbnail": "/catalog/520.webp",
+  "file": "/catalog/520.glb"
+ },
+ {
+  "name": "Snowflake c",
+  "category": "Holiday",
+  "kg": 0.02,
+  "path": "3d/holiday/snowflake-c.glb",
+  "thumbnail": "/catalog/521.webp",
+  "file": "/catalog/521.glb"
+ },
+ {
+  "name": "Snowman hat",
+  "category": "Holiday",
+  "kg": 0.2,
+  "path": "3d/holiday/snowman-hat.glb",
+  "thumbnail": "/catalog/522.webp",
+  "file": "/catalog/522.glb"
+ },
+ {
+  "name": "Train wagon flat short",
+  "category": "Holiday",
+  "kg": 1,
+  "path": "3d/holiday/train-wagon-flat-short.glb",
+  "thumbnail": "/catalog/523.webp",
+  "file": "/catalog/523.glb"
+ },
+ {
+  "name": "Train wagon logs",
+  "category": "Holiday",
+  "kg": 2,
+  "path": "3d/holiday/train-wagon-logs.glb",
+  "thumbnail": "/catalog/524.webp",
+  "file": "/catalog/524.glb"
+ },
+ {
+  "name": "Trainset rail bend",
+  "category": "Holiday",
+  "kg": 0.15,
+  "path": "3d/holiday/trainset-rail-bend.glb",
+  "thumbnail": "/catalog/525.webp",
+  "file": "/catalog/525.glb"
+ },
+ {
+  "name": "Tree decorated snow",
+  "category": "Holiday",
+  "kg": 30,
+  "path": "3d/holiday/tree-decorated-snow.glb",
+  "thumbnail": "/catalog/526.webp",
+  "file": "/catalog/526.glb"
+ },
+ {
+  "name": "Tree snow b",
+  "category": "Holiday",
+  "kg": 100,
+  "path": "3d/holiday/tree-snow-b.glb",
+  "thumbnail": "/catalog/527.webp",
+  "file": "/catalog/527.glb"
+ },
+ {
+  "name": "Tree snow c",
+  "category": "Holiday",
+  "kg": 150,
+  "path": "3d/holiday/tree-snow-c.glb",
+  "thumbnail": "/catalog/528.webp",
+  "file": "/catalog/528.glb"
+ },
+ {
+  "name": "Wreath decorated",
+  "category": "Holiday",
+  "kg": 0.6,
+  "path": "3d/holiday/wreath-decorated.glb",
+  "thumbnail": "/catalog/529.webp",
+  "file": "/catalog/529.glb"
+ },
+ {
+  "name": "Air hockey",
+  "category": "Mini Arcade",
+  "kg": 120,
+  "path": "3d/mini-arcade/air-hockey.glb",
+  "thumbnail": "/catalog/530.webp",
+  "file": "/catalog/530.glb"
+ },
+ {
+  "name": "Arcade machine",
+  "category": "Mini Arcade",
+  "kg": 120,
+  "path": "3d/mini-arcade/arcade-machine.glb",
+  "thumbnail": "/catalog/531.webp",
+  "file": "/catalog/531.glb"
+ },
+ {
+  "name": "Basketball game",
+  "category": "Mini Arcade",
+  "kg": 180,
+  "path": "3d/mini-arcade/basketball-game.glb",
+  "thumbnail": "/catalog/532.webp",
+  "file": "/catalog/532.glb"
+ },
+ {
+  "name": "Cash register",
+  "category": "Mini Arcade",
+  "kg": 8,
+  "path": "3d/mini-arcade/cash-register.glb",
+  "thumbnail": "/catalog/533.webp",
+  "file": "/catalog/533.glb"
+ },
+ {
+  "name": "Character employee",
+  "category": "Mini Arcade",
+  "kg": 70,
+  "path": "3d/mini-arcade/character-employee.glb",
+  "thumbnail": "/catalog/534.webp",
+  "file": "/catalog/534.glb"
+ },
+ {
+  "name": "Character gamer",
+  "category": "Mini Arcade",
+  "kg": 70,
+  "path": "3d/mini-arcade/character-gamer.glb",
+  "thumbnail": "/catalog/535.webp",
+  "file": "/catalog/535.glb"
+ },
+ {
+  "name": "Claw machine",
+  "category": "Mini Arcade",
+  "kg": 200,
+  "path": "3d/mini-arcade/claw-machine.glb",
+  "thumbnail": "/catalog/536.webp",
+  "file": "/catalog/536.glb"
+ },
+ {
+  "name": "Column",
+  "category": "Mini Arcade",
+  "kg": 400,
+  "path": "3d/mini-arcade/column.glb",
+  "thumbnail": "/catalog/537.webp",
+  "file": "/catalog/537.glb"
+ },
+ {
+  "name": "Dance machine",
+  "category": "Mini Arcade",
+  "kg": 250,
+  "path": "3d/mini-arcade/dance-machine.glb",
+  "thumbnail": "/catalog/538.webp",
+  "file": "/catalog/538.glb"
+ },
+ {
+  "name": "Gambling machine",
+  "category": "Mini Arcade",
+  "kg": 100,
+  "path": "3d/mini-arcade/gambling-machine.glb",
+  "thumbnail": "/catalog/539.webp",
+  "file": "/catalog/539.glb"
+ },
+ {
+  "name": "Pinball",
+  "category": "Mini Arcade",
+  "kg": 130,
+  "path": "3d/mini-arcade/pinball.glb",
+  "thumbnail": "/catalog/540.webp",
+  "file": "/catalog/540.glb"
+ },
+ {
+  "name": "Prize wheel",
+  "category": "Mini Arcade",
+  "kg": 30,
+  "path": "3d/mini-arcade/prize-wheel.glb",
+  "thumbnail": "/catalog/541.webp",
+  "file": "/catalog/541.glb"
+ },
+ {
+  "name": "Prizes",
+  "category": "Mini Arcade",
+  "kg": 2,
+  "path": "3d/mini-arcade/prizes.glb",
+  "thumbnail": "/catalog/542.webp",
+  "file": "/catalog/542.glb"
+ },
+ {
+  "name": "Ticket machine",
+  "category": "Mini Arcade",
+  "kg": 80,
+  "path": "3d/mini-arcade/ticket-machine.glb",
+  "thumbnail": "/catalog/543.webp",
+  "file": "/catalog/543.glb"
+ },
+ {
+  "name": "Vending machine",
+  "category": "Mini Arcade",
+  "kg": 300,
+  "path": "3d/mini-arcade/vending-machine.glb",
+  "thumbnail": "/catalog/544.webp",
+  "file": "/catalog/544.glb"
+ },
+ {
+  "name": "Character archer",
+  "category": "Mini Forest",
+  "kg": 70,
+  "path": "3d/mini-forest/character-archer.glb",
+  "thumbnail": "/catalog/545.webp",
+  "file": "/catalog/545.glb"
+ },
+ {
+  "name": "Patch dirt",
+  "category": "Mini Forest",
+  "kg": 300,
+  "path": "3d/mini-forest/patch-dirt.glb",
+  "thumbnail": "/catalog/546.webp",
+  "file": "/catalog/546.glb"
+ },
+ {
+  "name": "Plant",
+  "category": "Mini Forest",
+  "kg": 1,
+  "path": "3d/mini-forest/plant.glb",
+  "thumbnail": "/catalog/547.webp",
+  "file": "/catalog/547.glb"
+ },
+ {
+  "name": "Rocks high",
+  "category": "Mini Forest",
+  "kg": 800,
+  "path": "3d/mini-forest/rocks-high.glb",
+  "thumbnail": "/catalog/548.webp",
+  "file": "/catalog/548.glb"
+ },
+ {
+  "name": "Stones",
+  "category": "Mini Forest",
+  "kg": 20,
+  "path": "3d/mini-forest/stones.glb",
+  "thumbnail": "/catalog/549.webp",
+  "file": "/catalog/549.glb"
+ },
+ {
+  "name": "Target",
+  "category": "Mini Forest",
+  "kg": 15,
+  "path": "3d/mini-forest/target.glb",
+  "thumbnail": "/catalog/550.webp",
+  "file": "/catalog/550.glb"
+ },
+ {
+  "name": "Weapon arrow",
+  "category": "Mini Forest",
+  "kg": 0.03,
+  "path": "3d/mini-forest/weapon-arrow.glb",
+  "thumbnail": "/catalog/551.webp",
+  "file": "/catalog/551.glb"
+ },
+ {
+  "name": "Weapon bow",
+  "category": "Mini Forest",
+  "kg": 0.7,
+  "path": "3d/mini-forest/weapon-bow.glb",
+  "thumbnail": "/catalog/552.webp",
+  "file": "/catalog/552.glb"
+ },
+ {
+  "name": "Bottle return",
+  "category": "Mini Market",
+  "kg": 180,
+  "path": "3d/mini-market/bottle-return.glb",
+  "thumbnail": "/catalog/553.webp",
+  "file": "/catalog/553.glb"
+ },
+ {
+  "name": "Display bread",
+  "category": "Mini Market",
+  "kg": 100,
+  "path": "3d/mini-market/display-bread.glb",
+  "thumbnail": "/catalog/554.webp",
+  "file": "/catalog/554.glb"
+ },
+ {
+  "name": "Display fruit",
+  "category": "Mini Market",
+  "kg": 150,
+  "path": "3d/mini-market/display-fruit.glb",
+  "thumbnail": "/catalog/555.webp",
+  "file": "/catalog/555.glb"
+ },
+ {
+  "name": "Freezer",
+  "category": "Mini Market",
+  "kg": 200,
+  "path": "3d/mini-market/freezer.glb",
+  "thumbnail": "/catalog/556.webp",
+  "file": "/catalog/556.glb"
+ },
+ {
+  "name": "Freezers standing",
+  "category": "Mini Market",
+  "kg": 350,
+  "path": "3d/mini-market/freezers-standing.glb",
+  "thumbnail": "/catalog/557.webp",
+  "file": "/catalog/557.glb"
+ },
+ {
+  "name": "Shelf bags",
+  "category": "Mini Market",
+  "kg": 80,
+  "path": "3d/mini-market/shelf-bags.glb",
+  "thumbnail": "/catalog/558.webp",
+  "file": "/catalog/558.glb"
+ },
+ {
+  "name": "Shelf boxes",
+  "category": "Mini Market",
+  "kg": 120,
+  "path": "3d/mini-market/shelf-boxes.glb",
+  "thumbnail": "/catalog/559.webp",
+  "file": "/catalog/559.glb"
+ },
+ {
+  "name": "Shelf end",
+  "category": "Mini Market",
+  "kg": 60,
+  "path": "3d/mini-market/shelf-end.glb",
+  "thumbnail": "/catalog/560.webp",
+  "file": "/catalog/560.glb"
+ },
+ {
+  "name": "Shopping basket",
+  "category": "Mini Market",
+  "kg": 0.6,
+  "path": "3d/mini-market/shopping-basket.glb",
+  "thumbnail": "/catalog/561.webp",
+  "file": "/catalog/561.glb"
+ },
+ {
+  "name": "Shopping cart",
+  "category": "Mini Market",
+  "kg": 20,
+  "path": "3d/mini-market/shopping-cart.glb",
+  "thumbnail": "/catalog/562.webp",
+  "file": "/catalog/562.glb"
+ },
+ {
+  "name": "Bowl side",
+  "category": "Mini Skate",
+  "kg": 3000,
+  "path": "3d/mini-skate/bowl-side.glb",
+  "thumbnail": "/catalog/563.webp",
+  "file": "/catalog/563.glb"
+ },
+ {
+  "name": "Character skate boy",
+  "category": "Mini Skate",
+  "kg": 55,
+  "path": "3d/mini-skate/character-skate-boy.glb",
+  "thumbnail": "/catalog/564.webp",
+  "file": "/catalog/564.glb"
+ },
+ {
+  "name": "Character skate girl",
+  "category": "Mini Skate",
+  "kg": 55,
+  "path": "3d/mini-skate/character-skate-girl.glb",
+  "thumbnail": "/catalog/565.webp",
+  "file": "/catalog/565.glb"
+ },
+ {
+  "name": "Obstacle box",
+  "category": "Mini Skate",
+  "kg": 150,
+  "path": "3d/mini-skate/obstacle-box.glb",
+  "thumbnail": "/catalog/566.webp",
+  "file": "/catalog/566.glb"
+ },
+ {
+  "name": "Obstacle end",
+  "category": "Mini Skate",
+  "kg": 80,
+  "path": "3d/mini-skate/obstacle-end.glb",
+  "thumbnail": "/catalog/567.webp",
+  "file": "/catalog/567.glb"
+ },
+ {
+  "name": "Obstacle middle",
+  "category": "Mini Skate",
+  "kg": 100,
+  "path": "3d/mini-skate/obstacle-middle.glb",
+  "thumbnail": "/catalog/568.webp",
+  "file": "/catalog/568.glb"
+ },
+ {
+  "name": "Pallet",
+  "category": "Mini Skate",
+  "kg": 25,
+  "path": "3d/mini-skate/pallet.glb",
+  "thumbnail": "/catalog/569.webp",
+  "file": "/catalog/569.glb"
+ },
+ {
+  "name": "Rail high",
+  "category": "Mini Skate",
+  "kg": 25,
+  "path": "3d/mini-skate/rail-high.glb",
+  "thumbnail": "/catalog/570.webp",
+  "file": "/catalog/570.glb"
+ },
+ {
+  "name": "Rail low",
+  "category": "Mini Skate",
+  "kg": 20,
+  "path": "3d/mini-skate/rail-low.glb",
+  "thumbnail": "/catalog/571.webp",
+  "file": "/catalog/571.glb"
+ },
+ {
+  "name": "Skateboard",
+  "category": "Mini Skate",
+  "kg": 2.2,
+  "path": "3d/mini-skate/skateboard.glb",
+  "thumbnail": "/catalog/572.webp",
+  "file": "/catalog/572.glb"
+ },
+ {
+  "name": "Steps",
+  "category": "Mini Skate",
+  "kg": 400,
+  "path": "3d/mini-skate/steps.glb",
+  "thumbnail": "/catalog/573.webp",
+  "file": "/catalog/573.glb"
+ },
+ {
+  "name": "Structure wood",
+  "category": "Mini Skate",
+  "kg": 300,
+  "path": "3d/mini-skate/structure-wood.glb",
+  "thumbnail": "/catalog/574.webp",
+  "file": "/catalog/574.glb"
+ },
+ {
+  "name": "Bed",
+  "category": "Nature",
+  "kg": 30,
+  "path": "3d/nature/bed.glb",
+  "thumbnail": "/catalog/575.webp",
+  "file": "/catalog/575.glb"
+ },
+ {
+  "name": "Bridge center stone",
+  "category": "Nature",
+  "kg": 3000,
+  "path": "3d/nature/bridge_center_stone.glb",
+  "thumbnail": "/catalog/576.webp",
+  "file": "/catalog/576.glb"
+ },
+ {
+  "name": "Bridge center wood",
+  "category": "Nature",
+  "kg": 150,
+  "path": "3d/nature/bridge_center_wood.glb",
+  "thumbnail": "/catalog/577.webp",
+  "file": "/catalog/577.glb"
+ },
+ {
+  "name": "Bridge side stone",
+  "category": "Nature",
+  "kg": 1500,
+  "path": "3d/nature/bridge_side_stone.glb",
+  "thumbnail": "/catalog/578.webp",
+  "file": "/catalog/578.glb"
+ },
+ {
+  "name": "Bridge side stone round",
+  "category": "Nature",
+  "kg": 1500,
+  "path": "3d/nature/bridge_side_stoneRound.glb",
+  "thumbnail": "/catalog/579.webp",
+  "file": "/catalog/579.glb"
+ },
+ {
+  "name": "Bridge stone",
+  "category": "Nature",
+  "kg": 12000,
+  "path": "3d/nature/bridge_stone.glb",
+  "thumbnail": "/catalog/580.webp",
+  "file": "/catalog/580.glb"
+ },
+ {
+  "name": "Bridge stone narrow",
+  "category": "Nature",
+  "kg": 8000,
+  "path": "3d/nature/bridge_stoneNarrow.glb",
+  "thumbnail": "/catalog/581.webp",
+  "file": "/catalog/581.glb"
+ },
+ {
+  "name": "Bridge wood",
+  "category": "Nature",
+  "kg": 500,
+  "path": "3d/nature/bridge_wood.glb",
+  "thumbnail": "/catalog/582.webp",
+  "file": "/catalog/582.glb"
+ },
+ {
+  "name": "Bridge wood round",
+  "category": "Nature",
+  "kg": 600,
+  "path": "3d/nature/bridge_woodRound.glb",
+  "thumbnail": "/catalog/583.webp",
+  "file": "/catalog/583.glb"
+ },
+ {
+  "name": "Bridge wood round narrow",
+  "category": "Nature",
+  "kg": 400,
+  "path": "3d/nature/bridge_woodRoundNarrow.glb",
+  "thumbnail": "/catalog/584.webp",
+  "file": "/catalog/584.glb"
+ },
+ {
+  "name": "Cactus tall",
+  "category": "Nature",
+  "kg": 100,
+  "path": "3d/nature/cactus_tall.glb",
+  "thumbnail": "/catalog/585.webp",
+  "file": "/catalog/585.glb"
+ },
+ {
+  "name": "Campfire bricks",
+  "category": "Nature",
+  "kg": 80,
+  "path": "3d/nature/campfire_bricks.glb",
+  "thumbnail": "/catalog/586.webp",
+  "file": "/catalog/586.glb"
+ },
+ {
+  "name": "Campfire planks",
+  "category": "Nature",
+  "kg": 25,
+  "path": "3d/nature/campfire_planks.glb",
+  "thumbnail": "/catalog/587.webp",
+  "file": "/catalog/587.glb"
+ },
+ {
+  "name": "Canoe",
+  "category": "Nature",
+  "kg": 30,
+  "path": "3d/nature/canoe.glb",
+  "thumbnail": "/catalog/588.webp",
+  "file": "/catalog/588.glb"
+ },
+ {
+  "name": "Canoe paddle",
+  "category": "Nature",
+  "kg": 0.8,
+  "path": "3d/nature/canoe_paddle.glb",
+  "thumbnail": "/catalog/589.webp",
+  "file": "/catalog/589.glb"
+ },
+ {
+  "name": "Cliff block cave rock",
+  "category": "Nature",
+  "kg": 10000,
+  "path": "3d/nature/cliff_blockCave_rock.glb",
+  "thumbnail": "/catalog/590.webp",
+  "file": "/catalog/590.glb"
+ },
+ {
+  "name": "Cliff block cave stone",
+  "category": "Nature",
+  "kg": 10000,
+  "path": "3d/nature/cliff_blockCave_stone.glb",
+  "thumbnail": "/catalog/591.webp",
+  "file": "/catalog/591.glb"
+ },
+ {
+  "name": "Cliff block diagonal rock",
+  "category": "Nature",
+  "kg": 6000,
+  "path": "3d/nature/cliff_blockDiagonal_rock.glb",
+  "thumbnail": "/catalog/592.webp",
+  "file": "/catalog/592.glb"
+ },
+ {
+  "name": "Cliff block half stone",
+  "category": "Nature",
+  "kg": 4000,
+  "path": "3d/nature/cliff_blockHalf_stone.glb",
+  "thumbnail": "/catalog/593.webp",
+  "file": "/catalog/593.glb"
+ },
+ {
+  "name": "Cliff block quarter rock",
+  "category": "Nature",
+  "kg": 2000,
+  "path": "3d/nature/cliff_blockQuarter_rock.glb",
+  "thumbnail": "/catalog/594.webp",
+  "file": "/catalog/594.glb"
+ },
+ {
+  "name": "Cliff block rock",
+  "category": "Nature",
+  "kg": 8000,
+  "path": "3d/nature/cliff_block_rock.glb",
+  "thumbnail": "/catalog/595.webp",
+  "file": "/catalog/595.glb"
+ },
+ {
+  "name": "Cliff block stone",
+  "category": "Nature",
+  "kg": 8000,
+  "path": "3d/nature/cliff_block_stone.glb",
+  "thumbnail": "/catalog/596.webp",
+  "file": "/catalog/596.glb"
+ },
+ {
+  "name": "Cliff cave rock",
+  "category": "Nature",
+  "kg": 15000,
+  "path": "3d/nature/cliff_cave_rock.glb",
+  "thumbnail": "/catalog/597.webp",
+  "file": "/catalog/597.glb"
+ },
+ {
+  "name": "Cliff diagonal rock",
+  "category": "Nature",
+  "kg": 8000,
+  "path": "3d/nature/cliff_diagonal_rock.glb",
+  "thumbnail": "/catalog/598.webp",
+  "file": "/catalog/598.glb"
+ },
+ {
+  "name": "Cliff large rock",
+  "category": "Nature",
+  "kg": 20000,
+  "path": "3d/nature/cliff_large_rock.glb",
+  "thumbnail": "/catalog/599.webp",
+  "file": "/catalog/599.glb"
+ },
+ {
+  "name": "Cliff large stone",
+  "category": "Nature",
+  "kg": 20000,
+  "path": "3d/nature/cliff_large_stone.glb",
+  "thumbnail": "/catalog/600.webp",
+  "file": "/catalog/600.glb"
+ },
+ {
+  "name": "Cliff top diagonal stone",
+  "category": "Nature",
+  "kg": 5000,
+  "path": "3d/nature/cliff_topDiagonal_stone.glb",
+  "thumbnail": "/catalog/601.webp",
+  "file": "/catalog/601.glb"
+ },
+ {
+  "name": "Cliff waterfall top rock",
+  "category": "Nature",
+  "kg": 10000,
+  "path": "3d/nature/cliff_waterfallTop_rock.glb",
+  "thumbnail": "/catalog/602.webp",
+  "file": "/catalog/602.glb"
+ },
+ {
+  "name": "Cliff waterfall top stone",
+  "category": "Nature",
+  "kg": 10000,
+  "path": "3d/nature/cliff_waterfallTop_stone.glb",
+  "thumbnail": "/catalog/603.webp",
+  "file": "/catalog/603.glb"
+ },
+ {
+  "name": "Cliff waterfall rock",
+  "category": "Nature",
+  "kg": 12000,
+  "path": "3d/nature/cliff_waterfall_rock.glb",
+  "thumbnail": "/catalog/604.webp",
+  "file": "/catalog/604.glb"
+ },
+ {
+  "name": "Cliff waterfall stone",
+  "category": "Nature",
+  "kg": 12000,
+  "path": "3d/nature/cliff_waterfall_stone.glb",
+  "thumbnail": "/catalog/605.webp",
+  "file": "/catalog/605.glb"
+ },
+ {
+  "name": "Crop pumpkin",
+  "category": "Nature",
+  "kg": 5,
+  "path": "3d/nature/crop_pumpkin.glb",
+  "thumbnail": "/catalog/606.webp",
+  "file": "/catalog/606.glb"
+ },
+ {
+  "name": "Crops bamboo stage a",
+  "category": "Nature",
+  "kg": 0.2,
+  "path": "3d/nature/crops_bambooStageA.glb",
+  "thumbnail": "/catalog/607.webp",
+  "file": "/catalog/607.glb"
+ },
+ {
+  "name": "Crops corn stage a",
+  "category": "Nature",
+  "kg": 0.2,
+  "path": "3d/nature/crops_cornStageA.glb",
+  "thumbnail": "/catalog/608.webp",
+  "file": "/catalog/608.glb"
+ },
+ {
+  "name": "Crops corn stage b",
+  "category": "Nature",
+  "kg": 1,
+  "path": "3d/nature/crops_cornStageB.glb",
+  "thumbnail": "/catalog/609.webp",
+  "file": "/catalog/609.glb"
+ },
+ {
+  "name": "Crops dirt double row end",
+  "category": "Nature",
+  "kg": 300,
+  "path": "3d/nature/crops_dirtDoubleRowEnd.glb",
+  "thumbnail": "/catalog/610.webp",
+  "file": "/catalog/610.glb"
+ },
+ {
+  "name": "Crops leafs stage a",
+  "category": "Nature",
+  "kg": 0.1,
+  "path": "3d/nature/crops_leafsStageA.glb",
+  "thumbnail": "/catalog/611.webp",
+  "file": "/catalog/611.glb"
+ },
+ {
+  "name": "Crops wheat stage a",
+  "category": "Nature",
+  "kg": 0.1,
+  "path": "3d/nature/crops_wheatStageA.glb",
+  "thumbnail": "/catalog/612.webp",
+  "file": "/catalog/612.glb"
+ },
+ {
+  "name": "Crops wheat stage b",
+  "category": "Nature",
+  "kg": 0.3,
+  "path": "3d/nature/crops_wheatStageB.glb",
+  "thumbnail": "/catalog/613.webp",
+  "file": "/catalog/613.glb"
+ },
+ {
+  "name": "Flower purple a",
+  "category": "Nature",
+  "kg": 0.05,
+  "path": "3d/nature/flower_purpleA.glb",
+  "thumbnail": "/catalog/614.webp",
+  "file": "/catalog/614.glb"
+ },
+ {
+  "name": "Flower purple c",
+  "category": "Nature",
+  "kg": 0.05,
+  "path": "3d/nature/flower_purpleC.glb",
+  "thumbnail": "/catalog/615.webp",
+  "file": "/catalog/615.glb"
+ },
+ {
+  "name": "Ground path bend",
+  "category": "Nature",
+  "kg": 400,
+  "path": "3d/nature/ground_pathBend.glb",
+  "thumbnail": "/catalog/616.webp",
+  "file": "/catalog/616.glb"
+ },
+ {
+  "name": "Ground path bend bank",
+  "category": "Nature",
+  "kg": 500,
+  "path": "3d/nature/ground_pathBendBank.glb",
+  "thumbnail": "/catalog/617.webp",
+  "file": "/catalog/617.glb"
+ },
+ {
+  "name": "Ground path cross",
+  "category": "Nature",
+  "kg": 400,
+  "path": "3d/nature/ground_pathCross.glb",
+  "thumbnail": "/catalog/618.webp",
+  "file": "/catalog/618.glb"
+ },
+ {
+  "name": "Ground path end",
+  "category": "Nature",
+  "kg": 400,
+  "path": "3d/nature/ground_pathEnd.glb",
+  "thumbnail": "/catalog/619.webp",
+  "file": "/catalog/619.glb"
+ },
+ {
+  "name": "Ground path split",
+  "category": "Nature",
+  "kg": 400,
+  "path": "3d/nature/ground_pathSplit.glb",
+  "thumbnail": "/catalog/620.webp",
+  "file": "/catalog/620.glb"
+ },
+ {
+  "name": "Ground river bend bank",
+  "category": "Nature",
+  "kg": 1000,
+  "path": "3d/nature/ground_riverBendBank.glb",
+  "thumbnail": "/catalog/621.webp",
+  "file": "/catalog/621.glb"
+ },
+ {
+  "name": "Ground river end closed",
+  "category": "Nature",
+  "kg": 1200,
+  "path": "3d/nature/ground_riverEndClosed.glb",
+  "thumbnail": "/catalog/622.webp",
+  "file": "/catalog/622.glb"
+ },
+ {
+  "name": "Ground river open",
+  "category": "Nature",
+  "kg": 1200,
+  "path": "3d/nature/ground_riverOpen.glb",
+  "thumbnail": "/catalog/623.webp",
+  "file": "/catalog/623.glb"
+ },
+ {
+  "name": "Ground river rocks",
+  "category": "Nature",
+  "kg": 1300,
+  "path": "3d/nature/ground_riverRocks.glb",
+  "thumbnail": "/catalog/624.webp",
+  "file": "/catalog/624.glb"
+ },
+ {
+  "name": "Ground river side",
+  "category": "Nature",
+  "kg": 1200,
+  "path": "3d/nature/ground_riverSide.glb",
+  "thumbnail": "/catalog/625.webp",
+  "file": "/catalog/625.glb"
+ },
+ {
+  "name": "Log large",
+  "category": "Nature",
+  "kg": 150,
+  "path": "3d/nature/log_large.glb",
+  "thumbnail": "/catalog/626.webp",
+  "file": "/catalog/626.glb"
+ },
+ {
+  "name": "Mushroom red group",
+  "category": "Nature",
+  "kg": 0.2,
+  "path": "3d/nature/mushroom_redGroup.glb",
+  "thumbnail": "/catalog/627.webp",
+  "file": "/catalog/627.glb"
+ },
+ {
+  "name": "Mushroom tan group",
+  "category": "Nature",
+  "kg": 0.2,
+  "path": "3d/nature/mushroom_tanGroup.glb",
+  "thumbnail": "/catalog/628.webp",
+  "file": "/catalog/628.glb"
+ },
+ {
+  "name": "Path wood end",
+  "category": "Nature",
+  "kg": 30,
+  "path": "3d/nature/path_woodEnd.glb",
+  "thumbnail": "/catalog/629.webp",
+  "file": "/catalog/629.glb"
+ },
+ {
+  "name": "Plant bush detailed",
+  "category": "Nature",
+  "kg": 10,
+  "path": "3d/nature/plant_bushDetailed.glb",
+  "thumbnail": "/catalog/630.webp",
+  "file": "/catalog/630.glb"
+ },
+ {
+  "name": "Plant bush triangle",
+  "category": "Nature",
+  "kg": 8,
+  "path": "3d/nature/plant_bushTriangle.glb",
+  "thumbnail": "/catalog/631.webp",
+  "file": "/catalog/631.glb"
+ },
+ {
+  "name": "Plant flat short",
+  "category": "Nature",
+  "kg": 0.2,
+  "path": "3d/nature/plant_flatShort.glb",
+  "thumbnail": "/catalog/632.webp",
+  "file": "/catalog/632.glb"
+ },
+ {
+  "name": "Plant flat tall",
+  "category": "Nature",
+  "kg": 0.5,
+  "path": "3d/nature/plant_flatTall.glb",
+  "thumbnail": "/catalog/633.webp",
+  "file": "/catalog/633.glb"
+ },
+ {
+  "name": "Rock large c",
+  "category": "Nature",
+  "kg": 1000,
+  "path": "3d/nature/rock_largeC.glb",
+  "thumbnail": "/catalog/634.webp",
+  "file": "/catalog/634.glb"
+ },
+ {
+  "name": "Rock large e",
+  "category": "Nature",
+  "kg": 1200,
+  "path": "3d/nature/rock_largeE.glb",
+  "thumbnail": "/catalog/635.webp",
+  "file": "/catalog/635.glb"
+ },
+ {
+  "name": "Rock small a",
+  "category": "Nature",
+  "kg": 20,
+  "path": "3d/nature/rock_smallA.glb",
+  "thumbnail": "/catalog/636.webp",
+  "file": "/catalog/636.glb"
+ },
+ {
+  "name": "Rock small b",
+  "category": "Nature",
+  "kg": 20,
+  "path": "3d/nature/rock_smallB.glb",
+  "thumbnail": "/catalog/637.webp",
+  "file": "/catalog/637.glb"
+ },
+ {
+  "name": "Rock small f",
+  "category": "Nature",
+  "kg": 20,
+  "path": "3d/nature/rock_smallF.glb",
+  "thumbnail": "/catalog/638.webp",
+  "file": "/catalog/638.glb"
+ },
+ {
+  "name": "Rock small flat a",
+  "category": "Nature",
+  "kg": 15,
+  "path": "3d/nature/rock_smallFlatA.glb",
+  "thumbnail": "/catalog/639.webp",
+  "file": "/catalog/639.glb"
+ },
+ {
+  "name": "Rock small flat b",
+  "category": "Nature",
+  "kg": 15,
+  "path": "3d/nature/rock_smallFlatB.glb",
+  "thumbnail": "/catalog/640.webp",
+  "file": "/catalog/640.glb"
+ },
+ {
+  "name": "Rock small flat c",
+  "category": "Nature",
+  "kg": 15,
+  "path": "3d/nature/rock_smallFlatC.glb",
+  "thumbnail": "/catalog/641.webp",
+  "file": "/catalog/641.glb"
+ },
+ {
+  "name": "Rock small g",
+  "category": "Nature",
+  "kg": 20,
+  "path": "3d/nature/rock_smallG.glb",
+  "thumbnail": "/catalog/642.webp",
+  "file": "/catalog/642.glb"
+ },
+ {
+  "name": "Rock small top a",
+  "category": "Nature",
+  "kg": 30,
+  "path": "3d/nature/rock_smallTopA.glb",
+  "thumbnail": "/catalog/643.webp",
+  "file": "/catalog/643.glb"
+ },
+ {
+  "name": "Rock tall b",
+  "category": "Nature",
+  "kg": 600,
+  "path": "3d/nature/rock_tallB.glb",
+  "thumbnail": "/catalog/644.webp",
+  "file": "/catalog/644.glb"
+ },
+ {
+  "name": "Rock tall d",
+  "category": "Nature",
+  "kg": 600,
+  "path": "3d/nature/rock_tallD.glb",
+  "thumbnail": "/catalog/645.webp",
+  "file": "/catalog/645.glb"
+ },
+ {
+  "name": "Rock tall e",
+  "category": "Nature",
+  "kg": 600,
+  "path": "3d/nature/rock_tallE.glb",
+  "thumbnail": "/catalog/646.webp",
+  "file": "/catalog/646.glb"
+ },
+ {
+  "name": "Rock tall g",
+  "category": "Nature",
+  "kg": 600,
+  "path": "3d/nature/rock_tallG.glb",
+  "thumbnail": "/catalog/647.webp",
+  "file": "/catalog/647.glb"
+ },
+ {
+  "name": "Rock tall h",
+  "category": "Nature",
+  "kg": 600,
+  "path": "3d/nature/rock_tallH.glb",
+  "thumbnail": "/catalog/648.webp",
+  "file": "/catalog/648.glb"
+ },
+ {
+  "name": "Rock tall j",
+  "category": "Nature",
+  "kg": 600,
+  "path": "3d/nature/rock_tallJ.glb",
+  "thumbnail": "/catalog/649.webp",
+  "file": "/catalog/649.glb"
+ },
+ {
+  "name": "Sign",
+  "category": "Nature",
+  "kg": 10,
+  "path": "3d/nature/sign.glb",
+  "thumbnail": "/catalog/650.webp",
+  "file": "/catalog/650.glb"
+ },
+ {
+  "name": "Statue block",
+  "category": "Nature",
+  "kg": 500,
+  "path": "3d/nature/statue_block.glb",
+  "thumbnail": "/catalog/651.webp",
+  "file": "/catalog/651.glb"
+ },
+ {
+  "name": "Statue column",
+  "category": "Nature",
+  "kg": 800,
+  "path": "3d/nature/statue_column.glb",
+  "thumbnail": "/catalog/652.webp",
+  "file": "/catalog/652.glb"
+ },
+ {
+  "name": "Statue obelisk",
+  "category": "Nature",
+  "kg": 1000,
+  "path": "3d/nature/statue_obelisk.glb",
+  "thumbnail": "/catalog/653.webp",
+  "file": "/catalog/653.glb"
+ },
+ {
+  "name": "Statue ring",
+  "category": "Nature",
+  "kg": 700,
+  "path": "3d/nature/statue_ring.glb",
+  "thumbnail": "/catalog/654.webp",
+  "file": "/catalog/654.glb"
+ },
+ {
+  "name": "Stone large a",
+  "category": "Nature",
+  "kg": 1000,
+  "path": "3d/nature/stone_largeA.glb",
+  "thumbnail": "/catalog/655.webp",
+  "file": "/catalog/655.glb"
+ },
+ {
+  "name": "Stone large b",
+  "category": "Nature",
+  "kg": 1000,
+  "path": "3d/nature/stone_largeB.glb",
+  "thumbnail": "/catalog/656.webp",
+  "file": "/catalog/656.glb"
+ },
+ {
+  "name": "Stone large c",
+  "category": "Nature",
+  "kg": 1000,
+  "path": "3d/nature/stone_largeC.glb",
+  "thumbnail": "/catalog/657.webp",
+  "file": "/catalog/657.glb"
+ },
+ {
+  "name": "Stone large e",
+  "category": "Nature",
+  "kg": 1000,
+  "path": "3d/nature/stone_largeE.glb",
+  "thumbnail": "/catalog/658.webp",
+  "file": "/catalog/658.glb"
+ },
+ {
+  "name": "Stone large f",
+  "category": "Nature",
+  "kg": 1000,
+  "path": "3d/nature/stone_largeF.glb",
+  "thumbnail": "/catalog/659.webp",
+  "file": "/catalog/659.glb"
+ },
+ {
+  "name": "Stone small f",
+  "category": "Nature",
+  "kg": 20,
+  "path": "3d/nature/stone_smallF.glb",
+  "thumbnail": "/catalog/660.webp",
+  "file": "/catalog/660.glb"
+ },
+ {
+  "name": "Stone small flat b",
+  "category": "Nature",
+  "kg": 15,
+  "path": "3d/nature/stone_smallFlatB.glb",
+  "thumbnail": "/catalog/661.webp",
+  "file": "/catalog/661.glb"
+ },
+ {
+  "name": "Stone small g",
+  "category": "Nature",
+  "kg": 20,
+  "path": "3d/nature/stone_smallG.glb",
+  "thumbnail": "/catalog/662.webp",
+  "file": "/catalog/662.glb"
+ },
+ {
+  "name": "Stone small i",
+  "category": "Nature",
+  "kg": 8,
+  "path": "3d/nature/stone_smallI.glb",
+  "thumbnail": "/catalog/663.webp",
+  "file": "/catalog/663.glb"
+ },
+ {
+  "name": "Stone tall c",
+  "category": "Nature",
+  "kg": 300,
+  "path": "3d/nature/stone_tallC.glb",
+  "thumbnail": "/catalog/664.webp",
+  "file": "/catalog/664.glb"
+ },
+ {
+  "name": "Stone tall d",
+  "category": "Nature",
+  "kg": 300,
+  "path": "3d/nature/stone_tallD.glb",
+  "thumbnail": "/catalog/665.webp",
+  "file": "/catalog/665.glb"
+ },
+ {
+  "name": "Stone tall e",
+  "category": "Nature",
+  "kg": 300,
+  "path": "3d/nature/stone_tallE.glb",
+  "thumbnail": "/catalog/666.webp",
+  "file": "/catalog/666.glb"
+ },
+ {
+  "name": "Stone tall g",
+  "category": "Nature",
+  "kg": 300,
+  "path": "3d/nature/stone_tallG.glb",
+  "thumbnail": "/catalog/667.webp",
+  "file": "/catalog/667.glb"
+ },
+ {
+  "name": "Stone tall h",
+  "category": "Nature",
+  "kg": 300,
+  "path": "3d/nature/stone_tallH.glb",
+  "thumbnail": "/catalog/668.webp",
+  "file": "/catalog/668.glb"
+ },
+ {
+  "name": "Stone tall i",
+  "category": "Nature",
+  "kg": 300,
+  "path": "3d/nature/stone_tallI.glb",
+  "thumbnail": "/catalog/669.webp",
+  "file": "/catalog/669.glb"
+ },
+ {
+  "name": "Stone tall j",
+  "category": "Nature",
+  "kg": 300,
+  "path": "3d/nature/stone_tallJ.glb",
+  "thumbnail": "/catalog/670.webp",
+  "file": "/catalog/670.glb"
+ },
+ {
+  "name": "Stump round detailed",
+  "category": "Nature",
+  "kg": 100,
+  "path": "3d/nature/stump_roundDetailed.glb",
+  "thumbnail": "/catalog/671.webp",
+  "file": "/catalog/671.glb"
+ },
+ {
+  "name": "Stump square",
+  "category": "Nature",
+  "kg": 100,
+  "path": "3d/nature/stump_square.glb",
+  "thumbnail": "/catalog/672.webp",
+  "file": "/catalog/672.glb"
+ },
+ {
+  "name": "Tent detailed closed",
+  "category": "Nature",
+  "kg": 8,
+  "path": "3d/nature/tent_detailedClosed.glb",
+  "thumbnail": "/catalog/673.webp",
+  "file": "/catalog/673.glb"
+ },
+ {
+  "name": "Tent detailed open",
+  "category": "Nature",
+  "kg": 8,
+  "path": "3d/nature/tent_detailedOpen.glb",
+  "thumbnail": "/catalog/674.webp",
+  "file": "/catalog/674.glb"
+ },
+ {
+  "name": "Tree blocks",
+  "category": "Nature",
+  "kg": 1500,
+  "path": "3d/nature/tree_blocks.glb",
+  "thumbnail": "/catalog/675.webp",
+  "file": "/catalog/675.glb"
+ },
+ {
+  "name": "Tree blocks fall",
+  "category": "Nature",
+  "kg": 1500,
+  "path": "3d/nature/tree_blocks_fall.glb",
+  "thumbnail": "/catalog/676.webp",
+  "file": "/catalog/676.glb"
+ },
+ {
+  "name": "Tree cone",
+  "category": "Nature",
+  "kg": 1500,
+  "path": "3d/nature/tree_cone.glb",
+  "thumbnail": "/catalog/677.webp",
+  "file": "/catalog/677.glb"
+ },
+ {
+  "name": "Tree cone fall",
+  "category": "Nature",
+  "kg": 1500,
+  "path": "3d/nature/tree_cone_fall.glb",
+  "thumbnail": "/catalog/678.webp",
+  "file": "/catalog/678.glb"
+ },
+ {
+  "name": "Tree default",
+  "category": "Nature",
+  "kg": 1500,
+  "path": "3d/nature/tree_default.glb",
+  "thumbnail": "/catalog/679.webp",
+  "file": "/catalog/679.glb"
+ },
+ {
+  "name": "Tree detailed",
+  "category": "Nature",
+  "kg": 1500,
+  "path": "3d/nature/tree_detailed.glb",
+  "thumbnail": "/catalog/680.webp",
+  "file": "/catalog/680.glb"
+ },
+ {
+  "name": "Tree detailed dark",
+  "category": "Nature",
+  "kg": 1500,
+  "path": "3d/nature/tree_detailed_dark.glb",
+  "thumbnail": "/catalog/681.webp",
+  "file": "/catalog/681.glb"
+ },
+ {
+  "name": "Tree detailed fall",
+  "category": "Nature",
+  "kg": 1500,
+  "path": "3d/nature/tree_detailed_fall.glb",
+  "thumbnail": "/catalog/682.webp",
+  "file": "/catalog/682.glb"
+ },
+ {
+  "name": "Tree fat",
+  "category": "Nature",
+  "kg": 4000,
+  "path": "3d/nature/tree_fat.glb",
+  "thumbnail": "/catalog/683.webp",
+  "file": "/catalog/683.glb"
+ },
+ {
+  "name": "Tree fat darkh",
+  "category": "Nature",
+  "kg": 4000,
+  "path": "3d/nature/tree_fat_darkh.glb",
+  "thumbnail": "/catalog/684.webp",
+  "file": "/catalog/684.glb"
+ },
+ {
+  "name": "Tree fat fall",
+  "category": "Nature",
+  "kg": 4000,
+  "path": "3d/nature/tree_fat_fall.glb",
+  "thumbnail": "/catalog/685.webp",
+  "file": "/catalog/685.glb"
+ },
+ {
+  "name": "Tree oak dark",
+  "category": "Nature",
+  "kg": 6500,
+  "path": "3d/nature/tree_oak_dark.glb",
+  "thumbnail": "/catalog/686.webp",
+  "file": "/catalog/686.glb"
+ },
+ {
+  "name": "Tree oak fall",
+  "category": "Nature",
+  "kg": 6500,
+  "path": "3d/nature/tree_oak_fall.glb",
+  "thumbnail": "/catalog/687.webp",
+  "file": "/catalog/687.glb"
+ },
+ {
+  "name": "Tree palm",
+  "category": "Nature",
+  "kg": 600,
+  "path": "3d/nature/tree_palm.glb",
+  "thumbnail": "/catalog/688.webp",
+  "file": "/catalog/688.glb"
+ },
+ {
+  "name": "Tree palm detailed tall",
+  "category": "Nature",
+  "kg": 1200,
+  "path": "3d/nature/tree_palmDetailedTall.glb",
+  "thumbnail": "/catalog/689.webp",
+  "file": "/catalog/689.glb"
+ },
+ {
+  "name": "Tree palm short",
+  "category": "Nature",
+  "kg": 180,
+  "path": "3d/nature/tree_palmShort.glb",
+  "thumbnail": "/catalog/690.webp",
+  "file": "/catalog/690.glb"
+ },
+ {
+  "name": "Tree palm tall",
+  "category": "Nature",
+  "kg": 1200,
+  "path": "3d/nature/tree_palmTall.glb",
+  "thumbnail": "/catalog/691.webp",
+  "file": "/catalog/691.glb"
+ },
+ {
+  "name": "Tree pine ground a",
+  "category": "Nature",
+  "kg": 300,
+  "path": "3d/nature/tree_pineGroundA.glb",
+  "thumbnail": "/catalog/692.webp",
+  "file": "/catalog/692.glb"
+ },
+ {
+  "name": "Tree pine ground b",
+  "category": "Nature",
+  "kg": 300,
+  "path": "3d/nature/tree_pineGroundB.glb",
+  "thumbnail": "/catalog/693.webp",
+  "file": "/catalog/693.glb"
+ },
+ {
+  "name": "Tree pine round a",
+  "category": "Nature",
+  "kg": 500,
+  "path": "3d/nature/tree_pineRoundA.glb",
+  "thumbnail": "/catalog/694.webp",
+  "file": "/catalog/694.glb"
+ },
+ {
+  "name": "Tree pine round c",
+  "category": "Nature",
+  "kg": 500,
+  "path": "3d/nature/tree_pineRoundC.glb",
+  "thumbnail": "/catalog/695.webp",
+  "file": "/catalog/695.glb"
+ },
+ {
+  "name": "Tree pine round d",
+  "category": "Nature",
+  "kg": 500,
+  "path": "3d/nature/tree_pineRoundD.glb",
+  "thumbnail": "/catalog/696.webp",
+  "file": "/catalog/696.glb"
+ },
+ {
+  "name": "Tree pine round f",
+  "category": "Nature",
+  "kg": 500,
+  "path": "3d/nature/tree_pineRoundF.glb",
+  "thumbnail": "/catalog/697.webp",
+  "file": "/catalog/697.glb"
+ },
+ {
+  "name": "Tree pine small a",
+  "category": "Nature",
+  "kg": 80,
+  "path": "3d/nature/tree_pineSmallA.glb",
+  "thumbnail": "/catalog/698.webp",
+  "file": "/catalog/698.glb"
+ },
+ {
+  "name": "Tree pine small b",
+  "category": "Nature",
+  "kg": 80,
+  "path": "3d/nature/tree_pineSmallB.glb",
+  "thumbnail": "/catalog/699.webp",
+  "file": "/catalog/699.glb"
+ },
+ {
+  "name": "Tree pine small c",
+  "category": "Nature",
+  "kg": 80,
+  "path": "3d/nature/tree_pineSmallC.glb",
+  "thumbnail": "/catalog/700.webp",
+  "file": "/catalog/700.glb"
+ },
+ {
+  "name": "Tree pine small d",
+  "category": "Nature",
+  "kg": 80,
+  "path": "3d/nature/tree_pineSmallD.glb",
+  "thumbnail": "/catalog/701.webp",
+  "file": "/catalog/701.glb"
+ },
+ {
+  "name": "Tree pine tall a",
+  "category": "Nature",
+  "kg": 1800,
+  "path": "3d/nature/tree_pineTallA.glb",
+  "thumbnail": "/catalog/702.webp",
+  "file": "/catalog/702.glb"
+ },
+ {
+  "name": "Tree pine tall b",
+  "category": "Nature",
+  "kg": 1800,
+  "path": "3d/nature/tree_pineTallB.glb",
+  "thumbnail": "/catalog/703.webp",
+  "file": "/catalog/703.glb"
+ },
+ {
+  "name": "Tree pine tall b detailed",
+  "category": "Nature",
+  "kg": 1800,
+  "path": "3d/nature/tree_pineTallB_detailed.glb",
+  "thumbnail": "/catalog/704.webp",
+  "file": "/catalog/704.glb"
+ },
+ {
+  "name": "Tree pine tall c",
+  "category": "Nature",
+  "kg": 1800,
+  "path": "3d/nature/tree_pineTallC.glb",
+  "thumbnail": "/catalog/705.webp",
+  "file": "/catalog/705.glb"
+ },
+ {
+  "name": "Tree pine tall c detailed",
+  "category": "Nature",
+  "kg": 1800,
+  "path": "3d/nature/tree_pineTallC_detailed.glb",
+  "thumbnail": "/catalog/706.webp",
+  "file": "/catalog/706.glb"
+ },
+ {
+  "name": "Tree simple",
+  "category": "Nature",
+  "kg": 1500,
+  "path": "3d/nature/tree_simple.glb",
+  "thumbnail": "/catalog/707.webp",
+  "file": "/catalog/707.glb"
+ },
+ {
+  "name": "Tree small",
+  "category": "Nature",
+  "kg": 120,
+  "path": "3d/nature/tree_small.glb",
+  "thumbnail": "/catalog/708.webp",
+  "file": "/catalog/708.glb"
+ },
+ {
+  "name": "Tree small dark",
+  "category": "Nature",
+  "kg": 120,
+  "path": "3d/nature/tree_small_dark.glb",
+  "thumbnail": "/catalog/709.webp",
+  "file": "/catalog/709.glb"
+ },
+ {
+  "name": "Tree tall dark",
+  "category": "Nature",
+  "kg": 3000,
+  "path": "3d/nature/tree_tall_dark.glb",
+  "thumbnail": "/catalog/710.webp",
+  "file": "/catalog/710.glb"
+ },
+ {
+  "name": "Tree thin",
+  "category": "Nature",
+  "kg": 500,
+  "path": "3d/nature/tree_thin.glb",
+  "thumbnail": "/catalog/711.webp",
+  "file": "/catalog/711.glb"
+ },
+ {
+  "name": "Tree thin dark",
+  "category": "Nature",
+  "kg": 500,
+  "path": "3d/nature/tree_thin_dark.glb",
+  "thumbnail": "/catalog/712.webp",
+  "file": "/catalog/712.glb"
+ },
+ {
+  "name": "Cannon ball",
+  "category": "Pirate",
+  "kg": 8,
+  "path": "3d/pirate/cannon-ball.glb",
+  "thumbnail": "/catalog/713.webp",
+  "file": "/catalog/713.glb"
+ },
+ {
+  "name": "Cannon mobile",
+  "category": "Pirate",
+  "kg": 1200,
+  "path": "3d/pirate/cannon-mobile.glb",
+  "thumbnail": "/catalog/714.webp",
+  "file": "/catalog/714.glb"
+ },
+ {
+  "name": "Cannon",
+  "category": "Pirate",
+  "kg": 1200,
+  "path": "3d/pirate/cannon.glb",
+  "thumbnail": "/catalog/715.webp",
+  "file": "/catalog/715.glb"
+ },
+ {
+  "name": "Castle door",
+  "category": "Pirate",
+  "kg": 200,
+  "path": "3d/pirate/castle-door.glb",
+  "thumbnail": "/catalog/716.webp",
+  "file": "/catalog/716.glb"
+ },
+ {
+  "name": "Castle gate",
+  "category": "Pirate",
+  "kg": 1200,
+  "path": "3d/pirate/castle-gate.glb",
+  "thumbnail": "/catalog/717.webp",
+  "file": "/catalog/717.glb"
+ },
+ {
+  "name": "Castle window",
+  "category": "Pirate",
+  "kg": 40,
+  "path": "3d/pirate/castle-window.glb",
+  "thumbnail": "/catalog/718.webp",
+  "file": "/catalog/718.glb"
+ },
+ {
+  "name": "Crate bottles",
+  "category": "Pirate",
+  "kg": 25,
+  "path": "3d/pirate/crate-bottles.glb",
+  "thumbnail": "/catalog/719.webp",
+  "file": "/catalog/719.glb"
+ },
+ {
+  "name": "Crate",
+  "category": "Pirate",
+  "kg": 10,
+  "path": "3d/pirate/crate.glb",
+  "thumbnail": "/catalog/720.webp",
+  "file": "/catalog/720.glb"
+ },
+ {
+  "name": "Flag high pennant",
+  "category": "Pirate",
+  "kg": 25,
+  "path": "3d/pirate/flag-high-pennant.glb",
+  "thumbnail": "/catalog/721.webp",
+  "file": "/catalog/721.glb"
+ },
+ {
+  "name": "Flag high",
+  "category": "Pirate",
+  "kg": 25,
+  "path": "3d/pirate/flag-high.glb",
+  "thumbnail": "/catalog/722.webp",
+  "file": "/catalog/722.glb"
+ },
+ {
+  "name": "Flag pennant",
+  "category": "Pirate",
+  "kg": 5,
+  "path": "3d/pirate/flag-pennant.glb",
+  "thumbnail": "/catalog/723.webp",
+  "file": "/catalog/723.glb"
+ },
+ {
+  "name": "Flag pirate high pennant",
+  "category": "Pirate",
+  "kg": 25,
+  "path": "3d/pirate/flag-pirate-high-pennant.glb",
+  "thumbnail": "/catalog/724.webp",
+  "file": "/catalog/724.glb"
+ },
+ {
+  "name": "Flag pirate high",
+  "category": "Pirate",
+  "kg": 25,
+  "path": "3d/pirate/flag-pirate-high.glb",
+  "thumbnail": "/catalog/725.webp",
+  "file": "/catalog/725.glb"
+ },
+ {
+  "name": "Flag pirate pennant",
+  "category": "Pirate",
+  "kg": 5,
+  "path": "3d/pirate/flag-pirate-pennant.glb",
+  "thumbnail": "/catalog/726.webp",
+  "file": "/catalog/726.glb"
+ },
+ {
+  "name": "Flag pirate",
+  "category": "Pirate",
+  "kg": 5,
+  "path": "3d/pirate/flag-pirate.glb",
+  "thumbnail": "/catalog/727.webp",
+  "file": "/catalog/727.glb"
+ },
+ {
+  "name": "Flag",
+  "category": "Pirate",
+  "kg": 5,
+  "path": "3d/pirate/flag.glb",
+  "thumbnail": "/catalog/728.webp",
+  "file": "/catalog/728.glb"
+ },
+ {
+  "name": "Grass patch",
+  "category": "Pirate",
+  "kg": 0.3,
+  "path": "3d/pirate/grass-patch.glb",
+  "thumbnail": "/catalog/729.webp",
+  "file": "/catalog/729.glb"
+ },
+ {
+  "name": "Grass plant",
+  "category": "Pirate",
+  "kg": 0.3,
+  "path": "3d/pirate/grass-plant.glb",
+  "thumbnail": "/catalog/730.webp",
+  "file": "/catalog/730.glb"
+ },
+ {
+  "name": "Hole",
+  "category": "Pirate",
+  "kg": 1,
+  "path": "3d/pirate/hole.glb",
+  "thumbnail": "/catalog/731.webp",
+  "file": "/catalog/731.glb"
+ },
+ {
+  "name": "Mast ropes",
+  "category": "Pirate",
+  "kg": 2000,
+  "path": "3d/pirate/mast-ropes.glb",
+  "thumbnail": "/catalog/732.webp",
+  "file": "/catalog/732.glb"
+ },
+ {
+  "name": "Mast",
+  "category": "Pirate",
+  "kg": 2000,
+  "path": "3d/pirate/mast.glb",
+  "thumbnail": "/catalog/733.webp",
+  "file": "/catalog/733.glb"
+ },
+ {
+  "name": "Palm bend",
+  "category": "Pirate",
+  "kg": 600,
+  "path": "3d/pirate/palm-bend.glb",
+  "thumbnail": "/catalog/734.webp",
+  "file": "/catalog/734.glb"
+ },
+ {
+  "name": "Palm detailed bend",
+  "category": "Pirate",
+  "kg": 600,
+  "path": "3d/pirate/palm-detailed-bend.glb",
+  "thumbnail": "/catalog/735.webp",
+  "file": "/catalog/735.glb"
+ },
+ {
+  "name": "Patch grass foliage",
+  "category": "Pirate",
+  "kg": 10,
+  "path": "3d/pirate/patch-grass-foliage.glb",
+  "thumbnail": "/catalog/736.webp",
+  "file": "/catalog/736.glb"
+ },
+ {
+  "name": "Patch sand foliage",
+  "category": "Pirate",
+  "kg": 10,
+  "path": "3d/pirate/patch-sand-foliage.glb",
+  "thumbnail": "/catalog/737.webp",
+  "file": "/catalog/737.glb"
+ },
+ {
+  "name": "Patch sand",
+  "category": "Pirate",
+  "kg": 10,
+  "path": "3d/pirate/patch-sand.glb",
+  "thumbnail": "/catalog/738.webp",
+  "file": "/catalog/738.glb"
+ },
+ {
+  "name": "Rocks a",
+  "category": "Pirate",
+  "kg": 800,
+  "path": "3d/pirate/rocks-a.glb",
+  "thumbnail": "/catalog/739.webp",
+  "file": "/catalog/739.glb"
+ },
+ {
+  "name": "Rocks b",
+  "category": "Pirate",
+  "kg": 800,
+  "path": "3d/pirate/rocks-b.glb",
+  "thumbnail": "/catalog/740.webp",
+  "file": "/catalog/740.glb"
+ },
+ {
+  "name": "Rocks c",
+  "category": "Pirate",
+  "kg": 800,
+  "path": "3d/pirate/rocks-c.glb",
+  "thumbnail": "/catalog/741.webp",
+  "file": "/catalog/741.glb"
+ },
+ {
+  "name": "Rocks sand a",
+  "category": "Pirate",
+  "kg": 800,
+  "path": "3d/pirate/rocks-sand-a.glb",
+  "thumbnail": "/catalog/742.webp",
+  "file": "/catalog/742.glb"
+ },
+ {
+  "name": "Rocks sand b",
+  "category": "Pirate",
+  "kg": 800,
+  "path": "3d/pirate/rocks-sand-b.glb",
+  "thumbnail": "/catalog/743.webp",
+  "file": "/catalog/743.glb"
+ },
+ {
+  "name": "Rocks sand c",
+  "category": "Pirate",
+  "kg": 800,
+  "path": "3d/pirate/rocks-sand-c.glb",
+  "thumbnail": "/catalog/744.webp",
+  "file": "/catalog/744.glb"
+ },
+ {
+  "name": "Ship ghost",
+  "category": "Pirate",
+  "kg": 150000,
+  "path": "3d/pirate/ship-ghost.glb",
+  "thumbnail": "/catalog/745.webp",
+  "file": "/catalog/745.glb"
+ },
+ {
+  "name": "Ship medium",
+  "category": "Pirate",
+  "kg": 150000,
+  "path": "3d/pirate/ship-medium.glb",
+  "thumbnail": "/catalog/746.webp",
+  "file": "/catalog/746.glb"
+ },
+ {
+  "name": "Ship pirate large",
+  "category": "Pirate",
+  "kg": 350000,
+  "path": "3d/pirate/ship-pirate-large.glb",
+  "thumbnail": "/catalog/747.webp",
+  "file": "/catalog/747.glb"
+ },
+ {
+  "name": "Ship pirate medium",
+  "category": "Pirate",
+  "kg": 150000,
+  "path": "3d/pirate/ship-pirate-medium.glb",
+  "thumbnail": "/catalog/748.webp",
+  "file": "/catalog/748.glb"
+ },
+ {
+  "name": "Ship pirate small",
+  "category": "Pirate",
+  "kg": 35000,
+  "path": "3d/pirate/ship-pirate-small.glb",
+  "thumbnail": "/catalog/749.webp",
+  "file": "/catalog/749.glb"
+ },
+ {
+  "name": "Ship wreck",
+  "category": "Pirate",
+  "kg": 150000,
+  "path": "3d/pirate/ship-wreck.glb",
+  "thumbnail": "/catalog/750.webp",
+  "file": "/catalog/750.glb"
+ },
+ {
+  "name": "Tool paddle",
+  "category": "Pirate",
+  "kg": 2,
+  "path": "3d/pirate/tool-paddle.glb",
+  "thumbnail": "/catalog/751.webp",
+  "file": "/catalog/751.glb"
+ },
+ {
+  "name": "Tower base door",
+  "category": "Pirate",
+  "kg": 80000,
+  "path": "3d/pirate/tower-base-door.glb",
+  "thumbnail": "/catalog/752.webp",
+  "file": "/catalog/752.glb"
+ },
+ {
+  "name": "Tower base",
+  "category": "Pirate",
+  "kg": 80000,
+  "path": "3d/pirate/tower-base.glb",
+  "thumbnail": "/catalog/753.webp",
+  "file": "/catalog/753.glb"
+ },
+ {
+  "name": "Tower complete large",
+  "category": "Pirate",
+  "kg": 500000,
+  "path": "3d/pirate/tower-complete-large.glb",
+  "thumbnail": "/catalog/754.webp",
+  "file": "/catalog/754.glb"
+ },
+ {
+  "name": "Tower complete small",
+  "category": "Pirate",
+  "kg": 200000,
+  "path": "3d/pirate/tower-complete-small.glb",
+  "thumbnail": "/catalog/755.webp",
+  "file": "/catalog/755.glb"
+ },
+ {
+  "name": "Tower middle windows",
+  "category": "Pirate",
+  "kg": 80000,
+  "path": "3d/pirate/tower-middle-windows.glb",
+  "thumbnail": "/catalog/756.webp",
+  "file": "/catalog/756.glb"
+ },
+ {
+  "name": "Tower middle",
+  "category": "Pirate",
+  "kg": 80000,
+  "path": "3d/pirate/tower-middle.glb",
+  "thumbnail": "/catalog/757.webp",
+  "file": "/catalog/757.glb"
+ },
+ {
+  "name": "Tower top",
+  "category": "Pirate",
+  "kg": 80000,
+  "path": "3d/pirate/tower-top.glb",
+  "thumbnail": "/catalog/758.webp",
+  "file": "/catalog/758.glb"
+ },
+ {
+  "name": "Tower watch",
+  "category": "Pirate",
+  "kg": 80000,
+  "path": "3d/pirate/tower-watch.glb",
+  "thumbnail": "/catalog/759.webp",
+  "file": "/catalog/759.glb"
+ },
+ {
+  "name": "Banner tower red",
+  "category": "Racing",
+  "kg": 500,
+  "path": "3d/racing/bannerTowerRed.glb",
+  "thumbnail": "/catalog/760.webp",
+  "file": "/catalog/760.glb"
+ },
+ {
+  "name": "Camera exclusive",
+  "category": "Racing",
+  "kg": 8,
+  "path": "3d/racing/camera_exclusive.glb",
+  "thumbnail": "/catalog/761.webp",
+  "file": "/catalog/761.glb"
+ },
+ {
+  "name": "Flag checkers",
+  "category": "Racing",
+  "kg": 5,
+  "path": "3d/racing/flagCheckers.glb",
+  "thumbnail": "/catalog/762.webp",
+  "file": "/catalog/762.glb"
+ },
+ {
+  "name": "Flag checkers small",
+  "category": "Racing",
+  "kg": 2,
+  "path": "3d/racing/flagCheckersSmall.glb",
+  "thumbnail": "/catalog/763.webp",
+  "file": "/catalog/763.glb"
+ },
+ {
+  "name": "Flag green",
+  "category": "Racing",
+  "kg": 5,
+  "path": "3d/racing/flagGreen.glb",
+  "thumbnail": "/catalog/764.webp",
+  "file": "/catalog/764.glb"
+ },
+ {
+  "name": "Grand stand",
+  "category": "Racing",
+  "kg": 25000,
+  "path": "3d/racing/grandStand.glb",
+  "thumbnail": "/catalog/765.webp",
+  "file": "/catalog/765.glb"
+ },
+ {
+  "name": "Grand stand round",
+  "category": "Racing",
+  "kg": 25000,
+  "path": "3d/racing/grandStandRound.glb",
+  "thumbnail": "/catalog/766.webp",
+  "file": "/catalog/766.glb"
+ },
+ {
+  "name": "Light post large",
+  "category": "Racing",
+  "kg": 350,
+  "path": "3d/racing/lightPostLarge.glb",
+  "thumbnail": "/catalog/767.webp",
+  "file": "/catalog/767.glb"
+ },
+ {
+  "name": "Light red",
+  "category": "Racing",
+  "kg": 15,
+  "path": "3d/racing/lightRed.glb",
+  "thumbnail": "/catalog/768.webp",
+  "file": "/catalog/768.glb"
+ },
+ {
+  "name": "Overhead",
+  "category": "Racing",
+  "kg": 3000,
+  "path": "3d/racing/overhead.glb",
+  "thumbnail": "/catalog/769.webp",
+  "file": "/catalog/769.glb"
+ },
+ {
+  "name": "Overhead lights",
+  "category": "Racing",
+  "kg": 3000,
+  "path": "3d/racing/overheadLights.glb",
+  "thumbnail": "/catalog/770.webp",
+  "file": "/catalog/770.glb"
+ },
+ {
+  "name": "Overhead round",
+  "category": "Racing",
+  "kg": 3000,
+  "path": "3d/racing/overheadRound.glb",
+  "thumbnail": "/catalog/771.webp",
+  "file": "/catalog/771.glb"
+ },
+ {
+  "name": "Race car green",
+  "category": "Racing",
+  "kg": 800,
+  "path": "3d/racing/raceCarGreen.glb",
+  "thumbnail": "/catalog/772.webp",
+  "file": "/catalog/772.glb"
+ },
+ {
+  "name": "Race car orange",
+  "category": "Racing",
+  "kg": 800,
+  "path": "3d/racing/raceCarOrange.glb",
+  "thumbnail": "/catalog/773.webp",
+  "file": "/catalog/773.glb"
+ },
+ {
+  "name": "Race car red",
+  "category": "Racing",
+  "kg": 800,
+  "path": "3d/racing/raceCarRed.glb",
+  "thumbnail": "/catalog/774.webp",
+  "file": "/catalog/774.glb"
+ },
+ {
+  "name": "Race car white",
+  "category": "Racing",
+  "kg": 800,
+  "path": "3d/racing/raceCarWhite.glb",
+  "thumbnail": "/catalog/775.webp",
+  "file": "/catalog/775.glb"
+ },
+ {
+  "name": "Radar equipment",
+  "category": "Racing",
+  "kg": 35,
+  "path": "3d/racing/radarEquipment.glb",
+  "thumbnail": "/catalog/776.webp",
+  "file": "/catalog/776.glb"
+ },
+ {
+  "name": "Rail double",
+  "category": "Racing",
+  "kg": 150,
+  "path": "3d/racing/railDouble.glb",
+  "thumbnail": "/catalog/777.webp",
+  "file": "/catalog/777.glb"
+ },
+ {
+  "name": "Tent closed",
+  "category": "Racing",
+  "kg": 30,
+  "path": "3d/racing/tentClosed.glb",
+  "thumbnail": "/catalog/778.webp",
+  "file": "/catalog/778.glb"
+ },
+ {
+  "name": "Tent closed long",
+  "category": "Racing",
+  "kg": 60,
+  "path": "3d/racing/tentClosedLong.glb",
+  "thumbnail": "/catalog/779.webp",
+  "file": "/catalog/779.glb"
+ },
+ {
+  "name": "Balcony ladder top",
+  "category": "Retro Urban",
+  "kg": 35,
+  "path": "3d/retro-urban/balcony-ladder-top.glb",
+  "thumbnail": "/catalog/780.webp",
+  "file": "/catalog/780.glb"
+ },
+ {
+  "name": "Detail awning small",
+  "category": "Retro Urban",
+  "kg": 15,
+  "path": "3d/retro-urban/detail-awning-small.glb",
+  "thumbnail": "/catalog/781.webp",
+  "file": "/catalog/781.glb"
+ },
+ {
+  "name": "Detail awning wide",
+  "category": "Retro Urban",
+  "kg": 35,
+  "path": "3d/retro-urban/detail-awning-wide.glb",
+  "thumbnail": "/catalog/782.webp",
+  "file": "/catalog/782.glb"
+ },
+ {
+  "name": "Detail barrier strong damaged",
+  "category": "Retro Urban",
+  "kg": 100,
+  "path": "3d/retro-urban/detail-barrier-strong-damaged.glb",
+  "thumbnail": "/catalog/783.webp",
+  "file": "/catalog/783.glb"
+ },
+ {
+  "name": "Detail barrier strong type a",
+  "category": "Retro Urban",
+  "kg": 100,
+  "path": "3d/retro-urban/detail-barrier-strong-type-a.glb",
+  "thumbnail": "/catalog/784.webp",
+  "file": "/catalog/784.glb"
+ },
+ {
+  "name": "Detail barrier type a",
+  "category": "Retro Urban",
+  "kg": 25,
+  "path": "3d/retro-urban/detail-barrier-type-a.glb",
+  "thumbnail": "/catalog/785.webp",
+  "file": "/catalog/785.glb"
+ },
+ {
+  "name": "Detail barrier type b",
+  "category": "Retro Urban",
+  "kg": 25,
+  "path": "3d/retro-urban/detail-barrier-type-b.glb",
+  "thumbnail": "/catalog/786.webp",
+  "file": "/catalog/786.glb"
+ },
+ {
+  "name": "Detail beam",
+  "category": "Retro Urban",
+  "kg": 80,
+  "path": "3d/retro-urban/detail-beam.glb",
+  "thumbnail": "/catalog/787.webp",
+  "file": "/catalog/787.glb"
+ },
+ {
+  "name": "Detail bench",
+  "category": "Retro Urban",
+  "kg": 70,
+  "path": "3d/retro-urban/detail-bench.glb",
+  "thumbnail": "/catalog/788.webp",
+  "file": "/catalog/788.glb"
+ },
+ {
+  "name": "Detail block",
+  "category": "Retro Urban",
+  "kg": 20,
+  "path": "3d/retro-urban/detail-block.glb",
+  "thumbnail": "/catalog/789.webp",
+  "file": "/catalog/789.glb"
+ },
+ {
+  "name": "Detail bricks type b",
+  "category": "Retro Urban",
+  "kg": 30,
+  "path": "3d/retro-urban/detail-bricks-type-b.glb",
+  "thumbnail": "/catalog/790.webp",
+  "file": "/catalog/790.glb"
+ },
+ {
+  "name": "Detail cables type a",
+  "category": "Retro Urban",
+  "kg": 10,
+  "path": "3d/retro-urban/detail-cables-type-a.glb",
+  "thumbnail": "/catalog/791.webp",
+  "file": "/catalog/791.glb"
+ },
+ {
+  "name": "Detail cables type b",
+  "category": "Retro Urban",
+  "kg": 10,
+  "path": "3d/retro-urban/detail-cables-type-b.glb",
+  "thumbnail": "/catalog/792.webp",
+  "file": "/catalog/792.glb"
+ },
+ {
+  "name": "Detail light traffic",
+  "category": "Retro Urban",
+  "kg": 25,
+  "path": "3d/retro-urban/detail-light-traffic.glb",
+  "thumbnail": "/catalog/793.webp",
+  "file": "/catalog/793.glb"
+ },
+ {
+  "name": "Door type a",
+  "category": "Retro Urban",
+  "kg": 45,
+  "path": "3d/retro-urban/door-type-a.glb",
+  "thumbnail": "/catalog/794.webp",
+  "file": "/catalog/794.glb"
+ },
+ {
+  "name": "Door type b",
+  "category": "Retro Urban",
+  "kg": 45,
+  "path": "3d/retro-urban/door-type-b.glb",
+  "thumbnail": "/catalog/795.webp",
+  "file": "/catalog/795.glb"
+ },
+ {
+  "name": "Grass hill",
+  "category": "Retro Urban",
+  "kg": 2000,
+  "path": "3d/retro-urban/grass-hill.glb",
+  "thumbnail": "/catalog/796.webp",
+  "file": "/catalog/796.glb"
+ },
+ {
+  "name": "Pallet small",
+  "category": "Retro Urban",
+  "kg": 15,
+  "path": "3d/retro-urban/pallet-small.glb",
+  "thumbnail": "/catalog/797.webp",
+  "file": "/catalog/797.glb"
+ },
+ {
+  "name": "Scaffolding poles",
+  "category": "Retro Urban",
+  "kg": 35,
+  "path": "3d/retro-urban/scaffolding-poles.glb",
+  "thumbnail": "/catalog/798.webp",
+  "file": "/catalog/798.glb"
+ },
+ {
+  "name": "Scaffolding structure",
+  "category": "Retro Urban",
+  "kg": 250,
+  "path": "3d/retro-urban/scaffolding-structure.glb",
+  "thumbnail": "/catalog/799.webp",
+  "file": "/catalog/799.glb"
+ },
+ {
+  "name": "Tree large",
+  "category": "Retro Urban",
+  "kg": 3500,
+  "path": "3d/retro-urban/tree-large.glb",
+  "thumbnail": "/catalog/800.webp",
+  "file": "/catalog/800.glb"
+ },
+ {
+  "name": "Tree park large",
+  "category": "Retro Urban",
+  "kg": 3500,
+  "path": "3d/retro-urban/tree-park-large.glb",
+  "thumbnail": "/catalog/801.webp",
+  "file": "/catalog/801.glb"
+ },
+ {
+  "name": "Tree park pine large",
+  "category": "Retro Urban",
+  "kg": 3500,
+  "path": "3d/retro-urban/tree-park-pine-large.glb",
+  "thumbnail": "/catalog/802.webp",
+  "file": "/catalog/802.glb"
+ },
+ {
+  "name": "Tree pine large",
+  "category": "Retro Urban",
+  "kg": 3500,
+  "path": "3d/retro-urban/tree-pine-large.glb",
+  "thumbnail": "/catalog/803.webp",
+  "file": "/catalog/803.glb"
+ },
+ {
+  "name": "Tree pine small",
+  "category": "Retro Urban",
+  "kg": 300,
+  "path": "3d/retro-urban/tree-pine-small.glb",
+  "thumbnail": "/catalog/804.webp",
+  "file": "/catalog/804.glb"
+ },
+ {
+  "name": "Truck green cargo",
+  "category": "Retro Urban",
+  "kg": 7500,
+  "path": "3d/retro-urban/truck-green-cargo.glb",
+  "thumbnail": "/catalog/805.webp",
+  "file": "/catalog/805.glb"
+ },
+ {
+  "name": "Truck green",
+  "category": "Retro Urban",
+  "kg": 5500,
+  "path": "3d/retro-urban/truck-green.glb",
+  "thumbnail": "/catalog/806.webp",
+  "file": "/catalog/806.glb"
+ },
+ {
+  "name": "Window small type a",
+  "category": "Retro Urban",
+  "kg": 15,
+  "path": "3d/retro-urban/window-small-type-a.glb",
+  "thumbnail": "/catalog/807.webp",
+  "file": "/catalog/807.glb"
+ },
+ {
+  "name": "Window wide type c",
+  "category": "Retro Urban",
+  "kg": 45,
+  "path": "3d/retro-urban/window-wide-type-c.glb",
+  "thumbnail": "/catalog/808.webp",
+  "file": "/catalog/808.glb"
+ },
+ {
+  "name": "Alien",
+  "category": "Space",
+  "kg": 70,
+  "path": "3d/space/alien.glb",
+  "thumbnail": "/catalog/809.webp",
+  "file": "/catalog/809.glb"
+ },
+ {
+  "name": "Astronaut a",
+  "category": "Space",
+  "kg": 120,
+  "path": "3d/space/astronautA.glb",
+  "thumbnail": "/catalog/810.webp",
+  "file": "/catalog/810.glb"
+ },
+ {
+  "name": "Astronaut b",
+  "category": "Space",
+  "kg": 120,
+  "path": "3d/space/astronautB.glb",
+  "thumbnail": "/catalog/811.webp",
+  "file": "/catalog/811.glb"
+ },
+ {
+  "name": "Barrels",
+  "category": "Space",
+  "kg": 200,
+  "path": "3d/space/barrels.glb",
+  "thumbnail": "/catalog/812.webp",
+  "file": "/catalog/812.glb"
+ },
+ {
+  "name": "Chimney detailed",
+  "category": "Space",
+  "kg": 500,
+  "path": "3d/space/chimney_detailed.glb",
+  "thumbnail": "/catalog/813.webp",
+  "file": "/catalog/813.glb"
+ },
+ {
+  "name": "Corridor",
+  "category": "Space",
+  "kg": 5000,
+  "path": "3d/space/corridor.glb",
+  "thumbnail": "/catalog/814.webp",
+  "file": "/catalog/814.glb"
+ },
+ {
+  "name": "Corridor detailed",
+  "category": "Space",
+  "kg": 5000,
+  "path": "3d/space/corridor_detailed.glb",
+  "thumbnail": "/catalog/815.webp",
+  "file": "/catalog/815.glb"
+ },
+ {
+  "name": "Corridor open",
+  "category": "Space",
+  "kg": 5000,
+  "path": "3d/space/corridor_open.glb",
+  "thumbnail": "/catalog/816.webp",
+  "file": "/catalog/816.glb"
+ },
+ {
+  "name": "Corridor split",
+  "category": "Space",
+  "kg": 5000,
+  "path": "3d/space/corridor_split.glb",
+  "thumbnail": "/catalog/817.webp",
+  "file": "/catalog/817.glb"
+ },
+ {
+  "name": "Craft cargo b",
+  "category": "Space",
+  "kg": 25000,
+  "path": "3d/space/craft_cargoB.glb",
+  "thumbnail": "/catalog/818.webp",
+  "file": "/catalog/818.glb"
+ },
+ {
+  "name": "Craft miner",
+  "category": "Space",
+  "kg": 12000,
+  "path": "3d/space/craft_miner.glb",
+  "thumbnail": "/catalog/819.webp",
+  "file": "/catalog/819.glb"
+ },
+ {
+  "name": "Craft racer",
+  "category": "Space",
+  "kg": 5000,
+  "path": "3d/space/craft_racer.glb",
+  "thumbnail": "/catalog/820.webp",
+  "file": "/catalog/820.glb"
+ },
+ {
+  "name": "Desk chair",
+  "category": "Space",
+  "kg": 15,
+  "path": "3d/space/desk_chair.glb",
+  "thumbnail": "/catalog/821.webp",
+  "file": "/catalog/821.glb"
+ },
+ {
+  "name": "Desk chair stool",
+  "category": "Space",
+  "kg": 6,
+  "path": "3d/space/desk_chairStool.glb",
+  "thumbnail": "/catalog/822.webp",
+  "file": "/catalog/822.glb"
+ },
+ {
+  "name": "Desk computer screen",
+  "category": "Space",
+  "kg": 8,
+  "path": "3d/space/desk_computerScreen.glb",
+  "thumbnail": "/catalog/823.webp",
+  "file": "/catalog/823.glb"
+ },
+ {
+  "name": "Machine barrel",
+  "category": "Space",
+  "kg": 100,
+  "path": "3d/space/machine_barrel.glb",
+  "thumbnail": "/catalog/824.webp",
+  "file": "/catalog/824.glb"
+ },
+ {
+  "name": "Machine barrel large",
+  "category": "Space",
+  "kg": 300,
+  "path": "3d/space/machine_barrelLarge.glb",
+  "thumbnail": "/catalog/825.webp",
+  "file": "/catalog/825.glb"
+ },
+ {
+  "name": "Machine generator large",
+  "category": "Space",
+  "kg": 3000,
+  "path": "3d/space/machine_generatorLarge.glb",
+  "thumbnail": "/catalog/826.webp",
+  "file": "/catalog/826.glb"
+ },
+ {
+  "name": "Machine wireless",
+  "category": "Space",
+  "kg": 100,
+  "path": "3d/space/machine_wireless.glb",
+  "thumbnail": "/catalog/827.webp",
+  "file": "/catalog/827.glb"
+ },
+ {
+  "name": "Machine wireless cable",
+  "category": "Space",
+  "kg": 100,
+  "path": "3d/space/machine_wirelessCable.glb",
+  "thumbnail": "/catalog/828.webp",
+  "file": "/catalog/828.glb"
+ },
+ {
+  "name": "Monorail train box",
+  "category": "Space",
+  "kg": 25000,
+  "path": "3d/space/monorail_trainBox.glb",
+  "thumbnail": "/catalog/829.webp",
+  "file": "/catalog/829.glb"
+ },
+ {
+  "name": "Monorail train flat",
+  "category": "Space",
+  "kg": 25000,
+  "path": "3d/space/monorail_trainFlat.glb",
+  "thumbnail": "/catalog/830.webp",
+  "file": "/catalog/830.glb"
+ },
+ {
+  "name": "Monorail train passenger",
+  "category": "Space",
+  "kg": 25000,
+  "path": "3d/space/monorail_trainPassenger.glb",
+  "thumbnail": "/catalog/831.webp",
+  "file": "/catalog/831.glb"
+ },
+ {
+  "name": "Rail",
+  "category": "Space",
+  "kg": 400,
+  "path": "3d/space/rail.glb",
+  "thumbnail": "/catalog/832.webp",
+  "file": "/catalog/832.glb"
+ },
+ {
+  "name": "Rail middle",
+  "category": "Space",
+  "kg": 400,
+  "path": "3d/space/rail_middle.glb",
+  "thumbnail": "/catalog/833.webp",
+  "file": "/catalog/833.glb"
+ },
+ {
+  "name": "Rock",
+  "category": "Space",
+  "kg": 200,
+  "path": "3d/space/rock.glb",
+  "thumbnail": "/catalog/834.webp",
+  "file": "/catalog/834.glb"
+ },
+ {
+  "name": "Rock crystals",
+  "category": "Space",
+  "kg": 200,
+  "path": "3d/space/rock_crystals.glb",
+  "thumbnail": "/catalog/835.webp",
+  "file": "/catalog/835.glb"
+ },
+ {
+  "name": "Rock crystals large a",
+  "category": "Space",
+  "kg": 1500,
+  "path": "3d/space/rock_crystalsLargeA.glb",
+  "thumbnail": "/catalog/836.webp",
+  "file": "/catalog/836.glb"
+ },
+ {
+  "name": "Rock crystals large b",
+  "category": "Space",
+  "kg": 1500,
+  "path": "3d/space/rock_crystalsLargeB.glb",
+  "thumbnail": "/catalog/837.webp",
+  "file": "/catalog/837.glb"
+ },
+ {
+  "name": "Rocket base b",
+  "category": "Space",
+  "kg": 200,
+  "path": "3d/space/rocket_baseB.glb",
+  "thumbnail": "/catalog/838.webp",
+  "file": "/catalog/838.glb"
+ },
+ {
+  "name": "Rocket fins a",
+  "category": "Space",
+  "kg": 200,
+  "path": "3d/space/rocket_finsA.glb",
+  "thumbnail": "/catalog/839.webp",
+  "file": "/catalog/839.glb"
+ },
+ {
+  "name": "Rocket fuel b",
+  "category": "Space",
+  "kg": 200,
+  "path": "3d/space/rocket_fuelB.glb",
+  "thumbnail": "/catalog/840.webp",
+  "file": "/catalog/840.glb"
+ },
+ {
+  "name": "Rocks small a",
+  "category": "Space",
+  "kg": 200,
+  "path": "3d/space/rocks_smallA.glb",
+  "thumbnail": "/catalog/841.webp",
+  "file": "/catalog/841.glb"
+ },
+ {
+  "name": "Rover",
+  "category": "Space",
+  "kg": 1200,
+  "path": "3d/space/rover.glb",
+  "thumbnail": "/catalog/842.webp",
+  "file": "/catalog/842.glb"
+ },
+ {
+  "name": "Satellite dish",
+  "category": "Space",
+  "kg": 300,
+  "path": "3d/space/satelliteDish.glb",
+  "thumbnail": "/catalog/843.webp",
+  "file": "/catalog/843.glb"
+ },
+ {
+  "name": "Satellite dish detailed",
+  "category": "Space",
+  "kg": 300,
+  "path": "3d/space/satelliteDish_detailed.glb",
+  "thumbnail": "/catalog/844.webp",
+  "file": "/catalog/844.glb"
+ },
+ {
+  "name": "Satellite dish large",
+  "category": "Space",
+  "kg": 3000,
+  "path": "3d/space/satelliteDish_large.glb",
+  "thumbnail": "/catalog/845.webp",
+  "file": "/catalog/845.glb"
+ },
+ {
+  "name": "Structure closed",
+  "category": "Space",
+  "kg": 8000,
+  "path": "3d/space/structure_closed.glb",
+  "thumbnail": "/catalog/846.webp",
+  "file": "/catalog/846.glb"
+ },
+ {
+  "name": "Structure detailed",
+  "category": "Space",
+  "kg": 8000,
+  "path": "3d/space/structure_detailed.glb",
+  "thumbnail": "/catalog/847.webp",
+  "file": "/catalog/847.glb"
+ },
+ {
+  "name": "Structure diagonal",
+  "category": "Space",
+  "kg": 8000,
+  "path": "3d/space/structure_diagonal.glb",
+  "thumbnail": "/catalog/848.webp",
+  "file": "/catalog/848.glb"
+ },
+ {
+  "name": "Supports low",
+  "category": "Space",
+  "kg": 500,
+  "path": "3d/space/supports_low.glb",
+  "thumbnail": "/catalog/849.webp",
+  "file": "/catalog/849.glb"
+ },
+ {
+  "name": "Terrain",
+  "category": "Space",
+  "kg": 100000,
+  "path": "3d/space/terrain.glb",
+  "thumbnail": "/catalog/850.webp",
+  "file": "/catalog/850.glb"
+ },
+ {
+  "name": "Terrain ramp large",
+  "category": "Space",
+  "kg": 100000,
+  "path": "3d/space/terrain_rampLarge.glb",
+  "thumbnail": "/catalog/851.webp",
+  "file": "/catalog/851.glb"
+ },
+ {
+  "name": "Turret single",
+  "category": "Space",
+  "kg": 500,
+  "path": "3d/space/turret_single.glb",
+  "thumbnail": "/catalog/852.webp",
+  "file": "/catalog/852.glb"
+ },
+ {
+  "name": "Weapon gun",
+  "category": "Space",
+  "kg": 4,
+  "path": "3d/space/weapon_gun.glb",
+  "thumbnail": "/catalog/853.webp",
+  "file": "/catalog/853.glb"
+ },
+ {
+  "name": "Barrel open",
+  "category": "Survival",
+  "kg": 20,
+  "path": "3d/survival/barrel-open.glb",
+  "thumbnail": "/catalog/854.webp",
+  "file": "/catalog/854.glb"
+ },
+ {
+  "name": "Bedroll frame",
+  "category": "Survival",
+  "kg": 6,
+  "path": "3d/survival/bedroll-frame.glb",
+  "thumbnail": "/catalog/855.webp",
+  "file": "/catalog/855.glb"
+ },
+ {
+  "name": "Bedroll packed",
+  "category": "Survival",
+  "kg": 2,
+  "path": "3d/survival/bedroll-packed.glb",
+  "thumbnail": "/catalog/856.webp",
+  "file": "/catalog/856.glb"
+ },
+ {
+  "name": "Bedroll",
+  "category": "Survival",
+  "kg": 2,
+  "path": "3d/survival/bedroll.glb",
+  "thumbnail": "/catalog/857.webp",
+  "file": "/catalog/857.glb"
+ },
+ {
+  "name": "Bottle large",
+  "category": "Survival",
+  "kg": 0.8,
+  "path": "3d/survival/bottle-large.glb",
+  "thumbnail": "/catalog/858.webp",
+  "file": "/catalog/858.glb"
+ },
+ {
+  "name": "Bottle",
+  "category": "Survival",
+  "kg": 0.3,
+  "path": "3d/survival/bottle.glb",
+  "thumbnail": "/catalog/859.webp",
+  "file": "/catalog/859.glb"
+ },
+ {
+  "name": "Box large open",
+  "category": "Survival",
+  "kg": 20,
+  "path": "3d/survival/box-large-open.glb",
+  "thumbnail": "/catalog/860.webp",
+  "file": "/catalog/860.glb"
+ },
+ {
+  "name": "Box large",
+  "category": "Survival",
+  "kg": 20,
+  "path": "3d/survival/box-large.glb",
+  "thumbnail": "/catalog/861.webp",
+  "file": "/catalog/861.glb"
+ },
+ {
+  "name": "Box open",
+  "category": "Survival",
+  "kg": 8,
+  "path": "3d/survival/box-open.glb",
+  "thumbnail": "/catalog/862.webp",
+  "file": "/catalog/862.glb"
+ },
+ {
+  "name": "Box",
+  "category": "Survival",
+  "kg": 8,
+  "path": "3d/survival/box.glb",
+  "thumbnail": "/catalog/863.webp",
+  "file": "/catalog/863.glb"
+ },
+ {
+  "name": "Bucket",
+  "category": "Survival",
+  "kg": 2,
+  "path": "3d/survival/bucket.glb",
+  "thumbnail": "/catalog/864.webp",
+  "file": "/catalog/864.glb"
+ },
+ {
+  "name": "Campfire fishing stand",
+  "category": "Survival",
+  "kg": 20,
+  "path": "3d/survival/campfire-fishing-stand.glb",
+  "thumbnail": "/catalog/865.webp",
+  "file": "/catalog/865.glb"
+ },
+ {
+  "name": "Campfire pit",
+  "category": "Survival",
+  "kg": 80,
+  "path": "3d/survival/campfire-pit.glb",
+  "thumbnail": "/catalog/866.webp",
+  "file": "/catalog/866.glb"
+ },
+ {
+  "name": "Campfire stand",
+  "category": "Survival",
+  "kg": 20,
+  "path": "3d/survival/campfire-stand.glb",
+  "thumbnail": "/catalog/867.webp",
+  "file": "/catalog/867.glb"
+ },
+ {
+  "name": "Chest",
+  "category": "Survival",
+  "kg": 25,
+  "path": "3d/survival/chest.glb",
+  "thumbnail": "/catalog/868.webp",
+  "file": "/catalog/868.glb"
+ },
+ {
+  "name": "Fish large",
+  "category": "Survival",
+  "kg": 8,
+  "path": "3d/survival/fish-large.glb",
+  "thumbnail": "/catalog/869.webp",
+  "file": "/catalog/869.glb"
+ },
+ {
+  "name": "Grass large",
+  "category": "Survival",
+  "kg": 0.3,
+  "path": "3d/survival/grass-large.glb",
+  "thumbnail": "/catalog/870.webp",
+  "file": "/catalog/870.glb"
+ },
+ {
+  "name": "Grass",
+  "category": "Survival",
+  "kg": 0.3,
+  "path": "3d/survival/grass.glb",
+  "thumbnail": "/catalog/871.webp",
+  "file": "/catalog/871.glb"
+ },
+ {
+  "name": "Metal panel narrow",
+  "category": "Survival",
+  "kg": 20,
+  "path": "3d/survival/metal-panel-narrow.glb",
+  "thumbnail": "/catalog/872.webp",
+  "file": "/catalog/872.glb"
+ },
+ {
+  "name": "Metal panel screws half",
+  "category": "Survival",
+  "kg": 20,
+  "path": "3d/survival/metal-panel-screws-half.glb",
+  "thumbnail": "/catalog/873.webp",
+  "file": "/catalog/873.glb"
+ },
+ {
+  "name": "Metal panel screws narrow",
+  "category": "Survival",
+  "kg": 20,
+  "path": "3d/survival/metal-panel-screws-narrow.glb",
+  "thumbnail": "/catalog/874.webp",
+  "file": "/catalog/874.glb"
+ },
+ {
+  "name": "Metal panel screws",
+  "category": "Survival",
+  "kg": 40,
+  "path": "3d/survival/metal-panel-screws.glb",
+  "thumbnail": "/catalog/875.webp",
+  "file": "/catalog/875.glb"
+ },
+ {
+  "name": "Metal panel",
+  "category": "Survival",
+  "kg": 40,
+  "path": "3d/survival/metal-panel.glb",
+  "thumbnail": "/catalog/876.webp",
+  "file": "/catalog/876.glb"
+ },
+ {
+  "name": "Patch grass large",
+  "category": "Survival",
+  "kg": 4,
+  "path": "3d/survival/patch-grass-large.glb",
+  "thumbnail": "/catalog/877.webp",
+  "file": "/catalog/877.glb"
+ },
+ {
+  "name": "Patch grass",
+  "category": "Survival",
+  "kg": 1,
+  "path": "3d/survival/patch-grass.glb",
+  "thumbnail": "/catalog/878.webp",
+  "file": "/catalog/878.glb"
+ },
+ {
+  "name": "Resource planks",
+  "category": "Survival",
+  "kg": 25,
+  "path": "3d/survival/resource-planks.glb",
+  "thumbnail": "/catalog/879.webp",
+  "file": "/catalog/879.glb"
+ },
+ {
+  "name": "Resource stone large",
+  "category": "Survival",
+  "kg": 35,
+  "path": "3d/survival/resource-stone-large.glb",
+  "thumbnail": "/catalog/880.webp",
+  "file": "/catalog/880.glb"
+ },
+ {
+  "name": "Resource stone",
+  "category": "Survival",
+  "kg": 8,
+  "path": "3d/survival/resource-stone.glb",
+  "thumbnail": "/catalog/881.webp",
+  "file": "/catalog/881.glb"
+ },
+ {
+  "name": "Resource wood",
+  "category": "Survival",
+  "kg": 25,
+  "path": "3d/survival/resource-wood.glb",
+  "thumbnail": "/catalog/882.webp",
+  "file": "/catalog/882.glb"
+ },
+ {
+  "name": "Rock a",
+  "category": "Survival",
+  "kg": 700,
+  "path": "3d/survival/rock-a.glb",
+  "thumbnail": "/catalog/883.webp",
+  "file": "/catalog/883.glb"
+ },
+ {
+  "name": "Rock b",
+  "category": "Survival",
+  "kg": 700,
+  "path": "3d/survival/rock-b.glb",
+  "thumbnail": "/catalog/884.webp",
+  "file": "/catalog/884.glb"
+ },
+ {
+  "name": "Rock c",
+  "category": "Survival",
+  "kg": 700,
+  "path": "3d/survival/rock-c.glb",
+  "thumbnail": "/catalog/885.webp",
+  "file": "/catalog/885.glb"
+ },
+ {
+  "name": "Rock flat grass",
+  "category": "Survival",
+  "kg": 700,
+  "path": "3d/survival/rock-flat-grass.glb",
+  "thumbnail": "/catalog/886.webp",
+  "file": "/catalog/886.glb"
+ },
+ {
+  "name": "Rock flat",
+  "category": "Survival",
+  "kg": 700,
+  "path": "3d/survival/rock-flat.glb",
+  "thumbnail": "/catalog/887.webp",
+  "file": "/catalog/887.glb"
+ },
+ {
+  "name": "Rock sand a",
+  "category": "Survival",
+  "kg": 700,
+  "path": "3d/survival/rock-sand-a.glb",
+  "thumbnail": "/catalog/888.webp",
+  "file": "/catalog/888.glb"
+ },
+ {
+  "name": "Rock sand b",
+  "category": "Survival",
+  "kg": 700,
+  "path": "3d/survival/rock-sand-b.glb",
+  "thumbnail": "/catalog/889.webp",
+  "file": "/catalog/889.glb"
+ },
+ {
+  "name": "Rock sand c",
+  "category": "Survival",
+  "kg": 700,
+  "path": "3d/survival/rock-sand-c.glb",
+  "thumbnail": "/catalog/890.webp",
+  "file": "/catalog/890.glb"
+ },
+ {
+  "name": "Signpost single",
+  "category": "Survival",
+  "kg": 15,
+  "path": "3d/survival/signpost-single.glb",
+  "thumbnail": "/catalog/891.webp",
+  "file": "/catalog/891.glb"
+ },
+ {
+  "name": "Signpost",
+  "category": "Survival",
+  "kg": 15,
+  "path": "3d/survival/signpost.glb",
+  "thumbnail": "/catalog/892.webp",
+  "file": "/catalog/892.glb"
+ },
+ {
+  "name": "Structure canvas",
+  "category": "Survival",
+  "kg": 40,
+  "path": "3d/survival/structure-canvas.glb",
+  "thumbnail": "/catalog/893.webp",
+  "file": "/catalog/893.glb"
+ },
+ {
+  "name": "Structure metal doorway",
+  "category": "Survival",
+  "kg": 100,
+  "path": "3d/survival/structure-metal-doorway.glb",
+  "thumbnail": "/catalog/894.webp",
+  "file": "/catalog/894.glb"
+ },
+ {
+  "name": "Structure metal",
+  "category": "Survival",
+  "kg": 100,
+  "path": "3d/survival/structure-metal.glb",
+  "thumbnail": "/catalog/895.webp",
+  "file": "/catalog/895.glb"
+ },
+ {
+  "name": "Structure",
+  "category": "Survival",
+  "kg": 40,
+  "path": "3d/survival/structure.glb",
+  "thumbnail": "/catalog/896.webp",
+  "file": "/catalog/896.glb"
+ },
+ {
+  "name": "Tent canvas half",
+  "category": "Survival",
+  "kg": 4,
+  "path": "3d/survival/tent-canvas-half.glb",
+  "thumbnail": "/catalog/897.webp",
+  "file": "/catalog/897.glb"
+ },
+ {
+  "name": "Tent canvas",
+  "category": "Survival",
+  "kg": 8,
+  "path": "3d/survival/tent-canvas.glb",
+  "thumbnail": "/catalog/898.webp",
+  "file": "/catalog/898.glb"
+ },
+ {
+  "name": "Tent",
+  "category": "Survival",
+  "kg": 8,
+  "path": "3d/survival/tent.glb",
+  "thumbnail": "/catalog/899.webp",
+  "file": "/catalog/899.glb"
+ },
+ {
+  "name": "Tool axe upgraded",
+  "category": "Survival",
+  "kg": 2.5,
+  "path": "3d/survival/tool-axe-upgraded.glb",
+  "thumbnail": "/catalog/900.webp",
+  "file": "/catalog/900.glb"
+ },
+ {
+  "name": "Tool axe",
+  "category": "Survival",
+  "kg": 2.5,
+  "path": "3d/survival/tool-axe.glb",
+  "thumbnail": "/catalog/901.webp",
+  "file": "/catalog/901.glb"
+ },
+ {
+  "name": "Tool hammer upgraded",
+  "category": "Survival",
+  "kg": 1.2,
+  "path": "3d/survival/tool-hammer-upgraded.glb",
+  "thumbnail": "/catalog/902.webp",
+  "file": "/catalog/902.glb"
+ },
+ {
+  "name": "Tool hammer",
+  "category": "Survival",
+  "kg": 1.2,
+  "path": "3d/survival/tool-hammer.glb",
+  "thumbnail": "/catalog/903.webp",
+  "file": "/catalog/903.glb"
+ },
+ {
+  "name": "Tool hoe upgraded",
+  "category": "Survival",
+  "kg": 2.5,
+  "path": "3d/survival/tool-hoe-upgraded.glb",
+  "thumbnail": "/catalog/904.webp",
+  "file": "/catalog/904.glb"
+ },
+ {
+  "name": "Tool hoe",
+  "category": "Survival",
+  "kg": 2.5,
+  "path": "3d/survival/tool-hoe.glb",
+  "thumbnail": "/catalog/905.webp",
+  "file": "/catalog/905.glb"
+ },
+ {
+  "name": "Tool pickaxe upgraded",
+  "category": "Survival",
+  "kg": 2.5,
+  "path": "3d/survival/tool-pickaxe-upgraded.glb",
+  "thumbnail": "/catalog/906.webp",
+  "file": "/catalog/906.glb"
+ },
+ {
+  "name": "Tool pickaxe",
+  "category": "Survival",
+  "kg": 2.5,
+  "path": "3d/survival/tool-pickaxe.glb",
+  "thumbnail": "/catalog/907.webp",
+  "file": "/catalog/907.glb"
+ },
+ {
+  "name": "Tool shovel upgraded",
+  "category": "Survival",
+  "kg": 2.5,
+  "path": "3d/survival/tool-shovel-upgraded.glb",
+  "thumbnail": "/catalog/908.webp",
+  "file": "/catalog/908.glb"
+ },
+ {
+  "name": "Tool shovel",
+  "category": "Survival",
+  "kg": 2.5,
+  "path": "3d/survival/tool-shovel.glb",
+  "thumbnail": "/catalog/909.webp",
+  "file": "/catalog/909.glb"
+ },
+ {
+  "name": "Tree autumn tall",
+  "category": "Survival",
+  "kg": 3000,
+  "path": "3d/survival/tree-autumn-tall.glb",
+  "thumbnail": "/catalog/910.webp",
+  "file": "/catalog/910.glb"
+ },
+ {
+  "name": "Tree autumn trunk",
+  "category": "Survival",
+  "kg": 700,
+  "path": "3d/survival/tree-autumn-trunk.glb",
+  "thumbnail": "/catalog/911.webp",
+  "file": "/catalog/911.glb"
+ },
+ {
+  "name": "Tree autumn",
+  "category": "Survival",
+  "kg": 1500,
+  "path": "3d/survival/tree-autumn.glb",
+  "thumbnail": "/catalog/912.webp",
+  "file": "/catalog/912.glb"
+ },
+ {
+  "name": "Tree log small",
+  "category": "Survival",
+  "kg": 60,
+  "path": "3d/survival/tree-log-small.glb",
+  "thumbnail": "/catalog/913.webp",
+  "file": "/catalog/913.glb"
+ },
+ {
+  "name": "Tree log",
+  "category": "Survival",
+  "kg": 300,
+  "path": "3d/survival/tree-log.glb",
+  "thumbnail": "/catalog/914.webp",
+  "file": "/catalog/914.glb"
+ },
+ {
+  "name": "Tree tall",
+  "category": "Survival",
+  "kg": 3000,
+  "path": "3d/survival/tree-tall.glb",
+  "thumbnail": "/catalog/915.webp",
+  "file": "/catalog/915.glb"
+ },
+ {
+  "name": "Tree trunk",
+  "category": "Survival",
+  "kg": 700,
+  "path": "3d/survival/tree-trunk.glb",
+  "thumbnail": "/catalog/916.webp",
+  "file": "/catalog/916.glb"
+ },
+ {
+  "name": "Tree",
+  "category": "Survival",
+  "kg": 1500,
+  "path": "3d/survival/tree.glb",
+  "thumbnail": "/catalog/917.webp",
+  "file": "/catalog/917.glb"
+ },
+ {
+  "name": "Workbench grind",
+  "category": "Survival",
+  "kg": 80,
+  "path": "3d/survival/workbench-grind.glb",
+  "thumbnail": "/catalog/918.webp",
+  "file": "/catalog/918.glb"
+ },
+ {
+  "name": "Workbench",
+  "category": "Survival",
+  "kg": 80,
+  "path": "3d/survival/workbench.glb",
+  "thumbnail": "/catalog/919.webp",
+  "file": "/catalog/919.glb"
+ },
+ {
+  "name": "Train carriage box",
+  "category": "Train",
+  "kg": 25000,
+  "path": "3d/train/train-carriage-box.glb",
+  "thumbnail": "/catalog/920.webp",
+  "file": "/catalog/920.glb"
+ },
+ {
+  "name": "Train carriage container blue",
+  "category": "Train",
+  "kg": 30000,
+  "path": "3d/train/train-carriage-container-blue.glb",
+  "thumbnail": "/catalog/921.webp",
+  "file": "/catalog/921.glb"
+ },
+ {
+  "name": "Train carriage container green",
+  "category": "Train",
+  "kg": 30000,
+  "path": "3d/train/train-carriage-container-green.glb",
+  "thumbnail": "/catalog/922.webp",
+  "file": "/catalog/922.glb"
+ },
+ {
+  "name": "Train carriage container red",
+  "category": "Train",
+  "kg": 30000,
+  "path": "3d/train/train-carriage-container-red.glb",
+  "thumbnail": "/catalog/923.webp",
+  "file": "/catalog/923.glb"
+ },
+ {
+  "name": "Train carriage dirt",
+  "category": "Train",
+  "kg": 75000,
+  "path": "3d/train/train-carriage-dirt.glb",
+  "thumbnail": "/catalog/924.webp",
+  "file": "/catalog/924.glb"
+ },
+ {
+  "name": "Train carriage flatbed wood",
+  "category": "Train",
+  "kg": 25000,
+  "path": "3d/train/train-carriage-flatbed-wood.glb",
+  "thumbnail": "/catalog/925.webp",
+  "file": "/catalog/925.glb"
+ },
+ {
+  "name": "Train carriage flatbed",
+  "category": "Train",
+  "kg": 25000,
+  "path": "3d/train/train-carriage-flatbed.glb",
+  "thumbnail": "/catalog/926.webp",
+  "file": "/catalog/926.glb"
+ },
+ {
+  "name": "Train carriage tank large",
+  "category": "Train",
+  "kg": 30000,
+  "path": "3d/train/train-carriage-tank-large.glb",
+  "thumbnail": "/catalog/927.webp",
+  "file": "/catalog/927.glb"
+ },
+ {
+  "name": "Train carriage tank",
+  "category": "Train",
+  "kg": 30000,
+  "path": "3d/train/train-carriage-tank.glb",
+  "thumbnail": "/catalog/928.webp",
+  "file": "/catalog/928.glb"
+ },
+ {
+  "name": "Train connector",
+  "category": "Train",
+  "kg": 150,
+  "path": "3d/train/train-connector.glb",
+  "thumbnail": "/catalog/929.webp",
+  "file": "/catalog/929.glb"
+ },
+ {
+  "name": "Train diesel b",
+  "category": "Train",
+  "kg": 100000,
+  "path": "3d/train/train-diesel-b.glb",
+  "thumbnail": "/catalog/930.webp",
+  "file": "/catalog/930.glb"
+ },
+ {
+  "name": "Train diesel box b",
+  "category": "Train",
+  "kg": 100000,
+  "path": "3d/train/train-diesel-box-b.glb",
+  "thumbnail": "/catalog/931.webp",
+  "file": "/catalog/931.glb"
+ },
+ {
+  "name": "Train diesel box c",
+  "category": "Train",
+  "kg": 100000,
+  "path": "3d/train/train-diesel-box-c.glb",
+  "thumbnail": "/catalog/932.webp",
+  "file": "/catalog/932.glb"
+ },
+ {
+  "name": "Train diesel c",
+  "category": "Train",
+  "kg": 100000,
+  "path": "3d/train/train-diesel-c.glb",
+  "thumbnail": "/catalog/933.webp",
+  "file": "/catalog/933.glb"
+ },
+ {
+  "name": "Train electric bullet a",
+  "category": "Train",
+  "kg": 45000,
+  "path": "3d/train/train-electric-bullet-a.glb",
+  "thumbnail": "/catalog/934.webp",
+  "file": "/catalog/934.glb"
+ },
+ {
+  "name": "Train electric bullet c",
+  "category": "Train",
+  "kg": 45000,
+  "path": "3d/train/train-electric-bullet-c.glb",
+  "thumbnail": "/catalog/935.webp",
+  "file": "/catalog/935.glb"
+ },
+ {
+  "name": "Train electric city b",
+  "category": "Train",
+  "kg": 45000,
+  "path": "3d/train/train-electric-city-b.glb",
+  "thumbnail": "/catalog/936.webp",
+  "file": "/catalog/936.glb"
+ },
+ {
+  "name": "Train electric city c",
+  "category": "Train",
+  "kg": 45000,
+  "path": "3d/train/train-electric-city-c.glb",
+  "thumbnail": "/catalog/937.webp",
+  "file": "/catalog/937.glb"
+ },
+ {
+  "name": "Train electric double c",
+  "category": "Train",
+  "kg": 45000,
+  "path": "3d/train/train-electric-double-c.glb",
+  "thumbnail": "/catalog/938.webp",
+  "file": "/catalog/938.glb"
+ },
+ {
+  "name": "Train electric square c",
+  "category": "Train",
+  "kg": 45000,
+  "path": "3d/train/train-electric-square-c.glb",
+  "thumbnail": "/catalog/939.webp",
+  "file": "/catalog/939.glb"
+ },
+ {
+  "name": "Train electric subway a",
+  "category": "Train",
+  "kg": 45000,
+  "path": "3d/train/train-electric-subway-a.glb",
+  "thumbnail": "/catalog/940.webp",
+  "file": "/catalog/940.glb"
+ },
+ {
+  "name": "Train electric subway b",
+  "category": "Train",
+  "kg": 45000,
+  "path": "3d/train/train-electric-subway-b.glb",
+  "thumbnail": "/catalog/941.webp",
+  "file": "/catalog/941.glb"
+ },
+ {
+  "name": "Train locomotive a",
+  "category": "Train",
+  "kg": 100000,
+  "path": "3d/train/train-locomotive-a.glb",
+  "thumbnail": "/catalog/942.webp",
+  "file": "/catalog/942.glb"
+ },
+ {
+  "name": "Train locomotive passenger a",
+  "category": "Train",
+  "kg": 100000,
+  "path": "3d/train/train-locomotive-passenger-a.glb",
+  "thumbnail": "/catalog/943.webp",
+  "file": "/catalog/943.glb"
+ },
+ {
+  "name": "Train locomotive passenger b",
+  "category": "Train",
+  "kg": 100000,
+  "path": "3d/train/train-locomotive-passenger-b.glb",
+  "thumbnail": "/catalog/944.webp",
+  "file": "/catalog/944.glb"
+ },
+ {
+  "name": "Train tram modern",
+  "category": "Train",
+  "kg": 40000,
+  "path": "3d/train/train-tram-modern.glb",
+  "thumbnail": "/catalog/945.webp",
+  "file": "/catalog/945.glb"
+ },
+ {
+  "name": "Arrow standing",
+  "category": "Watercraft",
+  "kg": 5,
+  "path": "3d/watercraft/arrow-standing.glb",
+  "thumbnail": "/catalog/946.webp",
+  "file": "/catalog/946.glb"
+ },
+ {
+  "name": "Arrow",
+  "category": "Watercraft",
+  "kg": 5,
+  "path": "3d/watercraft/arrow.glb",
+  "thumbnail": "/catalog/947.webp",
+  "file": "/catalog/947.glb"
+ },
+ {
+  "name": "Boat fan",
+  "category": "Watercraft",
+  "kg": 800,
+  "path": "3d/watercraft/boat-fan.glb",
+  "thumbnail": "/catalog/948.webp",
+  "file": "/catalog/948.glb"
+ },
+ {
+  "name": "Boat fishing small",
+  "category": "Watercraft",
+  "kg": 1200,
+  "path": "3d/watercraft/boat-fishing-small.glb",
+  "thumbnail": "/catalog/949.webp",
+  "file": "/catalog/949.glb"
+ },
+ {
+  "name": "Boat house a",
+  "category": "Watercraft",
+  "kg": 15000,
+  "path": "3d/watercraft/boat-house-a.glb",
+  "thumbnail": "/catalog/950.webp",
+  "file": "/catalog/950.glb"
+ },
+ {
+  "name": "Boat house b",
+  "category": "Watercraft",
+  "kg": 15000,
+  "path": "3d/watercraft/boat-house-b.glb",
+  "thumbnail": "/catalog/951.webp",
+  "file": "/catalog/951.glb"
+ },
+ {
+  "name": "Boat house c",
+  "category": "Watercraft",
+  "kg": 15000,
+  "path": "3d/watercraft/boat-house-c.glb",
+  "thumbnail": "/catalog/952.webp",
+  "file": "/catalog/952.glb"
+ },
+ {
+  "name": "Boat house d",
+  "category": "Watercraft",
+  "kg": 15000,
+  "path": "3d/watercraft/boat-house-d.glb",
+  "thumbnail": "/catalog/953.webp",
+  "file": "/catalog/953.glb"
+ },
+ {
+  "name": "Boat row large",
+  "category": "Watercraft",
+  "kg": 100,
+  "path": "3d/watercraft/boat-row-large.glb",
+  "thumbnail": "/catalog/954.webp",
+  "file": "/catalog/954.glb"
+ },
+ {
+  "name": "Boat row small",
+  "category": "Watercraft",
+  "kg": 40,
+  "path": "3d/watercraft/boat-row-small.glb",
+  "thumbnail": "/catalog/955.webp",
+  "file": "/catalog/955.glb"
+ },
+ {
+  "name": "Boat sail a",
+  "category": "Watercraft",
+  "kg": 5000,
+  "path": "3d/watercraft/boat-sail-a.glb",
+  "thumbnail": "/catalog/956.webp",
+  "file": "/catalog/956.glb"
+ },
+ {
+  "name": "Boat sail b",
+  "category": "Watercraft",
+  "kg": 5000,
+  "path": "3d/watercraft/boat-sail-b.glb",
+  "thumbnail": "/catalog/957.webp",
+  "file": "/catalog/957.glb"
+ },
+ {
+  "name": "Boat speed a",
+  "category": "Watercraft",
+  "kg": 1800,
+  "path": "3d/watercraft/boat-speed-a.glb",
+  "thumbnail": "/catalog/958.webp",
+  "file": "/catalog/958.glb"
+ },
+ {
+  "name": "Boat speed b",
+  "category": "Watercraft",
+  "kg": 1800,
+  "path": "3d/watercraft/boat-speed-b.glb",
+  "thumbnail": "/catalog/959.webp",
+  "file": "/catalog/959.glb"
+ },
+ {
+  "name": "Boat speed c",
+  "category": "Watercraft",
+  "kg": 1800,
+  "path": "3d/watercraft/boat-speed-c.glb",
+  "thumbnail": "/catalog/960.webp",
+  "file": "/catalog/960.glb"
+ },
+ {
+  "name": "Boat speed d",
+  "category": "Watercraft",
+  "kg": 1800,
+  "path": "3d/watercraft/boat-speed-d.glb",
+  "thumbnail": "/catalog/961.webp",
+  "file": "/catalog/961.glb"
+ },
+ {
+  "name": "Boat speed e",
+  "category": "Watercraft",
+  "kg": 1800,
+  "path": "3d/watercraft/boat-speed-e.glb",
+  "thumbnail": "/catalog/962.webp",
+  "file": "/catalog/962.glb"
+ },
+ {
+  "name": "Boat speed f",
+  "category": "Watercraft",
+  "kg": 1800,
+  "path": "3d/watercraft/boat-speed-f.glb",
+  "thumbnail": "/catalog/963.webp",
+  "file": "/catalog/963.glb"
+ },
+ {
+  "name": "Boat speed g",
+  "category": "Watercraft",
+  "kg": 1800,
+  "path": "3d/watercraft/boat-speed-g.glb",
+  "thumbnail": "/catalog/964.webp",
+  "file": "/catalog/964.glb"
+ },
+ {
+  "name": "Boat speed h",
+  "category": "Watercraft",
+  "kg": 1800,
+  "path": "3d/watercraft/boat-speed-h.glb",
+  "thumbnail": "/catalog/965.webp",
+  "file": "/catalog/965.glb"
+ },
+ {
+  "name": "Boat speed i",
+  "category": "Watercraft",
+  "kg": 1800,
+  "path": "3d/watercraft/boat-speed-i.glb",
+  "thumbnail": "/catalog/966.webp",
+  "file": "/catalog/966.glb"
+ },
+ {
+  "name": "Boat speed j",
+  "category": "Watercraft",
+  "kg": 1800,
+  "path": "3d/watercraft/boat-speed-j.glb",
+  "thumbnail": "/catalog/967.webp",
+  "file": "/catalog/967.glb"
+ },
+ {
+  "name": "Boat tow a",
+  "category": "Watercraft",
+  "kg": 150000,
+  "path": "3d/watercraft/boat-tow-a.glb",
+  "thumbnail": "/catalog/968.webp",
+  "file": "/catalog/968.glb"
+ },
+ {
+  "name": "Boat tow b",
+  "category": "Watercraft",
+  "kg": 150000,
+  "path": "3d/watercraft/boat-tow-b.glb",
+  "thumbnail": "/catalog/969.webp",
+  "file": "/catalog/969.glb"
+ },
+ {
+  "name": "Boat tug a",
+  "category": "Watercraft",
+  "kg": 150000,
+  "path": "3d/watercraft/boat-tug-a.glb",
+  "thumbnail": "/catalog/970.webp",
+  "file": "/catalog/970.glb"
+ },
+ {
+  "name": "Boat tug b",
+  "category": "Watercraft",
+  "kg": 150000,
+  "path": "3d/watercraft/boat-tug-b.glb",
+  "thumbnail": "/catalog/971.webp",
+  "file": "/catalog/971.glb"
+ },
+ {
+  "name": "Boat tug c",
+  "category": "Watercraft",
+  "kg": 150000,
+  "path": "3d/watercraft/boat-tug-c.glb",
+  "thumbnail": "/catalog/972.webp",
+  "file": "/catalog/972.glb"
+ },
+ {
+  "name": "Buoy flag",
+  "category": "Watercraft",
+  "kg": 30,
+  "path": "3d/watercraft/buoy-flag.glb",
+  "thumbnail": "/catalog/973.webp",
+  "file": "/catalog/973.glb"
+ },
+ {
+  "name": "Buoy",
+  "category": "Watercraft",
+  "kg": 30,
+  "path": "3d/watercraft/buoy.glb",
+  "thumbnail": "/catalog/974.webp",
+  "file": "/catalog/974.glb"
+ },
+ {
+  "name": "Cargo container a",
+  "category": "Watercraft",
+  "kg": 3500,
+  "path": "3d/watercraft/cargo-container-a.glb",
+  "thumbnail": "/catalog/975.webp",
+  "file": "/catalog/975.glb"
+ },
+ {
+  "name": "Cargo container b",
+  "category": "Watercraft",
+  "kg": 3500,
+  "path": "3d/watercraft/cargo-container-b.glb",
+  "thumbnail": "/catalog/976.webp",
+  "file": "/catalog/976.glb"
+ },
+ {
+  "name": "Cargo container c",
+  "category": "Watercraft",
+  "kg": 3500,
+  "path": "3d/watercraft/cargo-container-c.glb",
+  "thumbnail": "/catalog/977.webp",
+  "file": "/catalog/977.glb"
+ },
+ {
+  "name": "Cargo pile a",
+  "category": "Watercraft",
+  "kg": 8000,
+  "path": "3d/watercraft/cargo-pile-a.glb",
+  "thumbnail": "/catalog/978.webp",
+  "file": "/catalog/978.glb"
+ },
+ {
+  "name": "Cargo pile b",
+  "category": "Watercraft",
+  "kg": 8000,
+  "path": "3d/watercraft/cargo-pile-b.glb",
+  "thumbnail": "/catalog/979.webp",
+  "file": "/catalog/979.glb"
+ },
+ {
+  "name": "Gate finish",
+  "category": "Watercraft",
+  "kg": 500,
+  "path": "3d/watercraft/gate-finish.glb",
+  "thumbnail": "/catalog/980.webp",
+  "file": "/catalog/980.glb"
+ },
+ {
+  "name": "Gate",
+  "category": "Watercraft",
+  "kg": 500,
+  "path": "3d/watercraft/gate.glb",
+  "thumbnail": "/catalog/981.webp",
+  "file": "/catalog/981.glb"
+ },
+ {
+  "name": "Ramp wide",
+  "category": "Watercraft",
+  "kg": 3000,
+  "path": "3d/watercraft/ramp-wide.glb",
+  "thumbnail": "/catalog/982.webp",
+  "file": "/catalog/982.glb"
+ },
+ {
+  "name": "Ramp",
+  "category": "Watercraft",
+  "kg": 1500,
+  "path": "3d/watercraft/ramp.glb",
+  "thumbnail": "/catalog/983.webp",
+  "file": "/catalog/983.glb"
+ },
+ {
+  "name": "Ship cargo a",
+  "category": "Watercraft",
+  "kg": 15000000,
+  "path": "3d/watercraft/ship-cargo-a.glb",
+  "thumbnail": "/catalog/984.webp",
+  "file": "/catalog/984.glb"
+ },
+ {
+  "name": "Ship cargo b",
+  "category": "Watercraft",
+  "kg": 15000000,
+  "path": "3d/watercraft/ship-cargo-b.glb",
+  "thumbnail": "/catalog/985.webp",
+  "file": "/catalog/985.glb"
+ },
+ {
+  "name": "Ship cargo c",
+  "category": "Watercraft",
+  "kg": 15000000,
+  "path": "3d/watercraft/ship-cargo-c.glb",
+  "thumbnail": "/catalog/986.webp",
+  "file": "/catalog/986.glb"
+ },
+ {
+  "name": "Ship large",
+  "category": "Watercraft",
+  "kg": 4000000,
+  "path": "3d/watercraft/ship-large.glb",
+  "thumbnail": "/catalog/987.webp",
+  "file": "/catalog/987.glb"
+ },
+ {
+  "name": "Ship ocean liner small",
+  "category": "Watercraft",
+  "kg": 12000000,
+  "path": "3d/watercraft/ship-ocean-liner-small.glb",
+  "thumbnail": "/catalog/988.webp",
+  "file": "/catalog/988.glb"
+ },
+ {
+  "name": "Ship ocean liner",
+  "category": "Watercraft",
+  "kg": 60000000,
+  "path": "3d/watercraft/ship-ocean-liner.glb",
+  "thumbnail": "/catalog/989.webp",
+  "file": "/catalog/989.glb"
+ },
+ {
+  "name": "Ship small ghost",
+  "category": "Watercraft",
+  "kg": 150000,
+  "path": "3d/watercraft/ship-small-ghost.glb",
+  "thumbnail": "/catalog/990.webp",
+  "file": "/catalog/990.glb"
+ },
+ {
+  "name": "Ship small",
+  "category": "Watercraft",
+  "kg": 150000,
+  "path": "3d/watercraft/ship-small.glb",
+  "thumbnail": "/catalog/991.webp",
+  "file": "/catalog/991.glb"
+ }
+]

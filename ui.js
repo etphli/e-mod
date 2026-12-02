@@ -118,23 +118,38 @@ new MutationObserver(syncTally).observe(state, {
 });
 
 /* ---------- Mode buttons get shortcut hints once src.js creates them ---------- */
+// Each mode button shows its number key in the corner (1 Orbit, 2 Place, ...).
 const modes = $("modes");
-new MutationObserver(() =>
+const labelModes = () =>
   [...modes.children].forEach((b, i) => {
-    b.setAttribute("aria-keyshortcuts", String(i + 1));
-    b.title = b.textContent.trim() + " (" + (i + 1) + ")";
-  }),
-).observe(modes, { childList: true });
+    if (b.querySelector(".key")) return;
+    const n = String(i + 1);
+    b.setAttribute("aria-keyshortcuts", n);
+    b.title = b.textContent.trim() + " (" + n + ")";
+    const key = document.createElement("kbd");
+    key.className = "key";
+    key.setAttribute("aria-hidden", "true");
+    key.textContent = n;
+    b.append(key);
+  });
+new MutationObserver(labelModes).observe(modes, { childList: true });
+labelModes();
 
 /* ---------- Keyboard ---------- */
 const byPanel = (name) => toggles.find((b) => b.dataset.panel === name);
+// Fields that take typed characters. Radios, checkboxes, sliders and buttons
+// still get shortcuts so keyboard users can move between them and the scene.
+const typing = (t) =>
+  t instanceof Element &&
+  (t.isContentEditable ||
+    t.matches(
+      "textarea, select, input:not([type=radio], [type=checkbox], [type=range], [type=button], [type=submit], [type=reset])",
+    ));
 window.addEventListener("keydown", (e) => {
-  if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (e.defaultPrevented || e.isComposing || e.metaKey || e.ctrlKey || e.altKey)
+    return;
   const t = e.target;
   if (document.querySelector("dialog[open]")) return;
-  // Let text-like fields keep their keys; radios and sliders still get shortcuts.
-  if (t.matches?.("input[type=number], input[type=text], select, textarea"))
-    return;
   if (e.key === "Escape") {
     const open = toggles.filter(isOpen);
     if (!open.length) return;
@@ -144,11 +159,20 @@ window.addEventListener("keydown", (e) => {
     if (focusedIn) focusedIn.focus();
     return;
   }
+  if (typing(t)) return;
   const k = e.key.toLowerCase();
   const panel = { l: "library", e: "environment", p: "physics" }[k];
   if (panel) {
     e.preventDefault();
     togglePanel(byPanel(panel));
+  } else if (e.key === "/") {
+    // Jump straight to object search.
+    const search = $("lib-search");
+    if (!search) return;
+    e.preventDefault();
+    openPanel(byPanel("library"));
+    search.focus();
+    search.select();
   } else if (/^[1-9]$/.test(e.key) && modes.children[+e.key - 1]) {
     e.preventDefault();
     modes.children[+e.key - 1].click();

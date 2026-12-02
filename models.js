@@ -69,7 +69,7 @@ const scans = [
   ["cardboard_box_01", 1.2, 1.1, 1.6],
   ["metal_toolbox", 1.4, 0.82, 0.76],
 ];
-export async function loadModel(i) {
+export async function loadModel(i, lowDetail = false) {
   const spec = scans[i];
   if (!spec)
     return {
@@ -81,7 +81,7 @@ export async function loadModel(i) {
     };
   const [name, w, h, d] = spec;
   const { scene } = await new GLTFLoader().loadAsync(
-    "/assets/" + name + ".glb",
+    (lowDetail ? "/lod/" : "/assets/") + name + ".glb",
   );
   scene.updateMatrixWorld(true);
   const parts = [];
