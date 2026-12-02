@@ -1,0 +1,1063 @@
+[
+  {
+    "name": "Apollo Lunar Module",
+    "path": "3D Models/Apollo Lunar Module/Apollo Lunar Module.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Apollo%20Lunar%20Module/Apollo%20Lunar%20Module.glb",
+    "git_blob": "74b7b99a60f9903a0592fd763ed14482204e24d9",
+    "nasa_page": "https://science.nasa.gov/3d-resources/apollo-lunar-module/",
+    "credit": "NASA/Michael D. Carbajal",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Apollo Lunar Module.glb"
+    ]
+  },
+  {
+    "name": "Ingenuity Mars Helicopter",
+    "path": "3D Models/Ingenuity Mars Helicopter/Ingenuity Mars Helicopter.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Ingenuity%20Mars%20Helicopter/Ingenuity%20Mars%20Helicopter.glb",
+    "git_blob": "62dbbac41bed72d2300b036fcfe7be6994d12622",
+    "nasa_page": "https://science.nasa.gov/3d-resources/ingenuity-mars-helicopter/",
+    "credit": "NASA/Brian E. Kumanchik",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Ingenuity Mars Helicopter.glb"
+    ]
+  },
+  {
+    "name": "Perseverance Mars Rover",
+    "path": "3D Models/Mars 2020 Perseverance Rover/Mars 2020 Perseverance Rover.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Mars%202020%20Perseverance%20Rover/Mars%202020%20Perseverance%20Rover.glb",
+    "git_blob": "eb129b730235dd2c751417914b3fb4017d0e7895",
+    "nasa_page": "https://science.nasa.gov/3d-resources/mars-2020-perseverance-rover/",
+    "credit": "NASA/Jet Propulsion Laboratory",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Mars 2020 Perseverance Rover.glb"
+    ]
+  },
+  {
+    "name": "James Webb Space Telescope",
+    "path": "3D Models/James Webb Space Telescope (A)/James Webb Space Telescope (A).glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/James%20Webb%20Space%20Telescope%20%28A%29/James%20Webb%20Space%20Telescope%20%28A%29.glb",
+    "git_blob": "4c00d7b2565a0229dbdbac12b4caa469d359aaf1",
+    "nasa_page": "https://science.nasa.gov/3d-resources/james-webb-space-telescope-a/",
+    "credit": "NASA/Goddard Space Flight Center",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "James Webb Space Telescope (A).glb"
+    ]
+  },
+  {
+    "name": "Extravehicular Mobility Unit",
+    "path": "3D Models/Extravehicular Mobility Unit/Extravehicular Mobility Unit.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Extravehicular%20Mobility%20Unit/Extravehicular%20Mobility%20Unit.glb",
+    "git_blob": "b2be39a8e04a75dac6903a864ec25d919614f6b9",
+    "nasa_page": "https://science.nasa.gov/3d-resources/extravehicular-mobility-unit/",
+    "credit": "NASA/Michael D. Carbajal",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Extravehicular Mobility Unit.glb"
+    ]
+  },
+  {
+    "name": "Deep Space Network 70 m Antenna",
+    "path": "3D Models/Deep Space Network 70-meter/Deep Space Network 70-meter.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Deep%20Space%20Network%2070-meter/Deep%20Space%20Network%2070-meter.glb",
+    "git_blob": "6e0c684231470a83f6203c4a023bc243bbf73c62",
+    "nasa_page": "https://science.nasa.gov/3d-resources/deep-space-network-70-meter/",
+    "credit": "NASA/Brian E. Kumanchik; NASA/Christian A. Lopez",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Deep Space Network 70-meter.glb"
+    ]
+  },
+  {
+    "name": "Orion Crew Module",
+    "path": "3D Printing/Orion Capsule/Orion Capsule (no fbc).stl",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Printing/Orion%20Capsule/Orion%20Capsule%20%28no%20fbc%29.stl",
+    "git_blob": "7debf91e0ba09d69f7e1da2a700133bb2aa7c2a3",
+    "nasa_page": "https://science.nasa.gov/3d-resources/orion-capsule/",
+    "credit": "NASA 3D Resources",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Orion Capsule (stand).stl",
+      "Orion Capsule (plug).stl",
+      "Orion Capsule (no fbc).stl"
+    ]
+  },
+  {
+    "name": "EVA Ratchet",
+    "path": "3D Models/Ratchet/Ratchet.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Ratchet/Ratchet.glb",
+    "git_blob": "82461d1ee166e2f92d5cfb965c182cea19a00246",
+    "nasa_page": "https://science.nasa.gov/3d-resources/ratchet/",
+    "credit": "NASA/Ames Research Center",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Ratchet.glb"
+    ]
+  },
+  {
+    "name": "Space Shuttle Main Engine Nozzle",
+    "path": "3D Models/Space Shuttle (D)/Space Shuttle (D) eng.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Space%20Shuttle%20%28D%29/Space%20Shuttle%20%28D%29%20eng.glb",
+    "git_blob": "22a8e6250a09fb69e5ee2ed3da6f874339796098",
+    "nasa_page": "https://science.nasa.gov/3d-resources/space-shuttle-d/",
+    "credit": "NASA/Johnson Space Center",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Space Shuttle (D).glb",
+      "Space Shuttle (D) door-prt.glb",
+      "Space Shuttle (D) door-stb.glb",
+      "Space Shuttle (D) eng.glb",
+      "Space Shuttle (D) rcs.glb"
+    ]
+  },
+  {
+    "name": "NASA Crawler Transporter",
+    "path": "3D Models/Crawler/Crawler.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Crawler/Crawler.glb",
+    "git_blob": "aa71fa708c26ade797178e2380c9906dec9aeb9b",
+    "nasa_page": "https://science.nasa.gov/3d-resources/crawler/",
+    "credit": "NASA/Michael D. Carbajal",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Crawler.glb"
+    ]
+  },
+  {
+    "name": "Voyager Deep Space Probe",
+    "path": "3D Models/Voyager Probe (B)/Voyager Probe (B).glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Voyager%20Probe%20%28B%29/Voyager%20Probe%20%28B%29.glb",
+    "git_blob": "bb997a2f539b54574d6e24a8123855ecc83748ac",
+    "nasa_page": "https://science.nasa.gov/3d-resources/voyager-probe-b/",
+    "credit": "NASA/Michael D. Carbajal",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Voyager Probe (B).glb",
+      "Voyager Probe (B) (antenna).glb"
+    ]
+  },
+  {
+    "name": "Space Shuttle Orbiter",
+    "path": "3D Models/Space Shuttle (A)/Space Shuttle (A).glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Space%20Shuttle%20%28A%29/Space%20Shuttle%20%28A%29.glb",
+    "git_blob": "205e6d514451ab5731f8c19d565d4bece10d0ad0",
+    "nasa_page": "https://science.nasa.gov/3d-resources/space-shuttle-a/",
+    "credit": "NASA/Michael D. Carbajal",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Space Shuttle (A).glb"
+    ]
+  },
+  {
+    "name": "Viking Mars Lander",
+    "path": "3D Models/Viking Lander/Viking Lander.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Viking%20Lander/Viking%20Lander.glb",
+    "git_blob": "690059aa913f23b23ab9eea204f01a2676b44447",
+    "nasa_page": "https://science.nasa.gov/3d-resources/viking-lander/",
+    "credit": "NASA/Michael D. Carbajal",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Viking Lander.glb"
+    ]
+  },
+  {
+    "name": "InSight Mars Lander",
+    "path": "3D Models/InSight Cruise Lander/InSight Cruise Lander (arm deployed).glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/InSight%20Cruise%20Lander/InSight%20Cruise%20Lander%20%28arm%20deployed%29.glb",
+    "git_blob": "9356e2adfa5a6b6ec118f6e5bf92a1d65d6395fc",
+    "nasa_page": "https://science.nasa.gov/3d-resources/insight-cruise-lander/",
+    "credit": "NASA/Brian E. Kumanchik",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "InSight Cruise Lander (arm deployed).glb"
+    ]
+  },
+  {
+    "name": "Stardust Sample Return Spacecraft",
+    "path": "3D Models/Stardust/Stardust.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Stardust/Stardust.glb",
+    "git_blob": "9a2254423fcf3e98c899ecf5f6cc745fe35d4b93",
+    "nasa_page": "https://science.nasa.gov/3d-resources/stardust/",
+    "credit": "NASA/Brian E. Kumanchik; NASA/Christian A. Lopez",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Stardust.glb",
+      "Stardust capsule closed.glb",
+      "Stardust capsule.glb",
+      "Stardust without capsule.glb"
+    ]
+  },
+  {
+    "name": "Gemini Spacecraft",
+    "path": "3D Models/Gemini/Gemini.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Gemini/Gemini.glb",
+    "git_blob": "20ccde19aaea1fea4199c25490edaa97224178bb",
+    "nasa_page": "https://science.nasa.gov/3d-resources/gemini/",
+    "credit": "NASA 3D Resources",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Gemini.glb"
+    ]
+  },
+  {
+    "name": "Apollo-Soyuz Docked Spacecraft",
+    "path": "3D Models/Apollo Soyuz/Apollo Soyuz.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Apollo%20Soyuz/Apollo%20Soyuz.glb",
+    "git_blob": "5e1bd1e9d3c2c5f76c17eed35528a5084af80842",
+    "nasa_page": "https://science.nasa.gov/3d-resources/apollo-soyuz/",
+    "credit": "NASA/Michael D. Carbajal",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Apollo Soyuz.glb"
+    ]
+  },
+  {
+    "name": "NASA Mobile Launcher",
+    "path": "3D Models/Mobile Launcher/Mobile Launcher (assembled).glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Mobile%20Launcher/Mobile%20Launcher%20%28assembled%29.glb",
+    "git_blob": "89e8b63eab1ac75891961013fd6f2414ddc1807a",
+    "nasa_page": "https://science.nasa.gov/3d-resources/mobile-launcher/",
+    "credit": "NASA/Samuel H. Neblett",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Mobile Launcher (assembled).glb"
+    ]
+  },
+  {
+    "name": "Vehicle Assembly Building",
+    "path": "3D Models/Vehicle Assembly Building (VAB)/Vehicle Assembly Building (VAB).glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Vehicle%20Assembly%20Building%20%28VAB%29/Vehicle%20Assembly%20Building%20%28VAB%29.glb",
+    "git_blob": "4e0cc90ea97cc4b2365a2acdff596c4684b587c3",
+    "nasa_page": "https://science.nasa.gov/3d-resources/vehicle-assembly-building-vab/",
+    "credit": "NASA/Michael D. Carbajal",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Vehicle Assembly Building (VAB).glb"
+    ]
+  },
+  {
+    "name": "Antenna Radome",
+    "path": "3D Models/Radome/Radome.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Radome/Radome.glb",
+    "git_blob": "c5fdcbcc4ce42b56f79643dc067cc9293b2f529e",
+    "nasa_page": "https://science.nasa.gov/3d-resources/radome/",
+    "credit": "NASA/Ames Research Center",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Radome.glb"
+    ]
+  },
+  {
+    "name": "Astronaut Helmet",
+    "path": "3D Models/Helmet/Helmet.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Helmet/Helmet.glb",
+    "git_blob": "2da65ddb792a2b191d1dd9ea1e6ae975e6f4f598",
+    "nasa_page": "https://science.nasa.gov/3d-resources/helmet/",
+    "credit": "NASA/Ames Research Center",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Helmet.glb"
+    ]
+  },
+  {
+    "name": "EVA Grease Gun",
+    "path": "3D Models/Grease Gun/Grease gun.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Grease%20Gun/Grease%20gun.glb",
+    "git_blob": "6a526dcc5a23daacd35999636844c2e502db7382",
+    "nasa_page": "https://science.nasa.gov/3d-resources/grease-gun/",
+    "credit": "NASA/Ames Research Center",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Grease Gun.glb"
+    ]
+  },
+  {
+    "name": "NASA Tool Hammer",
+    "path": "3D Models/Hammer/Hammer.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Hammer/Hammer.glb",
+    "git_blob": "7c9d52c34c6346e48af017075d3530728c2ff8ae",
+    "nasa_page": "https://science.nasa.gov/3d-resources/hammer/",
+    "credit": "NASA/Ames Research Center",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Hammer.glb"
+    ]
+  },
+  {
+    "name": "EVA Wrench",
+    "path": "3D Models/Wrench/Wrench.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Wrench/Wrench.glb",
+    "git_blob": "7987945ac2f8b7075c3ba68241b7d63141399d44",
+    "nasa_page": "https://science.nasa.gov/3d-resources/wrench/",
+    "credit": "NASA/Ames Research Center",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Wrench.glb"
+    ]
+  },
+  {
+    "name": "EVA Safety Tether",
+    "path": "3D Models/Tether/Tether.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Tether/Tether.glb",
+    "git_blob": "04c5128025e01e333cdb7b718806eff44577ad34",
+    "nasa_page": "https://science.nasa.gov/3d-resources/tether/",
+    "credit": "NASA/Ames Research Center",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Tether.glb"
+    ]
+  },
+  {
+    "name": "Advanced Crew Escape Suit",
+    "path": "3D Models/Advanced Crew Escape Suit/Advanced Crew Escape Suit.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Advanced%20Crew%20Escape%20Suit/Advanced%20Crew%20Escape%20Suit.glb",
+    "git_blob": "c1b5232cc9495a53f1238b29eed66fa7260271eb",
+    "nasa_page": "https://science.nasa.gov/3d-resources/advanced-crew-escape-suit/",
+    "credit": "NASA/Michael D. Carbajal",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Advanced Crew Escape Suit.glb"
+    ]
+  },
+  {
+    "name": "Space Shuttle Orbiter Docking System",
+    "path": "3D Models/Space Shuttle Parts/Orbiter Docking System.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Space%20Shuttle%20Parts/Orbiter%20Docking%20System.glb",
+    "git_blob": "75450dd0fcd3c79466f0a75bc5110fe3e39fab63",
+    "nasa_page": "https://science.nasa.gov/3d-resources/space-shuttle-parts/",
+    "credit": "NASA/Johnson Space Center",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "External tank.glb",
+      "EVA suit.glb",
+      "Orbiter Docking System.glb",
+      "Payload.glb",
+      "Solid Rocket Booster.glb"
+    ]
+  },
+  {
+    "name": "Robonaut 2",
+    "path": "3D Models/Robonaut 2/Robonaut 2.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Robonaut%202/Robonaut%202.glb",
+    "git_blob": "33fd8fc4002502f0207127dcf0facebdd31b5059",
+    "nasa_page": "https://science.nasa.gov/3d-resources/robonaut-2/",
+    "credit": "NASA/JSC/Integrated Graphics, Operations, and Analysis Laboratory",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Robonaut 2.glb"
+    ]
+  },
+  {
+    "name": "RASSOR Regolith Excavator",
+    "path": "3D Models/Regolith Advanced Surface Systems Operations Robot (RASSOR)/Regolith Advanced Surface Systems Operations Robot (RASSOR).glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Regolith%20Advanced%20Surface%20Systems%20Operations%20Robot%20%28RASSOR%29/Regolith%20Advanced%20Surface%20Systems%20Operations%20Robot%20%28RASSOR%29.glb",
+    "git_blob": "c16358f680b04e7422d130f9753cecdd0e39370a",
+    "nasa_page": "https://science.nasa.gov/3d-resources/regolith-advanced-surface-systems-operations-robot-rassor/",
+    "credit": "NASA/Dewey L. Smith; NASA/Jason M. Schuler",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Regolith Advanced Surface Systems Operations Robot (RASSOR).glb"
+    ]
+  },
+  {
+    "name": "Space Exploration Vehicle Prototype",
+    "path": "3D Models/Space Exploration Vehicle/Space Exploration Vehicle.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Space%20Exploration%20Vehicle/Space%20Exploration%20Vehicle.glb",
+    "git_blob": "b141311f6c4ed7684a3c4a81bafc40e20b67c5df",
+    "nasa_page": "https://science.nasa.gov/3d-resources/space-exploration-vehicle/",
+    "credit": "NASA/LaRC/Advanced Concepts Lab",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Space Exploration Vehicle.glb"
+    ]
+  },
+  {
+    "name": "International Space Station",
+    "path": "3D Models/International Space Station (ISS) (B)/International Space Station (ISS) (B).glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/International%20Space%20Station%20%28ISS%29%20%28B%29/International%20Space%20Station%20%28ISS%29%20%28B%29.glb",
+    "git_blob": "884cdf03d96b28285c1cdfdd34fcfd4f5de0021d",
+    "nasa_page": "https://science.nasa.gov/3d-resources/international-space-station-iss-b/",
+    "credit": "NASA/Michael D. Carbajal",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "International Space Station (ISS) (B).glb"
+    ]
+  },
+  {
+    "name": "Saturn V Launch Vehicle",
+    "path": "3D Models/Saturn V/Saturn V.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Saturn%20V/Saturn%20V.glb",
+    "git_blob": "1299e866c174346d0967cd3fd3250f81515fd522",
+    "nasa_page": "https://science.nasa.gov/3d-resources/saturn-v/",
+    "credit": "NASA/Michael D. Carbajal",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Saturn V.glb"
+    ]
+  },
+  {
+    "name": "Chandra X-ray Observatory",
+    "path": "3D Models/Chandra X-ray Observatory/Chandra X-ray Observatory.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Chandra%20X-ray%20Observatory/Chandra%20X-ray%20Observatory.glb",
+    "git_blob": "6df24c9cbc2d125db5d0970bde2daf7910929378",
+    "nasa_page": "https://science.nasa.gov/3d-resources/chandra-x-ray-observatory/",
+    "credit": "NASA/Brian E. Kumanchik",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Chandra X-ray Observatory.glb"
+    ]
+  },
+  {
+    "name": "Kepler Space Telescope",
+    "path": "3D Models/Kepler (A)/Kepler (A).glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Kepler%20%28A%29/Kepler%20%28A%29.glb",
+    "git_blob": "6afc3d72b0f27851092108ec65feffffff7dde52",
+    "nasa_page": "https://science.nasa.gov/3d-resources/kepler-a/",
+    "credit": "NASA/Brian E. Kumanchik; NASA/Christian A. Lopez",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Kepler (A).glb"
+    ]
+  },
+  {
+    "name": "Nancy Grace Roman Space Telescope",
+    "path": "3D Models/Nancy Grace Roman Space Telescope (A)/Nancy Grace Roman Space Telescope (A).glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Nancy%20Grace%20Roman%20Space%20Telescope%20%28A%29/Nancy%20Grace%20Roman%20Space%20Telescope%20%28A%29.glb",
+    "git_blob": "d02a8920b6490a7029553e77e94fe79f3c5037e3",
+    "nasa_page": "https://science.nasa.gov/3d-resources/nancy-grace-roman-space-telescope-a/",
+    "credit": "NASA/Christopher R. Meaney",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Nancy Grace Roman Space Telescope (A).glb"
+    ]
+  },
+  {
+    "name": "Spitzer Space Telescope",
+    "path": "3D Models/Spitzer Space Telescope/Spitzer Space Telescope.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Spitzer%20Space%20Telescope/Spitzer%20Space%20Telescope.glb",
+    "git_blob": "29cf27b4e2ed8420accba6b90d5bd5dfd877d9b7",
+    "nasa_page": "https://science.nasa.gov/3d-resources/spitzer-space-telescope/",
+    "credit": "NASA/Janice C. Lee; NASA/Robert L. Hurt",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Spitzer Space Telescope.glb"
+    ]
+  },
+  {
+    "name": "Fermi Gamma-ray Space Telescope",
+    "path": "3D Models/Fermi Gamma-ray Large Area Space Telescope/Fermi Gamma-ray Large Area Space Telescope.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Fermi%20Gamma-ray%20Large%20Area%20Space%20Telescope/Fermi%20Gamma-ray%20Large%20Area%20Space%20Telescope.glb",
+    "git_blob": "6394dd5b47a8afb0b3a0a4cdc5e3e6861c1b2741",
+    "nasa_page": "https://science.nasa.gov/3d-resources/fermi-gamma-ray-large-area-space-telescope/",
+    "credit": "NASA/Christopher R. Meaney",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Fermi Gamma-ray Large Area Space Telescope.glb"
+    ]
+  },
+  {
+    "name": "NASA Infrared Camera",
+    "path": "3D Models/Infrared Camera/Infrared Camera.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Infrared%20Camera/Infrared%20Camera.glb",
+    "git_blob": "62c8481f5f021329656c78ee66a6a0624cff9392",
+    "nasa_page": "https://science.nasa.gov/3d-resources/infrared-camera/",
+    "credit": "NASA/Ames Research Center",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Infrared Camera.glb"
+    ]
+  },
+  {
+    "name": "NICER X-ray Timing Instrument",
+    "path": "3D Models/Station Explorer for X-Ray Timing and Navigation (SEXTANT)/Station Explorer for X-Ray Timing and Navigation (SEXTANT).glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Station%20Explorer%20for%20X-Ray%20Timing%20and%20Navigation%20%28SEXTANT%29/Station%20Explorer%20for%20X-Ray%20Timing%20and%20Navigation%20%28SEXTANT%29.glb",
+    "git_blob": "61284756bee5685ed6dca38b24809e45ab0c2271",
+    "nasa_page": "https://science.nasa.gov/3d-resources/station-explorer-for-x-ray-timing-and-navigation-sextant/",
+    "credit": "NASA/Christopher R. Meaney",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Station Explorer for X-Ray Timing and Navigation (SEXTANT).glb"
+    ]
+  },
+  {
+    "name": "Earth Probe Ozone Mapping Satellite",
+    "path": "3D Models/Total Ozone Mapping Spectrometer (TOMS)/Total Ozone Mapping Spectrometer (TOMS).glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Total%20Ozone%20Mapping%20Spectrometer%20%28TOMS%29/Total%20Ozone%20Mapping%20Spectrometer%20%28TOMS%29.glb",
+    "git_blob": "b08f0675ec6b312e4aac6db5c5d16c339b203409",
+    "nasa_page": "https://science.nasa.gov/3d-resources/total-ozone-mapping-spectrometer-toms/",
+    "credit": "NASA/Christopher R. Meaney",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Total Ozone Mapping Spectrometer (TOMS).glb"
+    ]
+  },
+  {
+    "name": "Pioneer 10 Jupiter Probe",
+    "path": "3D Models/Pioneer 10/Pioneer 10.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Pioneer%2010/Pioneer%2010.glb",
+    "git_blob": "62d2608617424e7b1d6d4d45bae13024cd9781c8",
+    "nasa_page": "https://science.nasa.gov/3d-resources/pioneer/",
+    "credit": "NASA/JPL/Eyes on the Solar System",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Pioneer 10.glb"
+    ]
+  },
+  {
+    "name": "Cassini-Huygens Saturn Probe",
+    "path": "3D Models/Cassini-Huygens (A)/Cassini-Huygens (A).glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Cassini-Huygens%20%28A%29/Cassini-Huygens%20%28A%29.glb",
+    "git_blob": "a53183813d5aa4155873b52bec8c336c40c5b296",
+    "nasa_page": "https://science.nasa.gov/3d-resources/cassini-huygens-a/",
+    "credit": "NASA/Brian E. Kumanchik",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Cassini-Huygens (A).glb"
+    ]
+  },
+  {
+    "name": "Galileo Jupiter Orbiter",
+    "path": "3D Models/Galileo/Galileo.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Galileo/Galileo.glb",
+    "git_blob": "dbc06ae1f87d44e5bac8692ac322f6e69095adb0",
+    "nasa_page": "https://science.nasa.gov/3d-resources/galileo/",
+    "credit": "NASA/JPL/Solar System Simulator",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Galileo.glb"
+    ]
+  },
+  {
+    "name": "Parker Solar Probe",
+    "path": "3D Models/Parker Solar Probe/Parker Solar Probe.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Parker%20Solar%20Probe/Parker%20Solar%20Probe.glb",
+    "git_blob": "a405306c4ad6c67b5a6556b2057d4ddaed40be57",
+    "nasa_page": "https://science.nasa.gov/3d-resources/parker-solar-probe/",
+    "credit": "NASA/Matthew J. Garcia",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Parker Solar Probe.glb"
+    ]
+  },
+  {
+    "name": "Dawn Asteroid Orbiter",
+    "path": "3D Models/Dawn/Dawn.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Dawn/Dawn.glb",
+    "git_blob": "fa0d8267e7f9393b93302e61d573f7faeaed7478",
+    "nasa_page": "https://science.nasa.gov/3d-resources/dawn/",
+    "credit": "NASA/Brian E. Kumanchik",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Dawn.glb"
+    ]
+  },
+  {
+    "name": "LADEE Lunar Orbiter",
+    "path": "3D Models/Lunar Atmosphere and Dust Environment Explorer (LADEE)/Lunar Atmosphere and Dust Environment Explorer (LADEE).glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Lunar%20Atmosphere%20and%20Dust%20Environment%20Explorer%20%28LADEE%29/Lunar%20Atmosphere%20and%20Dust%20Environment%20Explorer%20%28LADEE%29.glb",
+    "git_blob": "0694fa918e9d4183550f16fb42fad74c9a3f6b18",
+    "nasa_page": "https://science.nasa.gov/3d-resources/lunar-atmosphere-and-dust-environment-explorer-ladee/",
+    "credit": "NASA/Christopher R. Meaney",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Lunar Atmosphere and Dust Environment Explorer.glb",
+      "Lunar Atmosphere and Dust Environment Explorer (LADEE).glb"
+    ]
+  },
+  {
+    "name": "Advanced Composition Explorer",
+    "path": "3D Models/Advanced Composition Explorer/Advanced Composition Explorer.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Advanced%20Composition%20Explorer/Advanced%20Composition%20Explorer.glb",
+    "git_blob": "71d8bdd869232bd70fccb25b58dac51596f7acfd",
+    "nasa_page": "https://science.nasa.gov/3d-resources/advanced-composition-explorer/",
+    "credit": "NASA/Christopher R. Meaney",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Advanced Composition Explorer.glb"
+    ]
+  },
+  {
+    "name": "Interstellar Boundary Explorer",
+    "path": "3D Models/Interstellar Boundary Explorer (IBEX)/Interstellar Boundary Explorer (IBEX).glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Interstellar%20Boundary%20Explorer%20%28IBEX%29/Interstellar%20Boundary%20Explorer%20%28IBEX%29.glb",
+    "git_blob": "5b4216792128dc6431758aa8f60250618fcbee3b",
+    "nasa_page": "https://science.nasa.gov/3d-resources/interstellar-boundary-explorer-ibex/",
+    "credit": "NASA/JPL/Eyes on the Solar System",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Interstellar Boundary Explorer (IBEX).glb"
+    ]
+  },
+  {
+    "name": "Wilkinson Microwave Anisotropy Probe",
+    "path": "3D Models/Wilkinson Microwave Anisotropy Probe (WMAP)/Wilkinson Microwave Anisotropy Probe (WMAP).glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Wilkinson%20Microwave%20Anisotropy%20Probe%20%28WMAP%29/Wilkinson%20Microwave%20Anisotropy%20Probe%20%28WMAP%29.glb",
+    "git_blob": "1db1ea346a44e0e45583214e969f7a786b9cef58",
+    "nasa_page": "https://science.nasa.gov/3d-resources/wilkinson-microwave-anisotropy-probe-wmap/",
+    "credit": "NASA/Christopher R. Meaney",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Wilkinson Microwave Anisotropy Probe (WMAP).glb"
+    ]
+  },
+  {
+    "name": "Magellan Venus Radar Mapper",
+    "path": "3D Models/Magellan/Magellan.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Magellan/Magellan.glb",
+    "git_blob": "d14bfa78ca0c2cb035a914a79772e3830842bd86",
+    "nasa_page": "https://science.nasa.gov/3d-resources/magellan/",
+    "credit": "NASA/Brian E. Kumanchik; NASA/Christian A. Lopez",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Magellan.glb"
+    ]
+  },
+  {
+    "name": "OSIRIS-REx Sample Return Probe",
+    "path": "3D Models/Origins, Spectral Interpretation, Resource Identification, and Security - Regolith Explorer (OSIRIS-REx)/OSIRIS-REx.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Origins%2C%20Spectral%20Interpretation%2C%20Resource%20Identification%2C%20and%20Security%20-%20Regolith%20Explorer%20%28OSIRIS-REx%29/OSIRIS-REx.glb",
+    "git_blob": "7db5bd5c9f2404c310c5f644588d9e1998907a47",
+    "nasa_page": "https://science.nasa.gov/3d-resources/origins-spectral-interpretation-resource-identification-and-security-regolith-explorer-osiris-rex/",
+    "credit": "NASA/Christopher R. Meaney",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "OSIRIS-REx.glb"
+    ]
+  },
+  {
+    "name": "Lunar Reconnaissance Orbiter",
+    "path": "3D Models/Lunar Reconnaissance Orbiter (A)/Lunar Reconnaissance Orbiter (A).glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Lunar%20Reconnaissance%20Orbiter%20%28A%29/Lunar%20Reconnaissance%20Orbiter%20%28A%29.glb",
+    "git_blob": "1f39b1d63fcaa1dbd9a2098ff4eb1d927558dca2",
+    "nasa_page": "https://science.nasa.gov/3d-resources/lunar-reconnaissance-orbiter-a/",
+    "credit": "NASA/Christopher R. Meaney",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Lunar Reconnaissance Orbiter (A).glb"
+    ]
+  },
+  {
+    "name": "Mars Reconnaissance Orbiter",
+    "path": "3D Models/Mars Reconnaissance Orbiter (MRO) (B)/Mars Reconnaissance Orbiter (MRO) (B).glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Mars%20Reconnaissance%20Orbiter%20%28MRO%29%20%28B%29/Mars%20Reconnaissance%20Orbiter%20%28MRO%29%20%28B%29.glb",
+    "git_blob": "027c1d539fee66bd2c789fa1559776c582ec9e69",
+    "nasa_page": "https://science.nasa.gov/3d-resources/mars-reconnaissance-orbiter-mro-b/",
+    "credit": "NASA/Ames Research Center",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Mars Reconnaissance Orbiter (MRO) (B).glb"
+    ]
+  },
+  {
+    "name": "MAVEN Mars Orbiter",
+    "path": "3D Models/Mars Atmosphere and Volatile EvolutioN (MAVEN) (A)/Mars Atmosphere and Volatile EvolutioN (MAVEN) (A).glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Mars%20Atmosphere%20and%20Volatile%20EvolutioN%20%28MAVEN%29%20%28A%29/Mars%20Atmosphere%20and%20Volatile%20EvolutioN%20%28MAVEN%29%20%28A%29.glb",
+    "git_blob": "4ccf2158292b2310e8a8c49dd60726f61cf1a564",
+    "nasa_page": "https://science.nasa.gov/3d-resources/mars-atmosphere-and-volatile-evolution-maven-a/",
+    "credit": "NASA/Walter K. Feimer",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Mars Atmosphere and Volatile EvolutioN (MAVEN) (A).glb"
+    ]
+  },
+  {
+    "name": "Mars Global Surveyor",
+    "path": "3D Models/Mars Global Surveyor/Mars Global Surveyor.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Mars%20Global%20Surveyor/Mars%20Global%20Surveyor.glb",
+    "git_blob": "0526627ca664faa8ded925284e1d9e7853254dfd",
+    "nasa_page": "https://science.nasa.gov/3d-resources/mars-global-surveyor/",
+    "credit": "NASA/JPL/Eyes on the Solar System",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Mars Global Surveyor.glb"
+    ]
+  },
+  {
+    "name": "SPARTAN 201 Solar Observatory",
+    "path": "3D Models/Spartan 201/Spartan 201.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Spartan%20201/Spartan%20201.glb",
+    "git_blob": "9764060ed9e3c93cb08d4349b010dc88f143457f",
+    "nasa_page": "https://science.nasa.gov/3d-resources/spartan-201/",
+    "credit": "NASA/Christopher R. Meaney",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Spartan 201.glb"
+    ]
+  },
+  {
+    "name": "GOES Weather Satellite",
+    "path": "3D Models/Geostationary Operational Environmental Satellites/Geostationary Operational Environmental Satellites.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Geostationary%20Operational%20Environmental%20Satellites/Geostationary%20Operational%20Environmental%20Satellites.glb",
+    "git_blob": "70c192faffde11b25cf4584257357e50fb7d786f",
+    "nasa_page": "https://science.nasa.gov/3d-resources/geostationary-operational-environmental-satellites/",
+    "credit": "NASA/Christopher R. Meaney",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Geostationary Operational Environmental Satellites.glb"
+    ]
+  },
+  {
+    "name": "GPM Core Observatory",
+    "path": "3D Models/Global Precipitation Measurement/Global Precipitation Measurement.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Global%20Precipitation%20Measurement/Global%20Precipitation%20Measurement.glb",
+    "git_blob": "9bc084b15ddd1babcc91a9639f8f6468dc611438",
+    "nasa_page": "https://science.nasa.gov/3d-resources/global-precipitation-measurement/",
+    "credit": "NASA/Christopher R. Meaney",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Global Precipitation Measurement.glb"
+    ]
+  },
+  {
+    "name": "Landsat 8 Survey Satellite",
+    "path": "3D Models/Landsat 8/Landsat 8.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Landsat%208/Landsat%208.glb",
+    "git_blob": "bdfcbc85202e78092493d7534fcc5619c9a2b14e",
+    "nasa_page": "https://science.nasa.gov/3d-resources/landsat-8/",
+    "credit": "NASA/Christopher R. Meaney",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Landsat 8.glb"
+    ]
+  },
+  {
+    "name": "SeaStar Ocean Color Satellite",
+    "path": "3D Models/SeaStar/SeaStar.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/SeaStar/SeaStar.glb",
+    "git_blob": "395a770422c8731339b61f1dc5c3315d0494933e",
+    "nasa_page": "https://science.nasa.gov/3d-resources/seastar/",
+    "credit": "NASA/Christopher R. Meaney",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "SeaStar.glb"
+    ]
+  },
+  {
+    "name": "Sentinel-6 Michael Freilich",
+    "path": "3D Models/Jason Continuity of Service (Sentinel-6)/Jason Continuity of Service (Sentinel-6).glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Jason%20Continuity%20of%20Service%20%28Sentinel-6%29/Jason%20Continuity%20of%20Service%20%28Sentinel-6%29.glb",
+    "git_blob": "cee5f43ae5eb8a0f3dfd45b8f6457674d7ffebeb",
+    "nasa_page": "https://science.nasa.gov/3d-resources/jason-continuity-of-service-sentinel-6/",
+    "credit": "NASA/Matthew J. Garcia",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Jason Continuity of Service (Sentinel-6).glb"
+    ]
+  },
+  {
+    "name": "ICESat-2 Laser Altimetry Satellite",
+    "path": "3D Models/Ice, Clouds, and Land Elevation Satellite-2 (ICESat-2) (A)/Ice, Clouds, and Land Elevation Satellite-2 (ICESat-2) (A).glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Ice%2C%20Clouds%2C%20and%20Land%20Elevation%20Satellite-2%20%28ICESat-2%29%20%28A%29/Ice%2C%20Clouds%2C%20and%20Land%20Elevation%20Satellite-2%20%28ICESat-2%29%20%28A%29.glb",
+    "git_blob": "68ce25824a7aa56d0124eef3bda34b7aeae888a2",
+    "nasa_page": "https://science.nasa.gov/3d-resources/ice-clouds-and-land-elevation-satellite-2-icesat-2-a/",
+    "credit": "NASA/Christopher R. Meaney",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Ice, Clouds, and Land Elevation Satellite-2 (ICESat-2) (A).glb"
+    ]
+  },
+  {
+    "name": "Tracking and Data Relay Satellite",
+    "path": "3D Models/Tracking and Data Relay Satellites (TDRS) (B)/Tracking and Data Relay Satellites (TDRS) (B).glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Tracking%20and%20Data%20Relay%20Satellites%20%28TDRS%29%20%28B%29/Tracking%20and%20Data%20Relay%20Satellites%20%28TDRS%29%20%28B%29.glb",
+    "git_blob": "62eeb2c94d08cb4e42185ac5aefb30cc0995acdc",
+    "nasa_page": "https://science.nasa.gov/3d-resources/tracking-and-data-relay-satellites-tdrs-b/",
+    "credit": "NASA/JPL/Eyes on the Solar System",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Tracking and Data Relay Satellites (TDRS) (B).glb"
+    ]
+  },
+  {
+    "name": "GRACE Gravity Mapping Satellite",
+    "path": "3D Models/Gravity Recovery and Climate Experiment (GRACE) (B)/Gravity Recovery and Climate Experiment (GRACE) (B).glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Gravity%20Recovery%20and%20Climate%20Experiment%20%28GRACE%29%20%28B%29/Gravity%20Recovery%20and%20Climate%20Experiment%20%28GRACE%29%20%28B%29.glb",
+    "git_blob": "f59fd6347cf6e82687f61abe3a91aabe2efbd259",
+    "nasa_page": "https://science.nasa.gov/3d-resources/gravity-recovery-and-climate-experiment-grace-b/",
+    "credit": "NASA/Christopher M. Garcia",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Gravity Recovery and Climate Experiment (GRACE) (B).glb"
+    ]
+  },
+  {
+    "name": "One-Unit CubeSat",
+    "path": "3D Models/CubeSat - 1 RU Generic/CubeSat - 1 RU Generic.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/CubeSat%20-%201%20RU%20Generic/CubeSat%20-%201%20RU%20Generic.glb",
+    "git_blob": "1b0be1d6712918960d9629a5b0e0817a9634c88d",
+    "nasa_page": "https://science.nasa.gov/3d-resources/cubesat-1-ru-generic/",
+    "credit": "NASA/Christopher R. Meaney",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "CubeSat - 1 RU Generic.glb"
+    ]
+  },
+  {
+    "name": "MMS Magnetosphere Observatory",
+    "path": "3D Models/Magnetospheric Multiscale (MMS) (B)/Magnetospheric Multiscale (MMS) (B).glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Magnetospheric%20Multiscale%20%28MMS%29%20%28B%29/Magnetospheric%20Multiscale%20%28MMS%29%20%28B%29.glb",
+    "git_blob": "b702d63fab19c71d26289bcd2c44b76282a9623e",
+    "nasa_page": "https://science.nasa.gov/3d-resources/magnetospheric-multiscale-mms-b/",
+    "credit": "NASA/Christopher R. Meaney",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Magnetospheric Multiscale (MMS) (B).glb"
+    ]
+  },
+  {
+    "name": "TESS Exoplanet Survey Satellite",
+    "path": "3D Models/Transiting Exoplanet Survey Satellite (TESS) (B)/Transiting Exoplanet Survey Satellite (TESS) (B).glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Transiting%20Exoplanet%20Survey%20Satellite%20%28TESS%29%20%28B%29/Transiting%20Exoplanet%20Survey%20Satellite%20%28TESS%29%20%28B%29.glb",
+    "git_blob": "e75a98b8ddfc7b519a19d36c80dd03e0b0a0b2b7",
+    "nasa_page": "https://science.nasa.gov/3d-resources/transiting-exoplanet-survey-satellite-tess-b/",
+    "credit": "NASA/Matthew J. Garcia",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Transiting Exoplanet Survey Satellite (TESS) (B).glb"
+    ]
+  },
+  {
+    "name": "Agena Orbital Docking Target",
+    "path": "3D Models/Agena Target Vehicle/Agena Target Vehicle.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Agena%20Target%20Vehicle/Agena%20Target%20Vehicle.glb",
+    "git_blob": "26235ceb1730b6824185e5270f44d703481b0036",
+    "nasa_page": "https://science.nasa.gov/3d-resources/agena-target-vehicle/",
+    "credit": "NASA/Michael D. Carbajal",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Agena Target Vehicle.glb"
+    ]
+  },
+  {
+    "name": "Deep Impact Comet Flyby Spacecraft",
+    "path": "3D Models/Deep Impact (EPOXI)/EPOXI.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Deep%20Impact%20%28EPOXI%29/EPOXI.glb",
+    "git_blob": "96595bc65dafcf23ec40c5051e7112442fb6c6a4",
+    "nasa_page": "https://science.nasa.gov/3d-resources/deep-impact/",
+    "credit": "NASA/Brian E. Kumanchik; NASA/Christian A. Lopez",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "EPOXI.glb",
+      "Deep Impact.glb",
+      "EPOXI (without impactor).glb"
+    ]
+  },
+  {
+    "name": "RHESSI Solar Observatory",
+    "path": "3D Models/HESSI-RHESSI/HESSI-RHESSI.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/HESSI-RHESSI/HESSI-RHESSI.glb",
+    "git_blob": "e4aa58ddee12f37c5924484cbda1de55c3841c5a",
+    "nasa_page": "https://science.nasa.gov/3d-resources/hessi-rhessi/",
+    "credit": "NASA/Christopher R. Meaney",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "HESSI-RHESSI.glb"
+    ]
+  },
+  {
+    "name": "Perseverance Sample Tube",
+    "path": "3D Printing/Mars 2020 sample tube/Mars 2020 sample tube.stl",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Printing/Mars%202020%20sample%20tube/Mars%202020%20sample%20tube.stl",
+    "git_blob": "64f68d37ee6844357603feb2a4c0253d335d81e4",
+    "nasa_page": "https://science.nasa.gov/3d-resources/mars-2020-sample-tube/",
+    "credit": "NASA 3D Resources",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Mars 2020 sample tube.stl"
+    ]
+  },
+  {
+    "name": "Multi-Purpose Precision Maintenance Tool",
+    "path": "3D Printing/Multi-Purpose Precision Maintenance Tool/Multi-Purpose Precision Maintenance Tool.stl",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Printing/Multi-Purpose%20Precision%20Maintenance%20Tool/Multi-Purpose%20Precision%20Maintenance%20Tool.stl",
+    "git_blob": "ad2e7d01d810fcd0342da12b9e5b680a01bcf9a3",
+    "nasa_page": "https://science.nasa.gov/3d-resources/multi-purpose-precision-maintenance-tool/",
+    "credit": "NASA 3D Resources",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Multi-Purpose Precision Maintenance Tool.stl"
+    ]
+  },
+  {
+    "name": "Opportunity Mars Rover",
+    "path": "3D Models/Mars Exploration Rover - Opportunity (MER-B)/Mars Exploration Rover - Opportunity (MER-B).glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Mars%20Exploration%20Rover%20-%20Opportunity%20%28MER-B%29/Mars%20Exploration%20Rover%20-%20Opportunity%20%28MER-B%29.glb",
+    "git_blob": "4e154ed38a6d4bf128ecb52f7231baed716c4f55",
+    "nasa_page": "https://science.nasa.gov/3d-resources/mars-exploration-rover-opportunity-mer-b/",
+    "credit": "NASA/Ames Research Center",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Mars Exploration Rover - Opportunity (MER-B).glb"
+    ]
+  },
+  {
+    "name": "Z-2 Spacesuit Prototype",
+    "path": "3D Models/Z2 Spacesuit/Z2 Spacesuit.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Z2%20Spacesuit/Z2%20Spacesuit.glb",
+    "git_blob": "b8ebbd5689e2ea6a255712521aef4b099cdcb111",
+    "nasa_page": "https://science.nasa.gov/3d-resources/z2-spacesuit/",
+    "credit": "NASA/LaRC/Advanced Concepts Lab",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Z2 Spacesuit.glb"
+    ]
+  },
+  {
+    "name": "Project Mercury Pressure Suit",
+    "path": "3D Models/Mercury Spacesuit/Mercury Spacesuit.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Mercury%20Spacesuit/Mercury%20Spacesuit.glb",
+    "git_blob": "031973460926227109a35620f75f817e8b9d40d9",
+    "nasa_page": "https://science.nasa.gov/3d-resources/mercury-spacesuit/",
+    "credit": "NASA/Michael D. Carbajal",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Mercury Spacesuit.glb"
+    ]
+  },
+  {
+    "name": "Compton Gamma Ray Observatory",
+    "path": "3D Models/Gamma Ray Observatory/Gamma Ray Observatory.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Gamma%20Ray%20Observatory/Gamma%20Ray%20Observatory.glb",
+    "git_blob": "0f1c4a2b4cc4833633a510442a2f0c228a57e25e",
+    "nasa_page": "https://science.nasa.gov/3d-resources/gamma-ray-observatory/",
+    "credit": "NASA/Christopher R. Meaney",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Gamma Ray Observatory.glb"
+    ]
+  },
+  {
+    "name": "Neil Gehrels Swift Observatory",
+    "path": "3D Models/Swift/Swift.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Swift/Swift.glb",
+    "git_blob": "ff9446720cafd4e88cef9474c8a824824b4dd0f3",
+    "nasa_page": "https://science.nasa.gov/3d-resources/swift/",
+    "credit": "NASA/Christopher R. Meaney",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Swift.glb"
+    ]
+  },
+  {
+    "name": "Tropical Rainfall Measuring Mission",
+    "path": "3D Models/Tropical Rainfall Measuring Mission (TRMM)/Tropical Rainfall Measuring Mission (TRMM).glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Tropical%20Rainfall%20Measuring%20Mission%20%28TRMM%29/Tropical%20Rainfall%20Measuring%20Mission%20%28TRMM%29.glb",
+    "git_blob": "686e399c4aa23bbce814c9004f7e75bab6618056",
+    "nasa_page": "https://science.nasa.gov/3d-resources/tropical-rainfall-measuring-mission-trmm/",
+    "credit": "NASA/Christian A. Lopez",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Tropical Rainfall Measuring Mission (TRMM).glb"
+    ]
+  },
+  {
+    "name": "Space Shuttle External Tank",
+    "path": "3D Models/Space Shuttle Parts/External tank.glb",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Models/Space%20Shuttle%20Parts/External%20tank.glb",
+    "git_blob": "8f3e7fd27694021ec1b248bec6cca528e4a78a4c",
+    "nasa_page": "https://science.nasa.gov/3d-resources/space-shuttle-parts/",
+    "credit": "NASA/Johnson Space Center",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "External tank.glb",
+      "EVA suit.glb",
+      "Orbiter Docking System.glb",
+      "Payload.glb",
+      "Solid Rocket Booster.glb"
+    ]
+  },
+  {
+    "name": "Space Launch System Block 1",
+    "path": "3D Printing/Space Launch System (SLS) Block 1/Space Launch System (SLS) Block 1.stl",
+    "github_url": "https://github.com/nasa/NASA-3D-Resources/blob/11ebb4ee043715aefbba6aeec8a61746fad67fa7/3D%20Printing/Space%20Launch%20System%20%28SLS%29%20Block%201/Space%20Launch%20System%20%28SLS%29%20Block%201.stl",
+    "git_blob": "b088febd4a880d2e4e61f7b64443f766553e0c25",
+    "nasa_page": "https://science.nasa.gov/3d-resources/space-launch-system-sls-block-1/",
+    "credit": "NASA 3D Resources",
+    "embedded_credit": "",
+    "matching_docs": [],
+    "original_downloads": [
+      "Space Launch System (SLS) Block 1.stl"
+    ]
+  }
+]

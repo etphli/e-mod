@@ -1,0 +1,1642 @@
+{
+  "veloren/sprite/coral/plating_acropora-3.vox": [
+    3.0,
+    0.4
+  ],
+  "veloren/sprite/seashells/shell-1.vox": [
+    0.08,
+    0.12
+  ],
+  "veloren/sprite/coral/pink_birdsnest_coral-1.vox": [
+    2.0,
+    0.35
+  ],
+  "veloren/sprite/algae/caulerpa_prolifera-2.vox": [
+    0.1,
+    0.3
+  ],
+  "veloren/sprite/coral/green_brain_coral-1.vox": [
+    15.0,
+    0.4
+  ],
+  "veloren/sprite/algae/nereocystis_kelp-4.vox": [
+    2.0,
+    1.2
+  ],
+  "veloren/sprite/coral/purple_finger_soft_coral-0.vox": [
+    1.0,
+    0.35
+  ],
+  "veloren/sprite/coral/red_fire_coral-1.vox": [
+    2.0,
+    0.35
+  ],
+  "veloren/sprite/algae/macrocystis_kelp-2.vox": [
+    3.0,
+    1.5
+  ],
+  "veloren/sprite/coral/yellow_gorgonian-1.vox": [
+    0.5,
+    0.5
+  ],
+  "veloren/sprite/algae/udotea-2.vox": [
+    0.05,
+    0.2
+  ],
+  "veloren/sprite/algae/acetabularia-1.vox": [
+    0.005,
+    0.08
+  ],
+  "veloren/sprite/coral/blue_ricordea-2.vox": [
+    0.15,
+    0.12
+  ],
+  "veloren/sprite/coral/sea_anemone-1.vox": [
+    0.3,
+    0.2
+  ],
+  "veloren/sprite/coral/red_sea_fan-2.vox": [
+    0.5,
+    0.5
+  ],
+  "veloren/sprite/algae/caulerpa_lentillifera-2.vox": [
+    0.08,
+    0.2
+  ],
+  "veloren/sprite/sea_urchin/sea_urchin.vox": [
+    0.3,
+    0.12
+  ],
+  "veloren/creatures/biped_large/adletelder": [
+    220.0,
+    2.4
+  ],
+  "veloren/creatures/quadruped_medium/akhlut": [
+    800.0,
+    3.5
+  ],
+  "veloren/creatures/golem/ancienteffigy": [
+    1200.0,
+    3.0
+  ],
+  "veloren/creatures/quadruped_medium/antelope": [
+    60.0,
+    1.5
+  ],
+  "veloren/creatures/arthropod/antlion": [
+    80.0,
+    1.2
+  ],
+  "veloren/creatures/theropod/archaeos": [
+    450.0,
+    3.0
+  ],
+  "veloren/creatures/quadruped_low/asp": [
+    8.0,
+    1.2
+  ],
+  "veloren/creatures/theropod/axebeak": [
+    250.0,
+    2.5
+  ],
+  "veloren/creatures/quadruped_small/axolotl": [
+    0.2,
+    0.25
+  ],
+  "veloren/creatures/quadruped_medium/barghest": [
+    100.0,
+    1.8
+  ],
+  "veloren/creatures/quadruped_low/basilisk": [
+    500.0,
+    3.0
+  ],
+  "veloren/creatures/bird_medium/bat": [
+    0.025,
+    0.15
+  ],
+  "veloren/creatures/quadruped_small/batfox": [
+    4.0,
+    0.7
+  ],
+  "veloren/creatures/arthropod/blackwidow": [
+    0.001,
+    0.035
+  ],
+  "veloren/creatures/biped_large/blueoni": [
+    350.0,
+    2.8
+  ],
+  "veloren/creatures/quadruped_small/boar": [
+    100.0,
+    1.4
+  ],
+  "veloren/creatures/quadruped_medium/bonerattler": [
+    150.0,
+    2.0
+  ],
+  "veloren/creatures/quadruped_medium/bristleback": [
+    300.0,
+    2.0
+  ],
+  "veloren/creatures/quadruped_medium/camel": [
+    550.0,
+    3.0
+  ],
+  "veloren/creatures/quadruped_medium/catoblepas": [
+    800.0,
+    2.7
+  ],
+  "veloren/creatures/quadruped_medium/cattle": [
+    650.0,
+    2.5
+  ],
+  "veloren/creatures/biped_large/cavetroll": [
+    700.0,
+    3.0
+  ],
+  "veloren/creatures/bird_medium/chicken": [
+    2.5,
+    0.6
+  ],
+  "veloren/creatures/golem/claygolem": [
+    1500.0,
+    2.5
+  ],
+  "veloren/creatures/quadruped_medium/claysteed": [
+    900.0,
+    2.4
+  ],
+  "veloren/creatures/bird_large/cloudwyvern": [
+    900.0,
+    4.0
+  ],
+  "veloren/creatures/fish_small/clownfish": [
+    0.15,
+    0.11
+  ],
+  "veloren/creatures/bird_medium/cockatiel": [
+    0.09,
+    0.32
+  ],
+  "veloren/creatures/bird_large/cockatrice": [
+    400.0,
+    3.0
+  ],
+  "veloren/creatures/golem/coralgolem": [
+    1200.0,
+    2.6
+  ],
+  "veloren/creatures/quadruped_low/crocodile": [
+    450.0,
+    4.0
+  ],
+  "veloren/creatures/bird_medium/crow": [
+    0.5,
+    0.5
+  ],
+  "veloren/creatures/biped_large/cultistwarlock": [
+    120.0,
+    2.0
+  ],
+  "veloren/creatures/biped_large/cursekeeper": [
+    400.0,
+    2.7
+  ],
+  "veloren/creatures/biped_large/cyclops": [
+    1000.0,
+    4.0
+  ],
+  "veloren/creatures/quadruped_low/dagon": [
+    1600.0,
+    5.0
+  ],
+  "veloren/creatures/quadruped_medium/darkhound": [
+    70.0,
+    1.5
+  ],
+  "veloren/creatures/quadruped_low/deadwood": [
+    700.0,
+    3.0
+  ],
+  "veloren/creatures/theropod/dodarock": [
+    200.0,
+    2.0
+  ],
+  "veloren/creatures/bird_medium/dodo": [
+    18.0,
+    1.0
+  ],
+  "veloren/creatures/quadruped_medium/dreadhorn": [
+    900.0,
+    3.0
+  ],
+  "veloren/creatures/quadruped_low/driggle": [
+    100.0,
+    1.8
+  ],
+  "veloren/creatures/bird_medium/duck": [
+    1.2,
+    0.6
+  ],
+  "veloren/creatures/bird_medium/eagle": [
+    5.0,
+    0.9
+  ],
+  "veloren/creatures/quadruped_low/elbst": [
+    250.0,
+    2.5
+  ],
+  "veloren/creatures/biped_large/executioner": [
+    500.0,
+    2.8
+  ],
+  "veloren/creatures/biped_large/gigasfire": [
+    2200.0,
+    4.0
+  ],
+  "veloren/creatures/biped_large/forgemaster": [
+    600.0,
+    3.0
+  ],
+  "veloren/creatures/quadruped_medium/frostfang": [
+    150.0,
+    1.8
+  ],
+  "veloren/creatures/quadruped_small/fungome": [
+    12.0,
+    0.6
+  ],
+  "veloren/creatures/quadruped_small/gecko": [
+    0.08,
+    0.2
+  ],
+  "veloren/creatures/quadruped_small/goat": [
+    60.0,
+    1.2
+  ],
+  "veloren/creatures/bird_medium/goose": [
+    4.0,
+    0.9
+  ],
+  "veloren/creatures/golem/gravewarden": [
+    1800.0,
+    3.0
+  ],
+  "veloren/creatures/quadruped_medium/grolgar": [
+    500.0,
+    2.5
+  ],
+  "veloren/creatures/quadruped_low/hakulaq": [
+    350.0,
+    2.5
+  ],
+  "veloren/creatures/biped_large/haniwageneral": [
+    450.0,
+    2.7
+  ],
+  "veloren/creatures/quadruped_small/hare": [
+    4.0,
+    0.65
+  ],
+  "veloren/creatures/biped_large/harvester": [
+    500.0,
+    3.0
+  ],
+  "veloren/creatures/quadruped_medium/hirdrasil": [
+    600.0,
+    3.0
+  ],
+  "veloren/creatures/quadruped_small/holladon": [
+    80.0,
+    1.0
+  ],
+  "veloren/creatures/arthropod/hornbeetle": [
+    0.03,
+    0.07
+  ],
+  "veloren/creatures/bird_medium/hornedowl": [
+    1.5,
+    0.65
+  ],
+  "veloren/creatures/quadruped_low/hydra": [
+    3000.0,
+    6.0
+  ],
+  "veloren/creatures/quadruped_small/hyena": [
+    55.0,
+    1.3
+  ],
+  "veloren/creatures/fish_medium/icepike": [
+    12.0,
+    1.0
+  ],
+  "veloren/creatures/golem/irongolem": [
+    2500.0,
+    2.8
+  ],
+  "veloren/creatures/quadruped_small/jackalope": [
+    3.0,
+    0.5
+  ],
+  "veloren/creatures/crustacean/karkatha": [
+    350.0,
+    2.5
+  ],
+  "veloren/creatures/quadruped_medium/kelpie": [
+    450.0,
+    2.5
+  ],
+  "veloren/creatures/arthropod/leafbeetle": [
+    0.01,
+    0.025
+  ],
+  "veloren/creatures/quadruped_medium/llama": [
+    150.0,
+    1.8
+  ],
+  "veloren/creatures/quadruped_medium/mammoth": [
+    6000.0,
+    5.5
+  ],
+  "veloren/creatures/quadruped_low/maneater": [
+    500.0,
+    3.0
+  ],
+  "veloren/creatures/fish_medium/marlin": [
+    120.0,
+    2.5
+  ],
+  "veloren/creatures/biped_large/mindflayer": [
+    120.0,
+    2.4
+  ],
+  "veloren/creatures/biped_large/minotaur": [
+    400.0,
+    2.8
+  ],
+  "veloren/creatures/golem/mogwai": [
+    500.0,
+    2.5
+  ],
+  "veloren/creatures/arthropod/moltencrawler": [
+    150.0,
+    1.4
+  ],
+  "veloren/creatures/quadruped_low/monitor": [
+    20.0,
+    2.0
+  ],
+  "veloren/creatures/quadruped_medium/moose": [
+    500.0,
+    2.8
+  ],
+  "veloren/creatures/quadruped_low/mossdrake": [
+    600.0,
+    2.7
+  ],
+  "veloren/creatures/quadruped_small/mossysnail": [
+    20.0,
+    0.8
+  ],
+  "veloren/creatures/quadruped_medium/mouflon": [
+    50.0,
+    1.2
+  ],
+  "veloren/creatures/quadruped_medium/ngoubou": [
+    2500.0,
+    4.0
+  ],
+  "veloren/creatures/theropod/ntouka": [
+    250.0,
+    2.5
+  ],
+  "veloren/creatures/theropod/odonto": [
+    350.0,
+    3.0
+  ],
+  "veloren/creatures/biped_large/ogre": [
+    500.0,
+    3.0
+  ],
+  "veloren/creatures/quadruped_low/pangolin": [
+    8.0,
+    1.0
+  ],
+  "veloren/creatures/bird_medium/parakeet": [
+    0.04,
+    0.2
+  ],
+  "veloren/creatures/bird_medium/peacock": [
+    5.0,
+    1.0
+  ],
+  "veloren/creatures/bird_large/phoenix": [
+    500.0,
+    3.0
+  ],
+  "veloren/creatures/quadruped_small/porcupine": [
+    12.0,
+    0.8
+  ],
+  "veloren/creatures/bird_medium/puffin": [
+    0.5,
+    0.35
+  ],
+  "veloren/creatures/quadruped_small/quokka": [
+    4.0,
+    0.7
+  ],
+  "veloren/creatures/quadruped_small/rabbit": [
+    2.0,
+    0.45
+  ],
+  "veloren/creatures/quadruped_small/raccoon": [
+    8.0,
+    0.8
+  ],
+  "veloren/creatures/bird_large/roc": [
+    1200.0,
+    5.0
+  ],
+  "veloren/creatures/quadruped_medium/roshwalr": [
+    1400.0,
+    3.5
+  ],
+  "veloren/creatures/quadruped_low/salamander": [
+    0.1,
+    0.2
+  ],
+  "veloren/creatures/arthropod/sandcrawler": [
+    200.0,
+    2.0
+  ],
+  "veloren/creatures/quadruped_low/sandshark": [
+    800.0,
+    4.0
+  ],
+  "veloren/creatures/biped_large/mightysaurok": [
+    350.0,
+    2.5
+  ],
+  "veloren/creatures/biped_large/seabishop": [
+    180.0,
+    2.3
+  ],
+  "veloren/creatures/quadruped_small/seal": [
+    100.0,
+    1.5
+  ],
+  "veloren/creatures/quadruped_small/sheep": [
+    70.0,
+    1.5
+  ],
+  "veloren/creatures/quadruped_small/skunk": [
+    3.0,
+    0.7
+  ],
+  "veloren/creatures/quadruped_low/snaretongue": [
+    250.0,
+    2.5
+  ],
+  "veloren/creatures/crustacean/soldiercrab": [
+    150.0,
+    1.5
+  ],
+  "veloren/creatures/quadruped_small/squirrel": [
+    0.5,
+    0.4
+  ],
+  "veloren/creatures/arthropod/stagbeetle": [
+    0.015,
+    0.08
+  ],
+  "veloren/creatures/golem/stonegolem": [
+    2000.0,
+    2.8
+  ],
+  "veloren/creatures/biped_large/strigoi": [
+    180.0,
+    2.4
+  ],
+  "veloren/creatures/theropod/sunlizard": [
+    250.0,
+    2.5
+  ],
+  "veloren/creatures/arthropod/tarantula": [
+    0.08,
+    0.2
+  ],
+  "veloren/creatures/quadruped_medium/tarasque": [
+    2500.0,
+    4.0
+  ],
+  "veloren/creatures/biped_large/terracottademolisher": [
+    700.0,
+    2.8
+  ],
+  "veloren/creatures/biped_large/tidalwarrior": [
+    300.0,
+    2.6
+  ],
+  "veloren/creatures/quadruped_low/tortoise": [
+    25.0,
+    0.7
+  ],
+  "veloren/creatures/bird_medium/toucan": [
+    0.6,
+    0.6
+  ],
+  "veloren/creatures/golem/treant": [
+    1500.0,
+    4.0
+  ],
+  "veloren/creatures/quadruped_small/treantsapling": [
+    30.0,
+    1.0
+  ],
+  "veloren/creatures/quadruped_small/truffler": [
+    100.0,
+    1.2
+  ],
+  "veloren/creatures/biped_large/tursus": [
+    600.0,
+    3.0
+  ],
+  "veloren/creatures/quadruped_medium/tuskram": [
+    180.0,
+    2.0
+  ],
+  "veloren/creatures/arthropod/weevil": [
+    0.01,
+    0.03
+  ],
+  "veloren/creatures/biped_large/wendigo": [
+    300.0,
+    3.0
+  ],
+  "veloren/creatures/biped_large/werewolf": [
+    250.0,
+    2.6
+  ],
+  "veloren/creatures/golem/woodgolem": [
+    1000.0,
+    3.0
+  ],
+  "veloren/creatures/theropod/woodraptor": [
+    180.0,
+    2.5
+  ],
+  "veloren/creatures/quadruped_medium/yak": [
+    450.0,
+    2.5
+  ],
+  "veloren/creatures/theropod/yale": [
+    200.0,
+    2.5
+  ],
+  "veloren/creatures/biped_large/yeti": [
+    600.0,
+    3.0
+  ],
+  "veloren/creatures/quadruped_medium/zebra": [
+    350.0,
+    2.4
+  ],
+  "veloren/sprite/flowers/flower_blue_5.vox": [
+    0.03,
+    0.3
+  ],
+  "veloren/sprite/blueberry/8.vox": [
+    2.0,
+    0.8
+  ],
+  "veloren/sprite/cacti/cactus_branch_large_1.vox": [
+    1000.0,
+    5.0
+  ],
+  "veloren/sprite/carrot/5.vox": [
+    0.15,
+    0.4
+  ],
+  "veloren/sprite/leafy_plant/jungle_plant_ceiling-2.vox": [
+    2.0,
+    1.5
+  ],
+  "veloren/sprite/cave/cave_flower-1.vox": [
+    0.1,
+    0.4
+  ],
+  "veloren/sprite/cave/grass_blue_long-2.vox": [
+    0.1,
+    0.5
+  ],
+  "veloren/sprite/cave/ceiling/mold-1.vox": [
+    0.2,
+    0.5
+  ],
+  "veloren/sprite/cave/cave_lantern_flower-1.vox": [
+    0.3,
+    0.5
+  ],
+  "veloren/sprite/cave/ceiling/orb-2.vox": [
+    4.0,
+    0.4
+  ],
+  "veloren/sprite/mushrooms/mushroom-5.vox": [
+    0.4,
+    0.3
+  ],
+  "veloren/sprite/flowers/cotton.vox": [
+    0.5,
+    0.8
+  ],
+  "veloren/sprite/cave/ceiling/root-2.vox": [
+    3.0,
+    1.0
+  ],
+  "veloren/sprite/cacti/cactus_barrel_flower.vox": [
+    35.0,
+    0.8
+  ],
+  "veloren/sprite/flax/flax-5.vox": [
+    0.2,
+    0.7
+  ],
+  "veloren/sprite/leafy_plant/8.vox": [
+    1.0,
+    0.8
+  ],
+  "veloren/sprite/tomato/4.vox": [
+    3.0,
+    1.0
+  ],
+  "veloren/sprite/lianas/liana-1.vox": [
+    3.0,
+    2.0
+  ],
+  "veloren/sprite/cave/ceiling/mycel-1.vox": [
+    0.5,
+    0.8
+  ],
+  "veloren/sprite/hay/hay.vox": [
+    12.0,
+    0.8
+  ],
+  "veloren/sprite/lettuce/lettuce_ready.vox": [
+    0.6,
+    0.3
+  ],
+  "veloren/sprite/junglefern/3.vox": [
+    3.0,
+    1.2
+  ],
+  "veloren/sprite/leafy_plant/jungle_plant-2.vox": [
+    2.0,
+    1.0
+  ],
+  "veloren/sprite/lingonberry/3.vox": [
+    1.0,
+    0.5
+  ],
+  "veloren/sprite/corn/corn-5.vox": [
+    2.0,
+    2.0
+  ],
+  "veloren/sprite/lillypads/temperate-reeds-3.vox": [
+    1.0,
+    1.0
+  ],
+  "veloren/sprite/flowers/moonbell.vox": [
+    0.1,
+    0.4
+  ],
+  "veloren/sprite/cacti/flat_cactus_med.vox": [
+    15.0,
+    1.0
+  ],
+  "veloren/sprite/pumpkin/7.vox": [
+    8.0,
+    1.5
+  ],
+  "veloren/sprite/flowers/flower_purple-3.vox": [
+    0.1,
+    0.7
+  ],
+  "veloren/sprite/flowers/pyrebloom.vox": [
+    0.15,
+    0.5
+  ],
+  "veloren/sprite/radish/4.vox": [
+    0.2,
+    0.4
+  ],
+  "veloren/sprite/wheat_yellow/wheat-7.vox": [
+    0.15,
+    1.0
+  ],
+  "veloren/sprite/savanna_bush/4.vox": [
+    2.0,
+    1.0
+  ],
+  "veloren/sprite/flowers/jungle_flower_red-0.vox": [
+    0.2,
+    0.5
+  ],
+  "veloren/sprite/grass/seagrass-2.vox": [
+    0.2,
+    0.6
+  ],
+  "veloren/sprite/flowers/snow_crocus-4.vox": [
+    0.02,
+    0.15
+  ],
+  "veloren/sprite/flowers/snow_rose-5.vox": [
+    0.05,
+    0.3
+  ],
+  "veloren/sprite/snow_bush/snow_bush-4.vox": [
+    2.0,
+    0.8
+  ],
+  "veloren/sprite/cave/spore_reed-2.vox": [
+    0.3,
+    0.8
+  ],
+  "veloren/sprite/flowers/sunflower_1.vox": [
+    0.5,
+    1.8
+  ],
+  "veloren/sprite/grass/grass_savanna_tall-2.vox": [
+    0.3,
+    1.0
+  ],
+  "veloren/sprite/ferns/fern-0.vox": [
+    1.0,
+    0.8
+  ],
+  "veloren/sprite/lillypads/temperate-lilypad-2.vox": [
+    0.2,
+    0.3
+  ],
+  "veloren/sprite/turnip/turnip-5.vox": [
+    0.4,
+    0.4
+  ],
+  "veloren/sprite/welwitch/1.vox": [
+    3.0,
+    1.0
+  ],
+  "veloren/sprite/flowers/flower_white-3.vox": [
+    0.05,
+    0.3
+  ],
+  "veloren/sprite/flowers/snow_forsythia-4.vox": [
+    0.5,
+    0.8
+  ],
+  "veloren/sprite/dead_plant/dead_plant-2.vox": [
+    0.2,
+    0.6
+  ],
+  "veloren/item/food/blue_cheese_quarter.vox": [
+    0.4,
+    0.15
+  ],
+  "veloren/item/food/cactus_drink.vox": [
+    0.6,
+    0.25
+  ],
+  "veloren/item/food/apple_stick.vox": [
+    0.2,
+    0.15
+  ],
+  "veloren/item/food/corruption_spore.vox": [
+    0.1,
+    0.1
+  ],
+  "veloren/item/food/honey.vox": [
+    1.0,
+    0.2
+  ],
+  "veloren/item/food/meat/fish_cooked.vox": [
+    0.4,
+    0.3
+  ],
+  "veloren/item/food/honeycorn.vox": [
+    0.3,
+    0.25
+  ],
+  "veloren/item/food/mushroom_curry.vox": [
+    0.6,
+    0.2
+  ],
+  "veloren/item/food/mushroom_stick.vox": [
+    0.2,
+    0.3
+  ],
+  "veloren/item/food/pumpkin_spice_brew.vox": [
+    0.6,
+    0.25
+  ],
+  "veloren/item/food/meat/bird_raw.vox": [
+    0.4,
+    0.2
+  ],
+  "veloren/item/food/meat/beast_large_cooked.vox": [
+    3.0,
+    0.45
+  ],
+  "veloren/item/food/meat/bird_large_cooked.vox": [
+    1.5,
+    0.35
+  ],
+  "veloren/sprite/furniture/melon_cut.vox": [
+    1.0,
+    0.3
+  ],
+  "veloren/item/food/meat/tough_cooked.vox": [
+    1.0,
+    0.35
+  ],
+  "veloren/item/food/sunflower_ice_tea.vox": [
+    0.6,
+    0.25
+  ],
+  "veloren/item/food/salad_tomato.vox": [
+    0.5,
+    0.22
+  ],
+  "veloren/item/food/roastpig.vox": [
+    20.0,
+    1.0
+  ],
+  "veloren/sprite/furniture/cupboard_arabic.vox": [
+    90.0,
+    2.0
+  ],
+  "veloren/sprite/furniture/blacksmith_bellows.vox": [
+    12.0,
+    0.9
+  ],
+  "veloren/sprite/furniture/bonfire_M_unlit.vox": [
+    100.0,
+    1.5
+  ],
+  "veloren/sprite/furniture/carpenter_tools_wall.vox": [
+    15.0,
+    1.0
+  ],
+  "veloren/sprite/furniture/fountain_arabic.vox": [
+    1200.0,
+    2.0
+  ],
+  "veloren/sprite/furniture/oven_arabic.vox": [
+    700.0,
+    1.8
+  ],
+  "veloren/sprite/furniture/wardrobe_double_mesa-1.vox": [
+    120.0,
+    2.0
+  ],
+  "veloren/sprite/furniture/wreath-0.vox": [
+    0.5,
+    0.5
+  ],
+  "veloren/sprite/furniture/jug_arabic.vox": [
+    1.5,
+    0.3
+  ],
+  "veloren/sprite/furniture/cushion_arabic.vox": [
+    2.0,
+    0.7
+  ],
+  "veloren/sprite/furniture/lamp_wall-0.vox": [
+    3.0,
+    0.45
+  ],
+  "veloren/sprite/furniture/hanging_sign-0.vox": [
+    12.0,
+    0.8
+  ],
+  "veloren/sprite/furniture/separe_arabic.vox": [
+    20.0,
+    1.8
+  ],
+  "veloren/sprite/furniture/carpenter_log_cutter-1.vox": [
+    60.0,
+    1.5
+  ],
+  "veloren/sprite/furniture/canape_arabic.vox": [
+    45.0,
+    1.8
+  ],
+  "veloren/sprite/furniture/bed_mesa.vox": [
+    120.0,
+    2.2
+  ],
+  "veloren/sprite/furniture/mirror_mesa.vox": [
+    15.0,
+    1.0
+  ],
+  "veloren/sprite/furniture/wall_table_mesa.vox": [
+    20.0,
+    1.0
+  ],
+  "veloren/sprite/furniture/wall_lamp_mesa.vox": [
+    3.0,
+    0.4
+  ],
+  "veloren/sprite/furniture/trophyframe_wood_bear.vox": [
+    18.0,
+    1.0
+  ],
+  "veloren/sprite/furniture/hearth.vox": [
+    500.0,
+    1.8
+  ],
+  "veloren/sprite/furniture/quench-0.vox": [
+    120.0,
+    1.5
+  ],
+  "veloren/sprite/furniture/ropecoil_M.vox": [
+    12.0,
+    0.6
+  ],
+  "veloren/sprite/furniture/diningtable_wood_woodland_round.vox": [
+    45.0,
+    1.4
+  ],
+  "veloren/sprite/furniture/helm.vox": [
+    25.0,
+    1.0
+  ],
+  "veloren/sprite/furniture/sack_leather_M.vox": [
+    25.0,
+    0.8
+  ],
+  "veloren/sprite/furniture/flowerpot_wood_woodland_S.vox": [
+    3.0,
+    0.35
+  ],
+  "veloren/weapon/tool/banjo.vox": [
+    2.0,
+    1.0
+  ],
+  "veloren/object/barrel_organ.vox": [
+    60.0,
+    1.0
+  ],
+  "veloren/weapon/tool/starlight_conch.vox": [
+    0.8,
+    0.35
+  ],
+  "veloren/weapon/tool/glass_flute.vox": [
+    0.3,
+    0.6
+  ],
+  "veloren/weapon/tool/wildskin_drum.vox": [
+    2.0,
+    0.5
+  ],
+  "veloren/weapon/tool/kora.vox": [
+    3.0,
+    1.2
+  ],
+  "veloren/weapon/tool/wooden_lute.vox": [
+    1.5,
+    0.8
+  ],
+  "veloren/weapon/tool/wooden_lyre.vox": [
+    1.0,
+    0.7
+  ],
+  "veloren/weapon/tool/melodica.vox": [
+    1.0,
+    0.5
+  ],
+  "veloren/weapon/tool/wooden_oud.vox": [
+    2.0,
+    0.9
+  ],
+  "veloren/weapon/tool/rhythmo.vox": [
+    2.0,
+    0.6
+  ],
+  "veloren/weapon/tool/shamisen.vox": [
+    3.0,
+    1.2
+  ],
+  "veloren/weapon/tool/wooden_sitar.vox": [
+    3.0,
+    1.3
+  ],
+  "veloren/weapon/tool/steeltonguedrum.vox": [
+    4.0,
+    0.35
+  ],
+  "veloren/weapon/tool/icy_talharpa.vox": [
+    2.0,
+    0.8
+  ],
+  "veloren/weapon/tool/timbrel_of_chaos.vox": [
+    0.7,
+    0.3
+  ],
+  "veloren/weapon/tool/wooden_bass.vox": [
+    10.0,
+    1.9
+  ],
+  "veloren/weapon/tool/washboard.vox": [
+    1.0,
+    0.6
+  ],
+  "veloren/armor/misc/head/assa_mask-0.vox": [
+    0.2,
+    0.25
+  ],
+  "veloren/armor/misc/head/bear_bonnet.vox": [
+    0.4,
+    0.35
+  ],
+  "veloren/armor/misc/head/boreal_warhelm.vox": [
+    3.0,
+    0.4
+  ],
+  "veloren/armor/misc/head/cat_capuche.vox": [
+    0.4,
+    0.4
+  ],
+  "veloren/armor/misc/head/hood.vox": [
+    0.3,
+    0.4
+  ],
+  "veloren/armor/misc/foot/cloth_sandal.vox": [
+    0.3,
+    0.3
+  ],
+  "veloren/armor/misc/belt/cloth_blood.vox": [
+    0.2,
+    1.0
+  ],
+  "veloren/armor/misc/bag/soulkeeper_cursed.vox": [
+    2.0,
+    0.5
+  ],
+  "veloren/armor/misc/head/gnarling_mask_drop.vox": [
+    0.5,
+    0.3
+  ],
+  "veloren/armor/misc/head/facegourd.vox": [
+    1.0,
+    0.35
+  ],
+  "veloren/armor/misc/head/hare_hat.vox": [
+    0.3,
+    0.4
+  ],
+  "veloren/armor/misc/head/howl_cowl.vox": [
+    0.5,
+    0.5
+  ],
+  "veloren/armor/misc/foot/iceskate.vox": [
+    1.0,
+    0.35
+  ],
+  "veloren/armor/misc/chest/cloth_red_kimono.vox": [
+    1.0,
+    1.3
+  ],
+  "veloren/armor/misc/bag/knitted_red_pouch.vox": [
+    0.15,
+    0.2
+  ],
+  "veloren/armor/miner/helmet.vox": [
+    2.0,
+    0.35
+  ],
+  "veloren/armor/misc/head/mitre.vox": [
+    0.5,
+    0.4
+  ],
+  "veloren/armor/misc/head/helmet_orc_m.vox": [
+    2.0,
+    0.35
+  ],
+  "veloren/armor/misc/head/scarlet_spectacles/scarlet_spectacles.vox": [
+    0.04,
+    0.15
+  ],
+  "veloren/armor/misc/back/short-0.vox": [
+    0.6,
+    0.8
+  ],
+  "veloren/armor/misc/head/pipe.vox": [
+    0.08,
+    0.15
+  ],
+  "veloren/armor/misc/head/spikeguard.vox": [
+    2.5,
+    0.35
+  ],
+  "veloren/armor/misc/chest/plate_grey.vox": [
+    8.0,
+    0.65
+  ],
+  "veloren/armor/misc/head/straw.vox": [
+    0.2,
+    0.4
+  ],
+  "veloren/armor/misc/head/bandana/thief.vox": [
+    0.1,
+    0.6
+  ],
+  "veloren/armor/misc/bag/troll_hide_pack.vox": [
+    4.0,
+    0.8
+  ],
+  "veloren/armor/misc/foot/ski.vox": [
+    2.0,
+    1.8
+  ],
+  "veloren/armor/misc/head/woolly_wintercap.vox": [
+    0.2,
+    0.3
+  ],
+  "veloren/armor/misc/bag/woven_red_bag.vox": [
+    0.6,
+    0.4
+  ],
+  "veloren/item/crafting/abyssal_heart.vox": [
+    2.0,
+    0.25
+  ],
+  "veloren/item/crafting/alkahest.vox": [
+    0.5,
+    0.2
+  ],
+  "veloren/item/crafting/animal_misc/elegant_crest.vox": [
+    0.05,
+    0.3
+  ],
+  "veloren/item/mineral/ore/bloodstone.vox": [
+    3.0,
+    0.2
+  ],
+  "veloren/item/crafting/bloody_tear.vox": [
+    0.03,
+    0.05
+  ],
+  "veloren/item/key/key_bone.vox": [
+    0.08,
+    0.15
+  ],
+  "veloren/item/crafting/brinestone.vox": [
+    2.0,
+    0.2
+  ],
+  "veloren/item/crafting/cloth/cloth_strips.vox": [
+    0.2,
+    0.5
+  ],
+  "veloren/sprite/mineral/deposit/coal_2.vox": [
+    80.0,
+    0.8
+  ],
+  "veloren/item/crafting/cotton_boll.vox": [
+    0.01,
+    0.08
+  ],
+  "veloren/item/crafting/animal_misc/large_horn.vox": [
+    1.0,
+    0.5
+  ],
+  "veloren/item/mineral/gem/amethyst.vox": [
+    0.1,
+    0.06
+  ],
+  "veloren/item/crafting/animal_misc/strong_pincer.vox": [
+    2.0,
+    0.4
+  ],
+  "veloren/item/crafting/hide/dragon_scale.vox": [
+    1.0,
+    0.35
+  ],
+  "veloren/item/crafting/dwarven_battery.vox": [
+    5.0,
+    0.3
+  ],
+  "veloren/item/crafting/earthern_shard.vox": [
+    2.0,
+    0.2
+  ],
+  "veloren/sprite/wood/eldwood.vox": [
+    100.0,
+    1.5
+  ],
+  "veloren/item/crafting/hide/animal_hide.vox": [
+    3.0,
+    1.5
+  ],
+  "veloren/item/wood/frostwood.vox": [
+    2.0,
+    1.0
+  ],
+  "veloren/item/crafting/animal_misc/fur.vox": [
+    0.02,
+    0.1
+  ],
+  "veloren/item/crafting/glacial_crystal.vox": [
+    2.0,
+    0.3
+  ],
+  "veloren/item/crafting/golem_core.vox": [
+    8.0,
+    0.3
+  ],
+  "veloren/item/crafting/golemite_slab.vox": [
+    25.0,
+    0.5
+  ],
+  "veloren/item/crafting/animal_misc/claw.vox": [
+    0.2,
+    0.15
+  ],
+  "veloren/item/crafting/leather/leather_strips.vox": [
+    0.4,
+    0.6
+  ],
+  "veloren/item/crafting/animal_misc/lively_vine.vox": [
+    0.3,
+    1.0
+  ],
+  "veloren/item/crafting/living_embers.vox": [
+    0.2,
+    0.15
+  ],
+  "veloren/item/mineral/ore/lodestone.vox": [
+    3.0,
+    0.2
+  ],
+  "veloren/item/crafting/animal_misc/long_tusk.vox": [
+    4.0,
+    0.25
+  ],
+  "veloren/item/crafting/pearl.vox": [
+    0.003,
+    0.015
+  ],
+  "veloren/item/crafting/animal_misc/phoenix_feather.vox": [
+    0.1,
+    0.6
+  ],
+  "veloren/item/crafting/plant_fiber.vox": [
+    0.3,
+    0.5
+  ],
+  "veloren/item/crafting/animal_misc/raptor_feather.vox": [
+    0.05,
+    0.4
+  ],
+  "veloren/item/crafting/leather/rigid_leather.vox": [
+    2.0,
+    0.6
+  ],
+  "veloren/item/mineral/ore/velorite.vox": [
+    3.0,
+    0.2
+  ],
+  "veloren/item/crafting/sentient_seed.vox": [
+    0.1,
+    0.1
+  ],
+  "veloren/item/crafting/animal_misc/sharp_fang.vox": [
+    0.05,
+    0.1
+  ],
+  "veloren/item/crafting/cloth/cotton.vox": [
+    0.2,
+    0.3
+  ],
+  "veloren/item/crafting/sticky_thread.vox": [
+    0.2,
+    0.15
+  ],
+  "veloren/item/key/key_terracotta_door.vox": [
+    0.5,
+    0.2
+  ],
+  "veloren/item/key/key_vampire.vox": [
+    0.5,
+    0.25
+  ],
+  "veloren/item/crafting/animal_misc/venom_sac.vox": [
+    0.2,
+    0.15
+  ],
+  "veloren/item/crafting/animal_misc/viscous_ooze.vox": [
+    0.5,
+    0.2
+  ],
+  "veloren/armor/misc/neck/abyssal_gorget.vox": [
+    2.0,
+    0.4
+  ],
+  "veloren/armor/misc/ring/abyssal_ring.vox": [
+    0.02,
+    0.025
+  ],
+  "veloren/armor/misc/neck/ankh_of_life.vox": [
+    0.1,
+    0.1
+  ],
+  "veloren/sprite/wizard/magical_seal.vox": [
+    8.0,
+    1.5
+  ],
+  "veloren/weapon/sceptre/caduceus.vox": [
+    3.0,
+    1.8
+  ],
+  "veloren/weapon/sword/caladbolg.vox": [
+    4.0,
+    1.5
+  ],
+  "veloren/armor/misc/neck/carcanet_of_wrath.vox": [
+    0.3,
+    0.4
+  ],
+  "veloren/sprite/misc/sea_decor_block.vox": [
+    60.0,
+    0.5
+  ],
+  "veloren/item/consumable/potion_curious.vox": [
+    0.5,
+    0.2
+  ],
+  "veloren/sprite/misc/ensnaring_web.vox": [
+    0.05,
+    1.5
+  ],
+  "veloren/sprite/misc/scarecrow.vox": [
+    15.0,
+    2.0
+  ],
+  "veloren/object/gelid_gel.vox": [
+    3.0,
+    0.3
+  ],
+  "veloren/sprite/quest/gnarling_carving.vox": [
+    5.0,
+    0.4
+  ],
+  "veloren/object/gnarling_totem_green.vox": [
+    80.0,
+    1.8
+  ],
+  "veloren/armor/misc/neck/haniwa_talisman.vox": [
+    0.2,
+    0.2
+  ],
+  "veloren/sprite/chests/chest_haniwa_urn.vox": [
+    25.0,
+    0.8
+  ],
+  "veloren/weapon/hammer/2hhammer_harvester.vox": [
+    12.0,
+    1.8
+  ],
+  "veloren/sprite/misc/icespike.vox": [
+    100.0,
+    1.5
+  ],
+  "veloren/object/portal.vox": [
+    1500.0,
+    3.0
+  ],
+  "veloren/sprite/quest/legoom_leaf.vox": [
+    0.4,
+    0.8
+  ],
+  "veloren/item/charms/lifesteal_charm.vox": [
+    0.1,
+    0.15
+  ],
+  "veloren/weapon/staff/firestaff_mindflayer.vox": [
+    3.0,
+    1.8
+  ],
+  "veloren/weapon/axe/parashu.vox": [
+    5.0,
+    1.2
+  ],
+  "veloren/sprite/chests/chest_coral.vox": [
+    80.0,
+    1.2
+  ],
+  "veloren/weapon/bow/longbow_saurok.vox": [
+    2.0,
+    1.8
+  ],
+  "veloren/sprite/misc/crystal_ball.vox": [
+    8.0,
+    0.35
+  ],
+  "veloren/weapon/sceptre/sceptre_sea_bishop.vox": [
+    4.0,
+    2.0
+  ],
+  "veloren/object/sea_lantern.vox": [
+    5.0,
+    0.4
+  ],
+  "veloren/sprite/misc/sea_decor_emblem.vox": [
+    30.0,
+    0.6
+  ],
+  "veloren/armor/misc/neck/shell.vox": [
+    0.1,
+    0.4
+  ],
+  "veloren/object/surprise_egg.vox": [
+    2.0,
+    0.3
+  ],
+  "veloren/weapon/bow/terracotta_besieger_bow.vox": [
+    2.0,
+    1.5
+  ],
+  "veloren/sprite/chests/chest_terracotta.vox": [
+    300.0,
+    2.2
+  ],
+  "veloren/object/terracotta_statue.vox": [
+    500.0,
+    2.0
+  ],
+  "veloren/weapon/sceptre/root_evil.vox": [
+    3.0,
+    1.8
+  ],
+  "veloren/sprite/grave/grave_4.vox": [
+    300.0,
+    1.2
+  ],
+  "veloren/sprite/chests/chest_witch.vox": [
+    40.0,
+    0.8
+  ],
+  "veloren/glider/tephras.vox": [
+    8.0,
+    5.0
+  ],
+  "veloren/glider/butterfly1.vox": [
+    6.0,
+    5.0
+  ],
+  "veloren/glider/cloverleaf.vox": [
+    6.0,
+    5.0
+  ],
+  "veloren/glider/leaves.vox": [
+    6.0,
+    5.0
+  ],
+  "veloren/glider/moonrise.vox": [
+    8.0,
+    5.0
+  ],
+  "veloren/glider/winter_wings.vox": [
+    8.0,
+    5.0
+  ],
+  "veloren/item/crafting_tool/sewing_set.vox": [
+    0.8,
+    0.3
+  ],
+  "veloren/item/utility/veloren_coin.vox": [
+    0.01,
+    0.03
+  ],
+  "veloren/item/recipe/recipe_weaving.vox": [
+    0.8,
+    0.3
+  ],
+  "veloren/sprite/lantern/lanternairship_ground_chestnut_S_on.vox": [
+    3.0,
+    0.5
+  ],
+  "veloren/lantern/divers_light.vox": [
+    2.0,
+    0.35
+  ],
+  "veloren/lantern/frozen_heart.vox": [
+    2.0,
+    0.35
+  ],
+  "veloren/lantern/seeking_eye.vox": [
+    2.0,
+    0.35
+  ],
+  "veloren/lantern/luminous_bloom.vox": [
+    1.0,
+    0.4
+  ],
+  "veloren/sprite/lantern/mine_lamp.vox": [
+    4.0,
+    0.5
+  ],
+  "veloren/sprite/lantern/lamp_terracotta_on.vox": [
+    2.0,
+    0.35
+  ],
+  "veloren/lantern/polaris.vox": [
+    2.0,
+    0.35
+  ],
+  "veloren/sprite/lantern/lamp_metal_base.vox": [
+    8.0,
+    0.7
+  ],
+  "veloren/sprite/lantern/lamp_metal_shingles_cyan_on.vox": [
+    4.0,
+    0.5
+  ],
+  "veloren/sprite/beehive/beehive.vox": [
+    15.0,
+    0.6
+  ],
+  "veloren/sprite/crystal/ice_crystal_5.vox": [
+    120.0,
+    1.0
+  ],
+  "veloren/sprite/mineral/deposit/crystal/floor/purple-2.vox": [
+    150.0,
+    1.0
+  ],
+  "veloren/sprite/bone/bone-3.vox": [
+    3.0,
+    0.6
+  ],
+  "veloren/sprite/rocks/rock-2.vox": [
+    500.0,
+    1.2
+  ],
+  "veloren/sprite/misc/tent.vox": [
+    30.0,
+    2.5
+  ],
+  "veloren/sprite/door/door-wide-airship.vox": [
+    120.0,
+    2.0
+  ],
+  "veloren/sprite/window/window_arabic.vox": [
+    40.0,
+    1.5
+  ],
+  "veloren/sprite/crafting_station/cauldron.vox": [
+    50.0,
+    0.8
+  ],
+  "veloren/weapon/tool/hoe_green.vox": [
+    2.0,
+    1.5
+  ],
+  "veloren/sprite/crafting_station/loom.vox": [
+    100.0,
+    1.8
+  ],
+  "veloren/weapon/tool/golf_club.vox": [
+    0.4,
+    1.0
+  ],
+  "veloren/sprite/crafting_station/tanning_rack.vox": [
+    100.0,
+    2.0
+  ],
+  "veloren/sprite/crafting_station/salvaging_station.vox": [
+    150.0,
+    1.8
+  ],
+  "veloren/weapon/tool/broom-belzeshrub.vox": [
+    1.0,
+    1.5
+  ],
+  "veloren/sprite/crafting_station/forge.vox": [
+    500.0,
+    1.5
+  ],
+  "veloren/sprite/crafting_station/spinning_wheel.vox": [
+    20.0,
+    1.2
+  ],
+  "veloren/weapon/tool/pickaxe_stone.vox": [
+    3.0,
+    1.0
+  ],
+  "veloren/sprite/crafting_station/crafting_bench.vox": [
+    100.0,
+    1.8
+  ]
+}

@@ -1,6 +1,6 @@
 # E Mod
 
-A Three.js and Rapier physics sandbox with 1,000 searchable object types, eight environments and up to 5,000 placed objects. Try throwing a 15 kg penguin into a 160 kg anvil. Catalog weights are approximate masses in kilograms and are applied to the rigid bodies. Small and oversized models use sandbox-friendly visual scales.
+A Three.js and Rapier physics sandbox with 2,000 searchable object types, eight environments and up to 5,000 placed objects. One simulation unit is one meter. The library shows the longest dimension and approximate mass of each object. For example, the basketball measures 24 cm across.
 
 [Play E Mod](https://e-mod.vercel.app)
 
@@ -13,7 +13,7 @@ npm ci
 npm run dev
 ```
 
-Use `npm run build` for a production build and `npm run preview` to serve it locally.
+Use `npm test` to check the catalog and its mesh dimensions, `npm run build` for a production build and `npm run preview` to serve it locally.
 
 ## Controls
 
@@ -31,9 +31,20 @@ The simulation uses WebGL 2 and WebAssembly. Performance at maximum capacity dep
 
 ## Asset credits
 
-The 992 additional models are by [Kenney](https://kenney.nl), distributed under CC0. The source paths in `catalog.json` refer to the [pinned asset collection](https://github.com/shorepine/kenney/tree/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d). Bundled models and thumbnails use baked vertex colors and load on demand.
+Each entry in `catalog.json` records its source collection and original model path. Models and thumbnails are bundled locally and load on demand.
 
-The crate, steel barrel, tire, road barrier, cardboard box, and toolbox use existing Poly Haven models, optimized for instanced rendering. The concrete surface and industrial lighting are also from Poly Haven. The assets are distributed under CC0.
+- Kenney models are licensed under CC0. [Source collection](https://github.com/shorepine/kenney/tree/3694c6879e487c108f55677be7dd2ca75b07cc3b/3d)
+- The Base Mesh models are licensed under CC0. [GLB collection](https://github.com/M3-org/base-meshes/tree/2b944200d24c8a7caf698257a3047619d3ab9268) · [USD collection](https://github.com/chibifire-stages/thebasemesh-stage/tree/00266396a3c75d2e03ef4badc75e14d45c8f90a3)
+- Quaternius models use CC0. [Pack licenses and original sources](https://github.com/trebeljahr/quaternius-showcase/blob/0128ca510d653bb04d6d1e4885bd8890b5050b4f/LICENSES.md)
+- Veloren artwork and its converted meshes and thumbnails are licensed under GPL-3.0-or-later. [Attribution and conversion notes](public/credits/veloren/ATTRIBUTION.md) · [License](public/credits/veloren/LICENSE) · [Corresponding source](public/credits/veloren/veloren-corresponding-source.tar.gz)
+
+Additional Veloren models are credited in the [reserve attribution](public/credits/veloren/reserve/ATTRIBUTION.md) and have a separate [corresponding source archive](public/credits/veloren/reserve/veloren-reserve-corresponding-source.tar.gz).
+
+The Khronos sample collection includes individually licensed works. [Credits, licenses, and transformation notes](public/credits/sample-assets.md)
+
+NASA models are adapted from the NASA 3D Resources collection for real-time rendering. [Per-model author credits and original NASA pages](public/credits/nasa-models.json) · [NASA media usage guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/)
+
+The crate, steel barrel, tire, road barrier, cardboard box, and toolbox use existing Poly Haven models, optimized for instanced rendering. The concrete surface and industrial lighting are also from Poly Haven. All models from Poly Haven are distributed under CC0. Search the original slug from `catalog.json` in the [Poly Haven model library](https://polyhaven.com/models).
 
 - [Wooden Crate 01](https://polyhaven.com/a/wooden_crate_01)
 - [Barrel 03](https://polyhaven.com/a/barrel_03)

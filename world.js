@@ -1,5 +1,8 @@
 import * as T from "three";
 import R from "@dimforge/rapier3d-compat";
+export const FIELD_HALF_SIZE = 1024;
+export const ROOM_HALF_SIZE = 32;
+export const ROOM_HEIGHT = 7.85;
 export const environments = [
   "Testing ground",
   "Plain room",
@@ -64,18 +67,21 @@ export function buildEnvironment(id, scene, world, barrier) {
       );
     return m;
   };
-  const ground = add(64, 0.5, 64, 0, -0.25, 0, floor);
+  const halfSize = id === 1 ? ROOM_HALF_SIZE : FIELD_HALF_SIZE;
+  const ground = add(halfSize * 2, 0.5, halfSize * 2, 0, -0.25, 0, floor);
   if (![4, 6, 7].includes(id)) {
     Object.assign(ground.material, concreteMaps);
     ground.material.color.set(0xddddda);
     const uv = ground.geometry.attributes.uv;
     for (let j = 0; j < uv.count; j++)
-      uv.setXY(j, uv.getX(j) * 16, uv.getY(j) * 16);
+      uv.setXY(j, uv.getX(j) * halfSize, uv.getY(j) * halfSize);
   }
-  if (id === 1) add(64, 0.3, 64, 0, 8, 0, 0xd9d7cf);
-  for (const s of [-1, 1]) {
-    add(64, id === 1 ? 8 : 0.32, 0.45, 0, id === 1 ? 4 : 0.16, s * 32, floor);
-    add(0.45, id === 1 ? 8 : 0.32, 64, s * 32, id === 1 ? 4 : 0.16, 0, floor);
+  if (id === 1) {
+    add(64, 0.3, 64, 0, ROOM_HEIGHT + 0.15, 0, 0xd9d7cf);
+    for (const s of [-1, 1]) {
+      add(64, 8, 0.45, 0, 4, s * ROOM_HALF_SIZE, floor);
+      add(0.45, 8, 64, s * ROOM_HALF_SIZE, 4, 0, floor);
+    }
   }
   if ([0, 2, 5].includes(id)) {
     for (const z of [-5.4, 5.5])
@@ -83,14 +89,16 @@ export function buildEnvironment(id, scene, world, barrier) {
     for (const x of [-8, 8]) add(0.09, 0.012, 11, x, 0.014, 0, trim, 0, false);
     for (let k = 0; k < 4; k++)
       add(2.7, 0.42 * (k + 1), 1.05, -6, 0.21 * (k + 1), -1 - k, floor);
-    for (const x of [-4.8, -1.9, 1]) {
+    for (const x of [-4.6, -2.8, -1]) {
       const m = new T.Mesh(barrier.geometry, barrier.material);
-      m.position.set(x, 0.75, -6.1);
+      m.position.set(x, barrier.size.y / 2, -4.1);
       m.castShadow = m.receiveShadow = true;
       m.userData.shared = true;
       group.add(m);
       world.createCollider(
-        R.ColliderDesc.cuboid(1.4, 0.75, 0.58).setTranslation(x, 0.75, -6.1),
+        new R.ColliderDesc(barrier.colliders[0].shape).setTranslation(
+          ...m.position.toArray(),
+        ),
         body,
       );
     }

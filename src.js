@@ -7,7 +7,13 @@ import R from "@dimforge/rapier3d-compat";
 import { setupLibrary } from "./library.js";
 import { items, loadCatalogModel } from "./catalog-models.js";
 import { names, loadModel } from "./models.js";
-import { environments, buildEnvironment } from "./world.js";
+import {
+  buildEnvironment,
+  environments,
+  FIELD_HALF_SIZE,
+  ROOM_HALF_SIZE,
+  ROOM_HEIGHT,
+} from "./world.js";
 const LIMIT = 5000;
 const $ = (id) => document.getElementById(id);
 const icon = (id) =>
@@ -37,12 +43,14 @@ async function start() {
   renderer.toneMapping = T.ACESFilmicToneMapping;
   renderer.toneMappingExposure = 1.05;
   renderer.shadowMap.enabled = true;
-  renderer.shadowMap.type = T.PCFSoftShadowMap;
+  renderer.shadowMap.type = T.PCFShadowMap;
   renderer.setPixelRatio(Math.min(devicePixelRatio, 1.75));
   $("scene").append(renderer.domElement);
   const scene = new T.Scene(),
-    camera = new T.PerspectiveCamera(48, 1, 0.12, 300),
+    camera = new T.PerspectiveCamera(46, 1, 0.02, 140),
     world = new R.World({ x: 0, y: -9.81, z: 0 });
+  world.integrationParameters.normalizedAllowedLinearError = 0.00015;
+  world.integrationParameters.normalizedPredictionDistance = 0.002;
   sky.mapping = T.EquirectangularReflectionMapping;
   scene.environment = sky;
   scene.environmentIntensity = 0.85;
@@ -69,24 +77,23 @@ async function start() {
   const sun = illuminate(scene);
   sun.castShadow = true;
   sun.shadow.mapSize.set(2048, 2048);
-  Object.assign(sun.shadow.camera, {
-    left: -24,
-    right: 24,
-    top: 24,
-    bottom: -24,
-    far: 80,
-  });
-  sun.shadow.normalBias = 0.025;
+  const sunDirection = sun.position.clone().normalize();
+  scene.add(sun.target);
   const controls = new OrbitControls(camera, renderer.domElement);
   controls.enableDamping = true;
   controls.maxPolarAngle = Math.PI * 0.48;
-  controls.minDistance = 2;
-  controls.maxDistance = 33;
-  controls.maxZoom = 5;
-  controls.target.set(0, 1.4, -0.8);
-  camera.position.set(9.5, 5.3, 12.8);
-  controls.update();
-  controls.saveState();
+  controls.minDistance = 0.006;
+  controls.maxDistance = FIELD_HALF_SIZE * 2;
+  controls.zoomToCursor = true;
+  const homeTarget = new T.Vector3(0, 0.45, -0.48);
+  const homeOffset = new T.Vector3(3.45, 2.45, 4.8).sub(homeTarget);
+  function resetView() {
+    controls.target.copy(homeTarget);
+    camera.position
+      .copy(homeTarget)
+      .addScaledVector(homeOffset, Math.max(1, 0.78 / camera.aspect));
+    controls.update();
+  }
   const buckets = new Map(),
     pending = new Map(),
     dirty = new Set();
@@ -142,7 +149,7 @@ async function start() {
   }
   Promise.all(
     [0, 1, 3, 5, 6, 7].map(async (t) => {
-      const lod = await loadModel(t, true);
+      const lod = await loadModel(t, true, assets[t].size);
       assets[t].lod = lod.geometry;
       lod.material.dispose();
       if (loadedScene && buckets.has(t))
@@ -160,18 +167,31 @@ async function start() {
     cleanup;
   const proxy = new T.Object3D(),
     ray = new T.Raycaster(),
-    pointer = new T.Vector2();
+    pointer = new T.Vector2(),
+    zeroVelocity = new T.Vector3();
   const previews = new T.Scene();
   illuminate(previews);
   previews.environment = sky;
-  const cam = new T.OrthographicCamera(-1.48, 1.48, 1.38, -1.38, 0.1, 20);
+  const cam = new T.OrthographicCamera(-1, 1, 1, -1, 0.1, 20);
   cam.position.set(3, 2.4, 4);
   cam.lookAt(0, 0, 0);
+  cam.updateMatrixWorld();
   renderer.setSize(134, 124, false);
-  names.forEach((n, i) => {
+  names.forEach((_, i) => {
     const obj = new T.Mesh(assets[i].geometry, assets[i].material);
+    const bounds = obj.geometry.boundingBox
+      .clone()
+      .applyMatrix4(cam.matrixWorldInverse);
+    const size = bounds.getSize(new T.Vector3());
+    const halfHeight = Math.max(size.y, (size.x * 124) / 134) * 0.58;
+    cam.top = halfHeight;
+    cam.bottom = -halfHeight;
+    cam.right = (halfHeight * 134) / 124;
+    cam.left = -cam.right;
+    cam.updateProjectionMatrix();
     previews.add(obj);
     renderer.render(previews, cam);
+    items[i].meters = Math.max(...assets[i].size.toArray());
     items[i].thumbnail = renderer.domElement.toDataURL();
     previews.remove(obj);
   });
@@ -188,50 +208,22 @@ async function start() {
   }
   new ResizeObserver(resize).observe($("scene"));
   resize();
+  resetView();
   function add(t, x, y, z, angle = 0, velocity) {
     if (total >= LIMIT) return;
+    const { size, colliders } = assets[t];
     const desc = R.RigidBodyDesc.dynamic()
       .setTranslation(x, y, z)
       .setRotation(
         new T.Quaternion().setFromAxisAngle(new T.Vector3(0, 1, 0), angle),
       )
-      .setCcdEnabled(!!velocity);
+      .setCcdEnabled(!!velocity || Math.min(size.x, size.y, size.z) < 0.08);
     const rb = world.createRigidBody(desc);
     let bucket = buckets.get(t);
     if (!bucket || bucket.bodies.length === bucket.capacity)
       bucket = createBucket(t, Math.min(LIMIT, (bucket?.capacity ?? 8) * 2));
     const slot = bucket.bodies.length;
-    rb.userData = { type: t, slot };
-    const shapes = [
-      () => R.ColliderDesc.cuboid(1.15, 0.56, 0.66),
-      () => R.ColliderDesc.cylinder(0.945, 0.654),
-      () => R.ColliderDesc.cone(0.82, 0.59),
-      () => R.ColliderDesc.cylinder(0.24, 0.79),
-      () => R.ColliderDesc.ball(0.62),
-      () => R.ColliderDesc.cuboid(1.4, 0.75, 0.58),
-      () => R.ColliderDesc.cuboid(0.6, 0.55, 0.8),
-      () => R.ColliderDesc.cuboid(0.7, 0.41, 0.38),
-    ];
-    const colliders =
-      t === 3
-        ? Array.from({ length: 10 }, (_, k) => {
-            const a = (k * Math.PI) / 5;
-            return R.ColliderDesc.roundCuboid(0.17, 0.17, 0.15, 0.072)
-              .setTranslation(0.55 * Math.sin(a), 0, 0.55 * Math.cos(a))
-              .setRotation(
-                new T.Quaternion().setFromAxisAngle(new T.Vector3(0, 1, 0), a),
-              );
-          })
-        : t < 8
-          ? [shapes[t]()]
-          : [
-              R.ColliderDesc.convexHull(assets[t].hull) ??
-                R.ColliderDesc.cuboid(
-                  ...assets[t].size
-                    .toArray()
-                    .map((v) => Math.max(0.015, v / 2)),
-                ),
-            ];
+    rb.userData = { type: t, slot, home: { x, y, z } };
     for (const collider of colliders)
       world.createCollider(
         collider
@@ -251,16 +243,21 @@ async function start() {
   }
   function syncBody(rb) {
     if (!rb.userData) return;
+    const { type, slot, home } = rb.userData;
     proxy.position.copy(rb.translation());
-    if (proxy.position.y < -12) {
-      proxy.position.set(0, 4, 0);
+    if (
+      proxy.position.y < -12 &&
+      proxy.position.y < -assets[type].size.length()
+    ) {
+      proxy.position.copy(home);
       rb.setTranslation(proxy.position, true);
-      rb.setLinvel({ x: 0, y: 0, z: 0 }, true);
+      rb.setLinvel(zeroVelocity, true);
+      rb.setAngvel(zeroVelocity, true);
     }
-    const mesh = buckets.get(rb.userData.type).mesh;
+    const mesh = buckets.get(type).mesh;
     proxy.quaternion.copy(rb.rotation());
     proxy.updateMatrix();
-    mesh.setMatrixAt(rb.userData.slot, proxy.matrix);
+    mesh.setMatrixAt(slot, proxy.matrix);
     dirty.add(mesh);
   }
   function tally() {
@@ -287,37 +284,57 @@ async function start() {
   };
   function seed() {
     clear();
+    const place = (t, x, z, level = 0, angle = 0) => {
+      const h = assets[t].size.y;
+      add(t, x, (h + 0.002) * (level + 0.5), z, angle);
+    };
+    const crate = assets[0].size;
     for (let j = 0; j < 2; j++)
       for (let k = 0; k < 3; k++)
-        add(0, -3.5 + k * 2.32, 0.57, -1.7 + j * 1.35);
-    for (let k = 0; k < 2; k++) add(0, -3.5 + k * 2.32, 1.7, -1.7);
-    add(0, -3.5, 2.84, -1.7);
+        place(0, -1.58 + k * (crate.x + 0.025), -0.7 + j * (crate.z + 0.025));
+    for (let k = 0; k < 2; k++)
+      place(0, -1.58 + k * (crate.x + 0.025), -0.7, 1);
+    place(0, -1.58, -0.7, 2);
     for (const [x, z] of [
-      [2.8, -3.6],
-      [4.3, -3.4],
-      [3.3, -2.2],
+      [0.92, -1.48],
+      [1.62, -1.43],
+      [1.16, -0.79],
     ])
-      add(1, x, 0.96, z);
-    add(1, 2.8, 2.87, -3.6);
+      place(1, x, z);
+    place(1, 0.92, -1.48, 1);
     for (const [x, z] of [
-      [-4, 2.5],
-      [4.9, -0.35],
-      [4.8, 2.4],
+      [-1.77, 1.22],
+      [2.15, -0.24],
+      [1.89, 1.07],
     ])
-      add(2, x, 0.84, z);
-    for (let j = 0; j < 3; j++) add(3, -0.7, 0.25 + j * 0.5, 3.1, 0.3);
-    add(3, 0.95, 0.25, 3.6);
-    add(4, 3.05, 0.63, 2.85);
-    add(5, 4, 0.77, -5.6, -0.1);
-    add(6, -2.7, 0.56, 2.2, 0.1);
-    add(7, 1.5, 0.42, 1.5, -0.4);
+      place(2, x, z);
+    for (let j = 0; j < 3; j++) place(3, -0.28, 1.16, j, 0.3);
+    place(3, 0.46, 1.43);
+    place(4, 1.06, 1.1);
+    place(5, 1.18, -2.59, 0, -0.1);
+    place(6, -1.04, 0.76, 0, 0.1);
+    place(7, 0.67, 0.58, 0, -0.4);
     tally();
   }
   environments.forEach((v, i) => $("environment").add(new Option(v, i)));
   function setEnv(i) {
+    if (
+      i === 1 &&
+      [...buckets.keys()].some((t) => {
+        const { x, y, z } = assets[t].size;
+        return y >= ROOM_HEIGHT || Math.max(x, z) >= 2 * (ROOM_HALF_SIZE - 0.5);
+      })
+    ) {
+      $("environment").value = env;
+      $("environment").dispatchEvent(new Event("input"));
+      notify("An object in this scene is too large for Plain room");
+      return;
+    }
     cleanup?.();
     env = i;
     cleanup = buildEnvironment(i, scene, world, assets[5]);
+    $("environment").value = i;
+    $("environment").dispatchEvent(new Event("input"));
     document.querySelector("h1").textContent = environments[i];
     $("number").textContent = String(i + 1).padStart(2, "0") + " / 08";
     world.forEachRigidBody((b) => {
@@ -329,7 +346,7 @@ async function start() {
   $("environment").onchange = (e) => setEnv(Number(e.target.value));
   $("reset").onclick = () => {
     seed();
-    controls.reset();
+    resetView();
     notify("Object layout restored");
   };
   function setMode(i) {
@@ -360,6 +377,60 @@ async function start() {
     ($("quantity").value = Math.max(1, quantity() - 1));
   $("plus").onclick = () =>
     ($("quantity").value = Math.min(LIMIT, quantity() + 1));
+  function updateCameraRange() {
+    const distance = controls.getDistance();
+    const near = Math.max(0.0003, distance / 360);
+    const far = Math.max(140, distance * 5);
+    if (camera.near !== near || camera.far !== far) {
+      camera.near = near;
+      camera.far = far;
+      camera.updateProjectionMatrix();
+    }
+    scene.fog.density = 0.009 * Math.min(1, 15 / distance);
+    if (sun.castShadow) {
+      const radius = Math.max(0.025, distance * 1.65);
+      const shadow = sun.shadow.camera;
+      if (shadow.right !== radius) {
+        Object.assign(shadow, {
+          left: -radius,
+          right: radius,
+          top: radius,
+          bottom: -radius,
+          near: radius * 0.4,
+          far: radius * 5,
+        });
+        shadow.updateProjectionMatrix();
+        sun.shadow.normalBias = radius / 6000;
+      }
+      sun.target.position.copy(controls.target);
+      sun.position
+        .copy(controls.target)
+        .addScaledVector(sunDirection, radius * 2.5);
+    }
+  }
+  function frameObjects(center, halfSize) {
+    const vertical = Math.tan(T.MathUtils.degToRad(camera.fov / 2)) / 1.18;
+    const horizontal = vertical * camera.aspect;
+    const view = camera.position.clone().sub(controls.target).normalize();
+    const right = new T.Vector3().crossVectors(camera.up, view).normalize();
+    const up = new T.Vector3().crossVectors(view, right);
+    const corner = new T.Vector3();
+    let distance = controls.minDistance;
+    for (const x of [-halfSize.x, halfSize.x])
+      for (const y of [-halfSize.y, halfSize.y])
+        for (const z of [-halfSize.z, halfSize.z]) {
+          corner.set(x, y, z);
+          const clearance = Math.max(
+            Math.abs(corner.dot(right)) / horizontal,
+            Math.abs(corner.dot(up)) / vertical,
+          );
+          distance = Math.max(distance, corner.dot(view) + clearance);
+        }
+    controls.target.copy(center);
+    camera.position.copy(center).addScaledVector(view, distance);
+    controls.update();
+    updateCameraRange();
+  }
   async function batch(pos, velocity) {
     const t = selected,
       version = generation,
@@ -378,46 +449,132 @@ async function start() {
       notify("5,000 object limit reached");
       return;
     }
-    if (velocity) audio.whoosh(velocity.length());
     const size = assets[t].size;
-    const pitch = size
-      ? Math.max(size.x, size.z) * 1.12 + 0.02
-      : [2.55, 1.5, 1.45, 1.7, 1.35, 3.05, 1.85, 1.7][t];
-    const height = size ? size.y + 0.06 : 1.95;
-    const side = Math.max(
-        1,
-        Math.min(Math.floor(55 / pitch), Math.ceil(Math.cbrt(n))),
-      ),
-      rows = Math.min(side, Math.ceil(n / side));
-    for (let i = 0; i < n; i++)
-      add(
-        t,
-        clip(
-          pos.x,
-          -30 + ((side - 1) * pitch) / 2,
-          30 - ((side - 1) * pitch) / 2,
-        ) +
-          ((i % side) - (side - 1) / 2) * pitch,
-        pos.y + height / 2 + Math.floor(i / (side * rows)) * height,
-        clip(
-          pos.z,
-          -30 + ((rows - 1) * pitch) / 2,
-          30 - ((rows - 1) * pitch) / 2,
-        ) +
-          ((Math.floor(i / side) % rows) - (rows - 1) / 2) * pitch,
-        Math.random() * 0.15,
-        velocity,
+    const longest = Math.max(size.x, size.y, size.z);
+    const gap = clip(Math.min(size.x, size.y, size.z) * 0.04, 0.0001, 0.08);
+    const pitch = size.clone().addScalar(gap);
+    const large = longest > 10;
+    const fromButton = !pos;
+    const drop = fromButton ? clip(longest * 0.4, 0.002, 2.4) : 0;
+    const spread = fromButton && !large ? Math.min(3, longest * 2.5) : 0;
+    pos =
+      pos?.clone() ??
+      new T.Vector3(
+        controls.target.x + (Math.random() - 0.5) * spread,
+        drop,
+        controls.target.z + (Math.random() - 0.5) * spread,
       );
+    if (velocity) {
+      // Throw from just beyond the camera, accounting for the object's extent.
+      pos.addScaledVector(
+        velocity.clone().normalize(),
+        Math.max(2.4, size.length()),
+      );
+      pos.y -= size.y / 2;
+    }
+    pos.y = Math.max(0, pos.y);
+
+    let halfField = env === 1 ? ROOM_HALF_SIZE - 0.5 : FIELD_HALF_SIZE - 1;
+    let side = Math.ceil(Math.cbrt(n));
+    if (env === 1) {
+      const layers = Math.floor(ROOM_HEIGHT / pitch.y);
+      const maxColumns = Math.floor((halfField * 2) / pitch.x);
+      const maxRows = Math.floor((halfField * 2) / pitch.z);
+      if (layers * maxColumns * maxRows < n) {
+        setEnv(0);
+        halfField = FIELD_HALF_SIZE - 1;
+        pos.y = drop;
+        notify("Moved to Testing ground to fit this spawn");
+      } else {
+        const perLayer = Math.ceil(n / layers);
+        side = Math.max(side, Math.ceil(Math.sqrt(perLayer)));
+        if (maxColumns < side || maxRows < side)
+          side = Math.max(
+            side,
+            Math.ceil(perLayer / Math.min(maxColumns, maxRows)),
+          );
+      }
+    }
+    const columns = Math.min(n, side, Math.floor((halfField * 2) / pitch.x));
+    const rows = Math.min(
+      Math.ceil(n / columns),
+      side,
+      Math.floor((halfField * 2) / pitch.z),
+    );
+    const layers = Math.ceil(n / (columns * rows));
+    const span = new T.Vector3(
+      columns * pitch.x,
+      layers * pitch.y,
+      rows * pitch.z,
+    );
+    const half = span.clone().multiplyScalar(0.5);
+    if (env === 1) pos.y = Math.min(pos.y, ROOM_HEIGHT - span.y);
+    pos.x = clip(pos.x, -halfField + half.x, halfField - half.x);
+    pos.z = clip(pos.z, -halfField + half.z, halfField - half.z);
+    const center = pos.clone().add(new T.Vector3(0, half.y, 0));
+
+    if (env !== 1 && large) {
+      const rotation = new T.Quaternion();
+      const volume = new R.Cuboid(half.x, half.y, half.z);
+      const occupied = () =>
+        world.intersectionWithShape(
+          { x: center.x, y: center.y + gap, z: center.z },
+          rotation,
+          volume,
+        );
+      // Steer oversized button spawns and obstructed placements past the scenery.
+      const openZ = Math.min(20 + half.z, halfField - half.z);
+      if (fromButton) center.z = Math.max(center.z, openZ);
+      if (occupied()) {
+        const { x, z } = center;
+        for (const [nextX, nextZ] of [
+          [x, Math.max(z, openZ)],
+          [x, Math.max(z, openZ) + span.z + 1],
+          [x + span.x + 1, Math.max(z, openZ)],
+          [x - span.x - 1, Math.max(z, openZ)],
+          [x, -openZ],
+        ]) {
+          center.x = clip(nextX, -halfField + half.x, halfField - half.x);
+          center.z = clip(nextZ, -halfField + half.z, halfField - half.z);
+          if (!occupied()) break;
+        }
+        if (occupied()) {
+          notify("This spawn needs more open ground");
+          return;
+        }
+      }
+    }
+    if (velocity) audio.whoosh(velocity.length());
+    for (let i = 0; i < n; i++) {
+      const x = center.x + ((i % columns) - (columns - 1) / 2) * pitch.x;
+      const y = pos.y + (Math.floor(i / (columns * rows)) + 0.5) * pitch.y;
+      const z =
+        center.z +
+        ((Math.floor(i / columns) % rows) - (rows - 1) / 2) * pitch.z;
+      add(t, x, y, z, 0, velocity);
+    }
+    const bounds = new T.Box3().setFromCenterAndSize(center, span);
+    if (
+      large ||
+      bounds.containsPoint(camera.position) ||
+      (fromButton && longest < 0.08)
+    ) {
+      if (fromButton && !large) {
+        center.y -= drop * 0.5;
+        half.y += drop * 0.5;
+      }
+      frameObjects(center, half);
+    }
     tally();
   }
-  $("spawn").onclick = () =>
-    batch(new T.Vector3(Math.random() * 3, 4, Math.random() * 2));
+  $("spawn").onclick = () => batch();
   const direction = new T.Vector3(),
     plane = new T.Plane(),
     anchor = new T.Vector3(),
     last = new T.Vector3(),
     v = new T.Vector3();
   let stamp = 0,
+    heldHeight = 0,
     offset = new T.Vector3();
   function aim(e) {
     const r = renderer.domElement.getBoundingClientRect();
@@ -432,7 +589,7 @@ async function start() {
     aim(e);
     const hit = world.castRay(
       new R.Ray(ray.ray.origin, ray.ray.direction),
-      250,
+      camera.far,
       true,
     );
     const point = hit ? ray.ray.at(hit.timeOfImpact, new T.Vector3()) : null;
@@ -449,13 +606,17 @@ async function start() {
       );
       offset.copy(held.translation()).sub(point);
       last.copy(held.translation());
+      heldHeight = -assets[held.userData.type].geometry.boundingBox
+        .clone()
+        .applyMatrix4(
+          new T.Matrix4().makeRotationFromQuaternion(held.rotation()),
+        ).min.y;
       v.setScalar(0);
       stamp = performance.now();
       held.setBodyType(R.RigidBodyType.KinematicPositionBased, true);
       renderer.domElement.setPointerCapture(e.pointerId);
     } else {
-      const p = ray.ray.at(2.4, new T.Vector3());
-      batch(p, ray.ray.direction.clone().multiplyScalar(17));
+      batch(ray.ray.origin, ray.ray.direction.clone().multiplyScalar(17));
     }
   });
   renderer.domElement.addEventListener("pointermove", (e) => {
@@ -463,7 +624,7 @@ async function start() {
     aim(e);
     if (ray.ray.intersectPlane(plane, anchor)) {
       anchor.add(offset);
-      anchor.y = Math.max(0.8, anchor.y);
+      anchor.y = Math.max(heldHeight, anchor.y);
       const now = performance.now();
       v.copy(anchor)
         .sub(last)
@@ -477,10 +638,8 @@ async function start() {
   function release() {
     if (held) {
       held.setBodyType(R.RigidBodyType.Dynamic, true);
-      held.setLinvel(
-        performance.now() - stamp < 130 ? v : { x: 0, y: 0, z: 0 },
-        true,
-      );
+      if (v.lengthSq() > 1) held.enableCcd(true);
+      held.setLinvel(performance.now() - stamp < 130 ? v : zeroVelocity, true);
       if (performance.now() - stamp < 130 && v.length() > 1)
         audio.whoosh(v.length());
       held = null;
@@ -605,6 +764,7 @@ async function start() {
     }
     dirty.clear();
     controls.update();
+    updateCameraRange();
     renderer.render(scene, camera);
     frames++;
     if (now - since >= 800) {

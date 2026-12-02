@@ -24,6 +24,7 @@ export function formatWeight(kg) {
   if (!Number.isFinite(kg) || kg <= 0) return "—";
   if (kg < 1) {
     const g = kg * 1000;
+    if (g < 0.1) return nf.format(Math.round(g * 1000)) + " mg";
     return (g < 10 ? trim(g.toFixed(1)) : nf.format(Math.round(g))) + " g";
   }
   if (kg < 100) return trim(kg.toFixed(1)) + " kg";
@@ -87,7 +88,7 @@ function scoreToken(t, it) {
   if (it.name.includes(t)) return 58;
   if (it.cat.startsWith(t) || it.catWords.some((w) => w.startsWith(t)))
     return 40;
-  if (t.length < 3) return 0;
+  if (t.length <= 3) return 0;
   let best = 0;
   const max = t.length <= 4 ? 1 : 2;
   for (const w of it.words) {
@@ -162,6 +163,7 @@ export function setupLibrary(items, onSelect, { initial = 0 } = {}) {
       label: name,
       category,
       kg: Number(raw.kg),
+      meters: Number(raw.meters),
       thumbnail: raw.thumbnail || "",
       name: n,
       words: n.split(" ").filter(Boolean),
@@ -210,7 +212,8 @@ export function setupLibrary(items, onSelect, { initial = 0 } = {}) {
   /* Category filter */
   const counts = new Map();
   for (const it of data)
-    if (it.category) counts.set(it.category, (counts.get(it.category) || 0) + 1);
+    if (it.category)
+      counts.set(it.category, (counts.get(it.category) || 0) + 1);
   const cats = [...counts].sort((a, b) => a[0].localeCompare(b[0]));
   const chips = h("div", "lib-chips");
   chips.setAttribute("role", "group");
@@ -272,7 +275,11 @@ export function setupLibrary(items, onSelect, { initial = 0 } = {}) {
     const text = h("span", "lib-row-text");
     text.append(h("span", "lib-row-name", it.label));
     if (it.category) text.append(h("span", "lib-row-cat", it.category));
-    row.append(thumb(it, "sm"), text, h("span", "lib-row-kg", formatWeight(it.kg)));
+    row.append(
+      thumb(it, "sm"),
+      text,
+      h("span", "lib-row-kg", formatWeight(it.kg)),
+    );
     return row;
   }
 
@@ -280,7 +287,10 @@ export function setupLibrary(items, onSelect, { initial = 0 } = {}) {
     const top = scroller.scrollTop,
       height = scroller.clientHeight || ROW * 8;
     const from = Math.max(0, Math.floor(top / ROW) - OVERSCAN);
-    const to = Math.min(results.length, Math.ceil((top + height) / ROW) + OVERSCAN);
+    const to = Math.min(
+      results.length,
+      Math.ceil((top + height) / ROW) + OVERSCAN,
+    );
     const keep = new Set();
     for (let p = from; p < to; p++) {
       const it = results[p];
@@ -316,7 +326,9 @@ export function setupLibrary(items, onSelect, { initial = 0 } = {}) {
 
   function filter() {
     const tokens = fold(query).split(" ").filter(Boolean);
-    const pool = category ? data.filter((it) => it.category === category) : data;
+    const pool = category
+      ? data.filter((it) => it.category === category)
+      : data;
     if (!tokens.length) return pool;
     const scored = [];
     for (const it of pool) {
@@ -347,12 +359,19 @@ export function setupLibrary(items, onSelect, { initial = 0 } = {}) {
     status.textContent = q
       ? nf.format(results.length) +
         (results.length === 1 ? " match" : " matches") +
-        " for “" + q + "”" + where
+        " for “" +
+        q +
+        "”" +
+        where
       : nf.format(results.length) + " objects" + where;
     empty.hidden = results.length > 0;
     scroller.hidden = !results.length;
     emptyText.textContent =
-      "Nothing matches “" + q + "”" + where + ". Check the spelling or try a shorter name.";
+      "Nothing matches “" +
+      q +
+      "”" +
+      where +
+      ". Check the spelling or try a shorter name.";
     spacer.style.height = results.length * ROW + "px";
     // Keep the highlight on the selected object when it is still listed.
     const at = results.findIndex((it) => it.index === selected);
@@ -376,12 +395,23 @@ export function setupLibrary(items, onSelect, { initial = 0 } = {}) {
     selected = index;
     cardThumb.replaceWith((cardThumb = thumb(it, "lg")));
     cardName.textContent = it.label;
-    cardCat.textContent = it.category;
+    const extent = it.meters;
+    const length =
+      extent < 0.01 ? extent * 1000 : extent < 1 ? extent * 100 : extent;
+    const unit = extent < 0.01 ? "mm" : extent < 1 ? "cm" : "m";
+    cardCat.textContent = Number.isFinite(extent)
+      ? it.category + " · " + Number(length.toPrecision(3)) + " " + unit
+      : it.category;
+    cardCat.title = "Size along the longest dimension";
     scaleValue.textContent = formatWeight(it.kg);
     const readout = document.getElementById("selected-readout");
     if (readout) {
-      readout.replaceChildren(h("b", null, it.label), " " + formatWeight(it.kg));
-      readout.title = "Selected: " + it.label + ", about " + formatWeight(it.kg);
+      readout.replaceChildren(
+        h("b", null, it.label),
+        " " + formatWeight(it.kg),
+      );
+      readout.title =
+        "Selected: " + it.label + ", about " + formatWeight(it.kg);
     }
     for (const [i, row] of rows) row.setAttribute("aria-selected", i === index);
     const p = results.indexOf(it);
@@ -414,8 +444,10 @@ export function setupLibrary(items, onSelect, { initial = 0 } = {}) {
     }[e.key];
     if (step) move(cursor + step);
     else if (e.key === "Home" && e.currentTarget === scroller) move(0);
-    else if (e.key === "End" && e.currentTarget === scroller) move(results.length - 1);
-    else if (e.key === "Enter" && results[cursor]) select(results[cursor].index);
+    else if (e.key === "End" && e.currentTarget === scroller)
+      move(results.length - 1);
+    else if (e.key === "Enter" && results[cursor])
+      select(results[cursor].index);
     else return;
     e.preventDefault();
   }

@@ -22,7 +22,8 @@ function openPanel(btn, { focus = false } = {}) {
   for (const other of toggles) {
     if (other === btn) continue;
     // One panel per side; on small screens, one panel at a time.
-    if (sideOf(panelOf(other)) === side || narrow.matches) setPanel(other, false);
+    if (sideOf(panelOf(other)) === side || narrow.matches)
+      setPanel(other, false);
   }
   setPanel(btn, true);
   if (focus) panelOf(btn).querySelector(".close")?.focus();
@@ -67,7 +68,10 @@ function buildEnvironments() {
     const input = label.querySelector("input");
     input.value = opt.value;
     input.checked = select.value === opt.value;
-    label.querySelector(".env-num").textContent = String(i + 1).padStart(2, "0");
+    label.querySelector(".env-num").textContent = String(i + 1).padStart(
+      2,
+      "0",
+    );
     label.querySelector(".env-name").textContent = opt.textContent;
     input.addEventListener("change", () => {
       if (!input.checked) return;
@@ -77,6 +81,10 @@ function buildEnvironments() {
     list.append(label);
   });
 }
+select.addEventListener("input", () => {
+  for (const input of list.querySelectorAll("input"))
+    input.checked = input.value === select.value;
+});
 new MutationObserver(buildEnvironments).observe(select, { childList: true });
 buildEnvironments();
 
@@ -110,7 +118,10 @@ syncPresets();
 /* ---------- Tally lamp follows the paused state ---------- */
 const state = $("state");
 const syncTally = () =>
-  document.body.classList.toggle("paused", state.textContent.trim() === "PAUSED");
+  document.body.classList.toggle(
+    "paused",
+    state.textContent.trim() === "PAUSED",
+  );
 new MutationObserver(syncTally).observe(state, {
   childList: true,
   characterData: true,

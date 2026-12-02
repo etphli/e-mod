@@ -1,0 +1,1061 @@
+{
+  "veloren/armor/chef/hat.vox": {
+    "name": "Chef's Toque",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/voxygen/voxel/armor/chef/hat.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/armor/chef/hat.vox",
+        "git_blob_sha1": "c9c63c671e3debb4d13016322e70fb564e4f5d42"
+      }
+    ],
+    "glb_sha256": "6bf4451b7e1053b651e5fee495c8cf1ebfcd1bb2d9fc2deaa5827f182ea3350b",
+    "thumbnail_sha256": "2412664ed60268860e33498c3d91c66cf574192a68bf10a60de6e346c8bd5b52"
+  },
+  "veloren/armor/merchant/turban.vox": {
+    "name": "Wrapped Turban",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/voxygen/voxel/armor/merchant/turban.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/armor/merchant/turban.vox",
+        "git_blob_sha1": "415715ddb45c9190f4a86a462d8aa98d7372d401"
+      }
+    ],
+    "glb_sha256": "19a46f95d0a957289791db082127d7a1987fdae79044077b1c88934f5be0bed5",
+    "thumbnail_sha256": "8e590b669f773e02869d49c0a923f99dc47bcb072d2c3612c0c6eeb44f53704d"
+  },
+  "veloren/armor/misc/back/rat-tail.vox": {
+    "name": "Costume Tail",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/voxygen/voxel/armor/misc/back/rat-tail.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/armor/misc/back/rat-tail.vox",
+        "git_blob_sha1": "28a3af8e6015b739af40ae778e1b9c22c0f68cc3"
+      }
+    ],
+    "glb_sha256": "25142405507865dad46d4d45a26c592e99bca5088f1f09ed51a75c5d0402b53a",
+    "thumbnail_sha256": "6e0f9142b271a6200e01f62c21e0a72ecef436e2ed5a75d9d822c6342e21a61a"
+  },
+  "veloren/armor/misc/foot/dark_jester_elf.vox": {
+    "name": "Curled Jester Shoe",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/voxygen/voxel/armor/misc/foot/dark_jester_elf.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/armor/misc/foot/dark_jester_elf.vox",
+        "git_blob_sha1": "e6b78c1ca7e06bca21f6ea16b1ef5b62474d24b0"
+      }
+    ],
+    "glb_sha256": "39b476dc0dcf0c59d61b70626607a0dc24f9f91b59960ba84f70114aa0698d84",
+    "thumbnail_sha256": "d35e3234aadf02f6b39b7c7f502a5e54a2ecfb2af658181d0d84e9d4883d13ed"
+  },
+  "veloren/common/voxel/air_balloon/structure.vox": {
+    "name": "Hot Air Balloon",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/common/voxel/air_balloon/structure.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/common/voxel/air_balloon/structure.vox",
+        "git_blob_sha1": "8cbaf25b26dbdfc77e38128e119301f4c341e3c8"
+      },
+      {
+        "path": "assets/common/voxel/air_balloon/rudder.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/common/voxel/air_balloon/rudder.vox",
+        "git_blob_sha1": "6c1c365919485e3d0858c951480aae8986396488"
+      }
+    ],
+    "glb_sha256": "36c78fbd045c4adc3ebe900213140f6bd34fd9cb160fee4bd0f0deb594a72668",
+    "thumbnail_sha256": "c0cc80d7dc5b187c224c17503b7d4f47ed789700b40efb71dbbabb83041cd1dd"
+  },
+  "veloren/common/voxel/airship_human/structure.vox": {
+    "name": "Propeller Airship",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/common/voxel/airship_human/structure.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/common/voxel/airship_human/structure.vox",
+        "git_blob_sha1": "a905b0dcc5be3be74aa37658c027b0f7967c0010"
+      },
+      {
+        "path": "assets/common/voxel/airship_human/propeller-l.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/common/voxel/airship_human/propeller-l.vox",
+        "git_blob_sha1": "d4b2354d977d8e5d4ee2c565cb9067e0eeaa0784"
+      },
+      {
+        "path": "assets/common/voxel/airship_human/propeller-r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/common/voxel/airship_human/propeller-r.vox",
+        "git_blob_sha1": "647eb05281336afeb8bf66e5502febc383ac6f60"
+      },
+      {
+        "path": "assets/common/voxel/airship_human/rudder.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/common/voxel/airship_human/rudder.vox",
+        "git_blob_sha1": "578ce7a5a88e6d606305bc393401b1274f182fb0"
+      }
+    ],
+    "glb_sha256": "38455161f577478da6a9d54152d13c1fff35a82a265f91c7b612a58399bf03ef",
+    "thumbnail_sha256": "be07f31976f8592c76f44800c59b9ccc01a7d6f890c2014a8d9705d21c329f72"
+  },
+  "veloren/common/voxel/carriage/structure.vox": {
+    "name": "Horse-drawn Passenger Carriage",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/common/voxel/carriage/structure.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/common/voxel/carriage/structure.vox",
+        "git_blob_sha1": "33489e69c335cf759454209e431f454ad1550fb6"
+      },
+      {
+        "path": "assets/common/voxel/carriage/axle.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/common/voxel/carriage/axle.vox",
+        "git_blob_sha1": "4a77148a2c6e24c1005a10cada53a4be67c65c38"
+      },
+      {
+        "path": "assets/common/voxel/carriage/axle.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/common/voxel/carriage/axle.vox",
+        "git_blob_sha1": "4a77148a2c6e24c1005a10cada53a4be67c65c38"
+      }
+    ],
+    "glb_sha256": "16ab31b8ad92a886834a5d5bfd78a5fcde8941d87e06ee8076ed4f7d5f8b6909",
+    "thumbnail_sha256": "316eea4792cd1a9f2ea1c1d81db80d1f8698b32e3dd45625d481b7b3e393aead"
+  },
+  "veloren/common/voxel/submarine/structure.vox": {
+    "name": "Submersible",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/common/voxel/submarine/structure.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/common/voxel/submarine/structure.vox",
+        "git_blob_sha1": "59f6f16b972d821bb6d14c006a21b21720b665b9"
+      },
+      {
+        "path": "assets/common/voxel/submarine/prop.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/common/voxel/submarine/prop.vox",
+        "git_blob_sha1": "786de33186b09ce2dc393f4d01615c227a1632c8"
+      },
+      {
+        "path": "assets/common/voxel/submarine/rudder.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/common/voxel/submarine/rudder.vox",
+        "git_blob_sha1": "d470be61030002a9c2aef551ebf4c4ca35e47b06"
+      }
+    ],
+    "glb_sha256": "cc97e5114005b254d54ac71125827b5c333d385ef91bb0b945d264648a0d0a31",
+    "thumbnail_sha256": "2b2f80d390a3c756fc40a9dbe6b0121aa0fb15c22b1cfce80d8bdc757fca66e0"
+  },
+  "veloren/creatures/biped_small/cactid": {
+    "name": "Walking Cactus",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/voxygen/voxel/npc/cactid/male/chest.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/cactid/male/chest.vox",
+        "git_blob_sha1": "b398b3acf68befb11874fed8961cbbdea3355d44"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/cactid/male/pants.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/cactid/male/pants.vox",
+        "git_blob_sha1": "90424c1637834449ec3be983a8e57db6903e44aa"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/cactid/male/head.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/cactid/male/head.vox",
+        "git_blob_sha1": "331ad7a7bd5c32e5e681c7045012319e848d98db"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/cactid/male/hand_r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/cactid/male/hand_r.vox",
+        "git_blob_sha1": "b8eb6a0d1a68c63afc9fefefeb16887236b4c65e"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/cactid/male/hand_r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/cactid/male/hand_r.vox",
+        "git_blob_sha1": "b8eb6a0d1a68c63afc9fefefeb16887236b4c65e"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/cactid/male/foot_r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/cactid/male/foot_r.vox",
+        "git_blob_sha1": "a1268d91561fd4eb26087b6ff4225e2e66fc02f9"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/cactid/male/foot_r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/cactid/male/foot_r.vox",
+        "git_blob_sha1": "a1268d91561fd4eb26087b6ff4225e2e66fc02f9"
+      }
+    ],
+    "glb_sha256": "f8ae77c6f813ef0d06da4a8b1bef4dbe8033e2f71b5ecfd985ad9972077d157b",
+    "thumbnail_sha256": "425fe5485eac7d6d2d214f222eaf0a15b98b8b13f914f8ead033079f21db0dc3"
+  },
+  "veloren/creatures/biped_small/gnoll": {
+    "name": "Gnoll",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/voxygen/voxel/npc/gnoll/rogue/chest.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/gnoll/rogue/chest.vox",
+        "git_blob_sha1": "ad8f558b20ce05fa2a706b5aab9681b84303797a"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/gnoll/rogue/pants.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/gnoll/rogue/pants.vox",
+        "git_blob_sha1": "f9f66b7c8a84e70dd946ddceea6ed7fabcb6955e"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/gnoll/rogue/head.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/gnoll/rogue/head.vox",
+        "git_blob_sha1": "8f944a0a32efbaa956f7222f54229c0e2f4b729c"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/gnoll/rogue/tail.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/gnoll/rogue/tail.vox",
+        "git_blob_sha1": "842c1cf0c6be721efd77d9449838c5f42d76f558"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/gnoll/rogue/hand_r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/gnoll/rogue/hand_r.vox",
+        "git_blob_sha1": "7f334e157ad52e69971bd7dee40a5642d31d68ef"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/gnoll/rogue/hand_r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/gnoll/rogue/hand_r.vox",
+        "git_blob_sha1": "7f334e157ad52e69971bd7dee40a5642d31d68ef"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/gnoll/rogue/foot_r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/gnoll/rogue/foot_r.vox",
+        "git_blob_sha1": "50e0f8f822e69c541ffad01ba3410ff02d76f8af"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/gnoll/rogue/foot_r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/gnoll/rogue/foot_r.vox",
+        "git_blob_sha1": "50e0f8f822e69c541ffad01ba3410ff02d76f8af"
+      }
+    ],
+    "glb_sha256": "2bfb18e0b1aeed7378b0dcba0401a154958cb3dbe69b97aacfe7c8f6e9c9f2bb",
+    "thumbnail_sha256": "6058fddf354b75d80c462b183968d88617ba1111eb687b7e892ac0b5deb9d1a3"
+  },
+  "veloren/creatures/biped_small/goblinruffian": {
+    "name": "Goblin",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/voxygen/voxel/npc/goblin_ruffian/chest.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/goblin_ruffian/chest.vox",
+        "git_blob_sha1": "f9e7928c3c4115038c2b111f15ec79705f3e05fd"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/goblin_ruffian/pants.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/goblin_ruffian/pants.vox",
+        "git_blob_sha1": "b8a31c3030ebb7e0171c9bb225958997e4c656e3"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/goblin_ruffian/head.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/goblin_ruffian/head.vox",
+        "git_blob_sha1": "3ff43a8a03b338b59a7deae815def161a53281a5"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/goblin_ruffian/hand_r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/goblin_ruffian/hand_r.vox",
+        "git_blob_sha1": "eaf1853cbfc40a0cdaad21fd6ed734a97f897213"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/goblin_ruffian/hand_r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/goblin_ruffian/hand_r.vox",
+        "git_blob_sha1": "eaf1853cbfc40a0cdaad21fd6ed734a97f897213"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/goblin_ruffian/foot_r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/goblin_ruffian/foot_r.vox",
+        "git_blob_sha1": "3fd37645c4c889022f2100c64c39f6e1b04e6ab7"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/goblin_ruffian/foot_r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/goblin_ruffian/foot_r.vox",
+        "git_blob_sha1": "3fd37645c4c889022f2100c64c39f6e1b04e6ab7"
+      }
+    ],
+    "glb_sha256": "ec7eaf8b52411a07f461e4160489f6abcedd9ff8e73beb7044c6478479bc427a",
+    "thumbnail_sha256": "d63f04ac742595561d9f9e90e36bc2ce5174452db6416816b915e9786036601d"
+  },
+  "veloren/creatures/biped_small/greenlegoom": {
+    "name": "Legume Creature",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/voxygen/voxel/npc/green_legoom/chest.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/green_legoom/chest.vox",
+        "git_blob_sha1": "53cfb305d5c03feaee549b68493d603a5545cbc5"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/green_legoom/pants.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/green_legoom/pants.vox",
+        "git_blob_sha1": "9ad4a3e605d1c66a27a8e5dc5b50b8f16e3690b6"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/green_legoom/head.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/green_legoom/head.vox",
+        "git_blob_sha1": "08a6943ab4ee2b98a26dcbe92044c96dc3847912"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/green_legoom/hand_r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/green_legoom/hand_r.vox",
+        "git_blob_sha1": "135d997cb32e75b34847b532d7f6a919080b6014"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/green_legoom/hand_r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/green_legoom/hand_r.vox",
+        "git_blob_sha1": "135d997cb32e75b34847b532d7f6a919080b6014"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/green_legoom/foot_r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/green_legoom/foot_r.vox",
+        "git_blob_sha1": "d9848978b6f318f4ce1d1340ce18a047bb91a848"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/green_legoom/foot_r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/green_legoom/foot_r.vox",
+        "git_blob_sha1": "d9848978b6f318f4ce1d1340ce18a047bb91a848"
+      }
+    ],
+    "glb_sha256": "ea444d43151e7acd61805f13652fff841d1093df8dc596c16ce0d38204dd6199",
+    "thumbnail_sha256": "639325c6da78f444fbc976eb73644b07fa388c1d64f362ef5b63090e3c136b3b"
+  },
+  "veloren/creatures/biped_small/harlequin": {
+    "name": "Harlequin",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/voxygen/voxel/npc/harlequin/chest.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/harlequin/chest.vox",
+        "git_blob_sha1": "65acf3bad517d573a19e62e9765294c17ba3f238"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/harlequin/pants.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/harlequin/pants.vox",
+        "git_blob_sha1": "4243f498e7bc872b72e21f62ba4e67d3840b0b94"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/harlequin/head.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/harlequin/head.vox",
+        "git_blob_sha1": "dc2b83c87e29e0a9803d6e1c4333f75919a735be"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/harlequin/hand_r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/harlequin/hand_r.vox",
+        "git_blob_sha1": "47775920a3c97aa89df98c7a3ebfcb17bedbfaea"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/harlequin/hand_r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/harlequin/hand_r.vox",
+        "git_blob_sha1": "47775920a3c97aa89df98c7a3ebfcb17bedbfaea"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/harlequin/foot_r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/harlequin/foot_r.vox",
+        "git_blob_sha1": "1b26a205515e657a0eaba4d4b613526d7d327404"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/harlequin/foot_r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/harlequin/foot_r.vox",
+        "git_blob_sha1": "1b26a205515e657a0eaba4d4b613526d7d327404"
+      }
+    ],
+    "glb_sha256": "00076e443488b59ab4e113a1136456032be1a462fd62476da41f6aea213fa970",
+    "thumbnail_sha256": "4f2c1d360caf31582669df783a047e09cf1b5da3ba6e146557efa5442ad5342a"
+  },
+  "veloren/creatures/biped_small/irondwarf": {
+    "name": "Iron Dwarf",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/voxygen/voxel/npc/iron_dwarf/chest.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/iron_dwarf/chest.vox",
+        "git_blob_sha1": "456db4e243839514cca81834b74ce854ae5ec0ad"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/iron_dwarf/pants.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/iron_dwarf/pants.vox",
+        "git_blob_sha1": "fbf99fe7b8a084c0b64b4c71636f36c341c4c4a3"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/iron_dwarf/head.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/iron_dwarf/head.vox",
+        "git_blob_sha1": "76251b251743906465cf87d53a5de8d9c8cc6e8d"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/iron_dwarf/hand_r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/iron_dwarf/hand_r.vox",
+        "git_blob_sha1": "932e63646dda9d002855970c3b7ad32afc3fcf61"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/iron_dwarf/hand_r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/iron_dwarf/hand_r.vox",
+        "git_blob_sha1": "932e63646dda9d002855970c3b7ad32afc3fcf61"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/iron_dwarf/foot_r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/iron_dwarf/foot_r.vox",
+        "git_blob_sha1": "6d6243d4e65dabeb8e5d04957f5cbbbf7f0cf005"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/iron_dwarf/foot_r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/iron_dwarf/foot_r.vox",
+        "git_blob_sha1": "6d6243d4e65dabeb8e5d04957f5cbbbf7f0cf005"
+      }
+    ],
+    "glb_sha256": "7be22ad150194ed95945010dd45b1487e75048d9430e24cdeff7d2d714d4aa90",
+    "thumbnail_sha256": "adf721c6d7477238ee66f633c712628399a08c4db04ca16f9df682a96748a632"
+  },
+  "veloren/creatures/biped_small/jiangshi": {
+    "name": "Jiangshi",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/voxygen/voxel/npc/jiangshi/chest.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/jiangshi/chest.vox",
+        "git_blob_sha1": "9c874c607e1834383e71327cb1c3a43e8fc0c91b"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/jiangshi/pants.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/jiangshi/pants.vox",
+        "git_blob_sha1": "ffc2da94ad53f1457a8dde6bc5542cd7a5668a61"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/jiangshi/head.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/jiangshi/head.vox",
+        "git_blob_sha1": "6c02b070262adff0fb32583f688b1fc88f7e693d"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/jiangshi/hand_r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/jiangshi/hand_r.vox",
+        "git_blob_sha1": "d626f56484bbc14c8630f5eefa04e3671e8ddbc8"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/jiangshi/hand_r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/jiangshi/hand_r.vox",
+        "git_blob_sha1": "d626f56484bbc14c8630f5eefa04e3671e8ddbc8"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/jiangshi/foot_r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/jiangshi/foot_r.vox",
+        "git_blob_sha1": "efd52165f3d20f957ed2975e7a654d4ea342235b"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/jiangshi/foot_r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/jiangshi/foot_r.vox",
+        "git_blob_sha1": "efd52165f3d20f957ed2975e7a654d4ea342235b"
+      }
+    ],
+    "glb_sha256": "10e82636433c461d94c0cc216dc01ba614e1939962cb876486798fca4b7f4eea",
+    "thumbnail_sha256": "3032d19e5ed93c0deb93677199c73ff05699d79c8f22f8611a2d5461c9a4684e"
+  },
+  "veloren/creatures/biped_small/kappa": {
+    "name": "Kappa",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/voxygen/voxel/npc/kappa/male/chest.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/kappa/male/chest.vox",
+        "git_blob_sha1": "890cfbfc94519360d8f0165e85847b5ed7a77b24"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/kappa/male/pants.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/kappa/male/pants.vox",
+        "git_blob_sha1": "5a701b6ae154c59b42e8a380221cc08a68e32095"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/kappa/male/chest.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/kappa/male/chest.vox",
+        "git_blob_sha1": "890cfbfc94519360d8f0165e85847b5ed7a77b24"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/kappa/male/tail.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/kappa/male/tail.vox",
+        "git_blob_sha1": "7324cb4402e5a306d65f8634a8e08090c6f89b55"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/kappa/male/hand_r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/kappa/male/hand_r.vox",
+        "git_blob_sha1": "07ccd4bbd17a8bf8aff0d430c18c71aa111741c6"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/kappa/male/hand_r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/kappa/male/hand_r.vox",
+        "git_blob_sha1": "07ccd4bbd17a8bf8aff0d430c18c71aa111741c6"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/kappa/male/foot_r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/kappa/male/foot_r.vox",
+        "git_blob_sha1": "fe4ee13efdec3a2be3edf3524e4dc0b04664e91a"
+      },
+      {
+        "path": "assets/voxygen/voxel/npc/kappa/male/foot_r.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/npc/kappa/male/foot_r.vox",
+        "git_blob_sha1": "fe4ee13efdec3a2be3edf3524e4dc0b04664e91a"
+      }
+    ],
+    "glb_sha256": "7d6b60297216989683d1ccff5b0c2015b7503946c0de7ca357fae943d5779010",
+    "thumbnail_sha256": "b8ec2864911cbbf7a16d23de601489ae641abd34f09cfd78af8aac7c50ac27a4"
+  },
+  "veloren/item/crafting/animal_misc/grim_eyeball.vox": {
+    "name": "Giant Eyeball",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/voxygen/voxel/item/crafting/animal_misc/grim_eyeball.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/item/crafting/animal_misc/grim_eyeball.vox",
+        "git_blob_sha1": "ad29af5c55065458d64e9b8aa18ff1d3a57ee082"
+      }
+    ],
+    "glb_sha256": "d9b710a76d8ce90365593e1dc62b77deb82e87e6c9a98f4952cdbef12ff54818",
+    "thumbnail_sha256": "daa187799bfbe61b431b4b01bae5d1d282f66afa296a9327b511e431e3dbcf7b"
+  },
+  "veloren/item/crafting/cloth/wool.vox": {
+    "name": "Raw Wool Fleece",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/voxygen/voxel/item/crafting/cloth/wool.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/item/crafting/cloth/wool.vox",
+        "git_blob_sha1": "055eaf94ee69ce62527888cbefb40047587ccae6"
+      }
+    ],
+    "glb_sha256": "b6085cc41ab8fbd9c4b41207a2b06968bf025cd681166c34fb0e36198f4a8fb0",
+    "thumbnail_sha256": "ae232f82249230a9c34c334f95a6b14d3a5bd7b6647d683a56a6e47fba69724c"
+  },
+  "veloren/item/crafting/hide/carapace.vox": {
+    "name": "Shed Carapace",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/voxygen/voxel/item/crafting/hide/carapace.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/item/crafting/hide/carapace.vox",
+        "git_blob_sha1": "dd0df135c139adebf7bdd6ddca6e5189fdfb9574"
+      }
+    ],
+    "glb_sha256": "655b2c528ecba44a2e92673ffe414ed75f330a559eee4d98f7cb095b70670287",
+    "thumbnail_sha256": "224f5fe1970047c303f86156451ff142e222f8769677c2e8176dbedbab545e5b"
+  },
+  "veloren/item/utility/collar.vox": {
+    "name": "Buckled Pet Collar",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/voxygen/voxel/item/utility/collar.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/item/utility/collar.vox",
+        "git_blob_sha1": "4139a01e04621f0cf9cf46ca18dfd4b3137c4058"
+      }
+    ],
+    "glb_sha256": "0c65cb47836615bc27bf0669bc1bd2230e749dd2186c6f835229ed1eab1da157",
+    "thumbnail_sha256": "910b221cf4ba25b3866d789904fa5c8477dcf7308b4f625d294b63421a0def94"
+  },
+  "veloren/item/utility/lockpick/lockpick_iron.vox": {
+    "name": "Lock Pick",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/voxygen/voxel/item/utility/lockpick/lockpick_iron.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/item/utility/lockpick/lockpick_iron.vox",
+        "git_blob_sha1": "9889aa85fda1b205e5ec92584c8cc3cb64ebbd4d"
+      }
+    ],
+    "glb_sha256": "f8baae8214769cf9bd4498984382e8db172de257596a305a5aad6d84df666d65",
+    "thumbnail_sha256": "8455f800a12550321957098c975fe7aebcfa8f601257ccee9c406240daf82e59"
+  },
+  "veloren/sprite/cave/cave_lantern_plant-1.vox": {
+    "name": "Bioluminescent Tendril Plant",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/voxygen/voxel/sprite/cave/cave_lantern_plant-1.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/sprite/cave/cave_lantern_plant-1.vox",
+        "git_blob_sha1": "2b1dc731642f9cf0908283c4e77a68c7e11a5457"
+      }
+    ],
+    "glb_sha256": "c9e6b99d977fb1e7ac557446e2b6d811297699da8e6b0188a9e408b142d841fa",
+    "thumbnail_sha256": "3ee8c423b87ea87cdcc969b793438efb5007e43943266cf63022dcc230835eb9"
+  },
+  "veloren/sprite/flowers/flower_white-5.vox": {
+    "name": "White Bellflower Cluster",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/voxygen/voxel/sprite/flowers/flower_white-5.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/sprite/flowers/flower_white-5.vox",
+        "git_blob_sha1": "c9400cc4d0449f0a14d45a85fc4c2bbe7959bf7d"
+      }
+    ],
+    "glb_sha256": "bd5f5dace26da816d9af187d7bcaf43bab196f7f39ae43db02faa682b33812e6",
+    "thumbnail_sha256": "281d6aad80bb6f9dfecf1057c0c8e6949d54f63beee8ae1a753ae8faf68b2f71"
+  },
+  "veloren/sprite/furniture/forge_tools.vox": {
+    "name": "Blacksmith Tool Stand",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/voxygen/voxel/sprite/furniture/forge_tools.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/sprite/furniture/forge_tools.vox",
+        "git_blob_sha1": "f6c8c6ef4c9f714496e984bb730e0d7bd8007d30"
+      }
+    ],
+    "glb_sha256": "37f23257136d25a5df2ef3f516a5a78cfe49126d0ee8a26427a795921866f925",
+    "thumbnail_sha256": "725910b1bc00f83bd16ea34cad8760c207170197e1539a5986d506a349d80cfc"
+  },
+  "veloren/sprite/furniture/hanging_basket-0.vox": {
+    "name": "Hanging Berry Basket",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/voxygen/voxel/sprite/furniture/hanging_basket-0.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/sprite/furniture/hanging_basket-0.vox",
+        "git_blob_sha1": "d78785cc7c771e58c61cdf369ecb1324d06706f5"
+      }
+    ],
+    "glb_sha256": "c6f929f131750ed6c3b27d20d6eb71d2a0e05d1cbdba539624bc272dca91529c",
+    "thumbnail_sha256": "89a69b19a3aeb6651090bfe7c3bd984b32022d5066a333f8cd12e339f685f8d6"
+  },
+  "veloren/sprite/furniture/jug_and_bowl_arabic.vox": {
+    "name": "Ewer and Washbasin Set",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/voxygen/voxel/sprite/furniture/jug_and_bowl_arabic.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/sprite/furniture/jug_and_bowl_arabic.vox",
+        "git_blob_sha1": "6769d711066e5721084c38feb6d2b243ac005cb1"
+      }
+    ],
+    "glb_sha256": "8312d3440a3fe1a6f9c9d4c877241208833eefcd76a680acb4c92d57f7aba110",
+    "thumbnail_sha256": "abeeda6b5e9ef8ef8034b2de3a4d55d99b0411037447208092378ef52b4d1c21"
+  },
+  "veloren/sprite/furniture/moravian-star-orange.vox": {
+    "name": "Moravian Star Lamp",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/voxygen/voxel/sprite/furniture/moravian-star-orange.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/sprite/furniture/moravian-star-orange.vox",
+        "git_blob_sha1": "67ba22457ae3d973f59356046afde78297d73f8b"
+      }
+    ],
+    "glb_sha256": "0218311eead6a438449ab0de0e486670a5b02d5ab57101934352ebd56eb0981e",
+    "thumbnail_sha256": "971ad560adaaf5c08c81b9d4ad1d2cae8983c61589258e4f5f123a3a48c9244e"
+  },
+  "veloren/sprite/lantern/seashell_lantern.vox": {
+    "name": "Seashell Lantern",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/voxygen/voxel/sprite/lantern/seashell_lantern.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/sprite/lantern/seashell_lantern.vox",
+        "git_blob_sha1": "91a8f8be5a033732282a1d222982cf3799108920"
+      }
+    ],
+    "glb_sha256": "2f074f56587f0bd89bc1c29a69b6c0175ee1d6b466f80602f676d9bfd4bfbde6",
+    "thumbnail_sha256": "2d34cb65a38d287b427f540da0d1a4a245608646a4bb1811d42db17daa20c3d3"
+  },
+  "veloren/weapon/tool/viola_pizzicato.vox": {
+    "name": "Viola",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/voxygen/voxel/weapon/tool/viola_pizzicato.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/weapon/tool/viola_pizzicato.vox",
+        "git_blob_sha1": "c893667971739d9d0bd9430c67f8e041c0cb1d4f"
+      }
+    ],
+    "glb_sha256": "b3dcff0ebf15576c24863ab89892be393238851e78269b56108a09e27943948e",
+    "thumbnail_sha256": "fca1ebb0a84d4e75bf1ac7abb683bd6ed3be1f82a15689101e129987c96a1b79"
+  },
+  "veloren/world/structure/natural/arch.vox": {
+    "name": "Natural Rock Arch",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/world/structure/natural/arch.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/world/structure/natural/arch.vox",
+        "git_blob_sha1": "0c9c590e7f7de51700325415582f61d5cb7b6df6"
+      }
+    ],
+    "glb_sha256": "77de7b66b4b9d2f38cebd041bdaf3b02f00fe7514c5e559966c84241762623d3",
+    "thumbnail_sha256": "0baf63f6355ae16e475ead2cbfc43e251acaebc33dfbbe21a43aa08403cfb31d"
+  },
+  "veloren/world/structure/natural/bonsai.vox": {
+    "name": "Bonsai Tree",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/world/structure/natural/bonsai.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/world/structure/natural/bonsai.vox",
+        "git_blob_sha1": "3d359a31913c030da11a48735505f3821f3cfc8c"
+      }
+    ],
+    "glb_sha256": "ef1d07dca18b3a283f8260a36111eec2a616eb600b9c61eb0517a09b4750bae0",
+    "thumbnail_sha256": "db9a554bcd310f868d9d0f71855f10acbd3065e0264f2192665d69c73dbe2f29"
+  },
+  "veloren/world/structure/natural/lionrock_0.vox": {
+    "name": "Balanced Rock Pinnacle",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/world/structure/natural/lionrock_0.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/world/structure/natural/lionrock_0.vox",
+        "git_blob_sha1": "2c371e61ac38baefc2897bcbf042f482683183ce"
+      }
+    ],
+    "glb_sha256": "633d728fac0955e44ea6daf520e0c620c80498b26b330ed6696bc17906497a81",
+    "thumbnail_sha256": "1a342d014a7fe8f2fefa4e385081ace9e2e1dcb5024a01b25f0e9a452dd92b5a"
+  },
+  "veloren/world/structure/natural/skull-large.vox": {
+    "name": "Horned Animal Fossil Skull",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/world/structure/natural/skull-large.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/world/structure/natural/skull-large.vox",
+        "git_blob_sha1": "4bd888568576167a845dd90f9f09cc91d1f7b78b"
+      }
+    ],
+    "glb_sha256": "b828096cbac738f9eea790c493ea7c7a212ca7303cde53f1577a26beec6ece1d",
+    "thumbnail_sha256": "3237ccc324a191bc288cea55a37882bdd9f07d0edb1f6bc429ebc35b0d33d30d"
+  },
+  "veloren/world/structure/plots/barn.vox": {
+    "name": "Timber Threshing Barn",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/world/structure/plots/barn.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/world/structure/plots/barn.vox",
+        "git_blob_sha1": "7ee8c9f8695721f8ecb9ca87cc2c980749c4e87b"
+      }
+    ],
+    "glb_sha256": "925370693d36eb115c4b4914af49d9dbd9d4f5759a763b8ec970a160b5cb1346",
+    "thumbnail_sha256": "6417107221a2eaf7d730e0abba9166251ad73c38928a5716354e162cd5bb4b28"
+  },
+  "veloren/world/structure/spots/gnome_spring.vox": {
+    "name": "Woodland Spring Pool",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/world/structure/spots/gnome_spring.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/world/structure/spots/gnome_spring.vox",
+        "git_blob_sha1": "e38961762786c88a78590e31172ef8ac6c59bb77"
+      }
+    ],
+    "glb_sha256": "6e524cd2bcea577bb7d03f4034fb7de04d5d563e42c0ff67b09b781c684968a4",
+    "thumbnail_sha256": "50e2bbb7564e4db248f5ff35785f79bc8cf27171679965d76debe2f8958b20e0"
+  },
+  "veloren/world/structure/spots/igloo.vox": {
+    "name": "Snow Block Igloo",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/world/structure/spots/igloo.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/world/structure/spots/igloo.vox",
+        "git_blob_sha1": "d3100f3976556cedc62b989d0d88245e5ff0394c"
+      }
+    ],
+    "glb_sha256": "a4f28edf2d0a0d0243bd1bce433949c4f7126de91c03cc9ad0b3b1f4b40f3b98",
+    "thumbnail_sha256": "badc3ec4d215173494d9661841fd54077f2da37aca2353dabacf35deb37ae39c"
+  },
+  "veloren/world/structure/spots/jungle_outpost.vox": {
+    "name": "Jungle Treehouse Outpost",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/world/structure/spots/jungle_outpost.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/world/structure/spots/jungle_outpost.vox",
+        "git_blob_sha1": "45764d0f7978046dcd6714ea24430c9355160fac"
+      }
+    ],
+    "glb_sha256": "3069251418f1c6ff362b465a8cacff45efbd278e4bdc8aa59d932549bb4183e2",
+    "thumbnail_sha256": "788cf858b82f595df3da831da05e9fc2d24a26c06b42294e65395d59d1906662"
+  },
+  "veloren/world/structure/spots/mage_tower.vox": {
+    "name": "Winding Wizard Tower",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/world/structure/spots/mage_tower.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/world/structure/spots/mage_tower.vox",
+        "git_blob_sha1": "1c2e2059b7fd4642d3726aa3fe3b9f672ef8766e"
+      }
+    ],
+    "glb_sha256": "48a1029ce30384011a3c2e6dedbe0272a93050516ea8949451f69ac3b2c5aa30",
+    "thumbnail_sha256": "a7e9f9888d064a27bf2d39ca4ffb392da6258667f3640529e81acc5e2c7fa089"
+  },
+  "veloren/world/structure/spots/temple_small_0.vox": {
+    "name": "Stepped Jungle Temple",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/world/structure/spots/temple_small_0.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/world/structure/spots/temple_small_0.vox",
+        "git_blob_sha1": "23ed2bb64609fb1af207b2f3a531cd09fa9d50ce"
+      }
+    ],
+    "glb_sha256": "a72ac12de2b1ad80e5a9726b018b85e978dc39b7459eeea584a34a4cd013b957",
+    "thumbnail_sha256": "b908ee2d3e38ffc558e281b494d21ba57ab6d274f0bcc17cefb4ff17fe7af748"
+  },
+  "veloren/world/structure/spots/witch-hut-black_0.vox": {
+    "name": "Witch House on Rock",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/world/structure/spots/witch-hut-black_0.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/world/structure/spots/witch-hut-black_0.vox",
+        "git_blob_sha1": "7c72c3e52120640234550c16699fd59cdaaa01c6"
+      }
+    ],
+    "glb_sha256": "b088992ee831459538fe6b3e035791214085e5824623c185f3d01b11ba6e8081",
+    "thumbnail_sha256": "c71f7cda24e1044435b17e438f6cb5d0d4b7e03c6100461b9b8aa593c9ff4dd1"
+  },
+  "veloren/world/tree/poplar/1.vox": {
+    "name": "Columnar Poplar",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/world/tree/poplar/1.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/world/tree/poplar/1.vox",
+        "git_blob_sha1": "02f03bcf44e8609d8b8c8679c0b22b6a5f844f58"
+      }
+    ],
+    "glb_sha256": "768d4a02c3242724ce0b58b76e0a0f73e947932fc9cfdeecd5d46b4e39425d52",
+    "thumbnail_sha256": "d929190ec26f565b98b955d66ced5b05681fa8dcc045584bbec83e0962f03879"
+  },
+  "veloren/armor/witch/witch.vox": {
+    "name": "Witch Hat",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/voxygen/voxel/armor/witch/witch.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/armor/witch/witch.vox",
+        "git_blob_sha1": "6e058d0bac8337b8785e871055fc3b736fd31db7"
+      }
+    ],
+    "glb_sha256": "8149946bb8ffa16642da15b2d17ec91644a60c7cbfe8d0f8782956c1518a253e",
+    "thumbnail_sha256": "045e55a57ab33fc6607b58cfaf0c07ce9e4e2b82f19e38db721f40c809fdef65"
+  },
+  "veloren/figure/accessory/draugr/male_eyepatch.vox": {
+    "name": "Leather Eyepatch",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/voxygen/voxel/figure/accessory/draugr/male_eyepatch.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/figure/accessory/draugr/male_eyepatch.vox",
+        "git_blob_sha1": "bfaee2d531f944f62da6af9452450de214f84abe"
+      }
+    ],
+    "glb_sha256": "7b7fd4bbc104275e403ec549272277a00504111af08ccbbeeea942994f49311e",
+    "thumbnail_sha256": "f650ed1db8171eb52769b00f1b6cdc08dc6bdc9f1643fa430f4056ef1a5db090"
+  },
+  "veloren/object/haniwa_sentry/bone.vox": {
+    "name": "Haniwa Sentry",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/voxygen/voxel/object/haniwa_sentry/bone.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/object/haniwa_sentry/bone.vox",
+        "git_blob_sha1": "de331e11c9ab94cb1d98d11f6ab81f29de633458"
+      },
+      {
+        "path": "assets/voxygen/voxel/object/haniwa_sentry/bone.vox",
+        "model_index": 1,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/object/haniwa_sentry/bone.vox",
+        "git_blob_sha1": "de331e11c9ab94cb1d98d11f6ab81f29de633458"
+      }
+    ],
+    "glb_sha256": "766908da943ccb6b20ddbb99874e1c58f30e178bd49106a61f5f83c5e2053f5c",
+    "thumbnail_sha256": "7e9f76ab4409a26d06d197357a2cd56b82313f4777e691e201550eb8ffa288b7"
+  },
+  "veloren/sprite/cave/ceiling/mushroom-0.vox": {
+    "name": "Hanging Pitcher Fungus",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/voxygen/voxel/sprite/cave/ceiling/mushroom-0.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/sprite/cave/ceiling/mushroom-0.vox",
+        "git_blob_sha1": "18b945975810a90c3de467ff641fbed1fbb48ad8"
+      }
+    ],
+    "glb_sha256": "9377d2f97a5706dbac6e12737b5bdb99397c573a7e3d9f7758f5bd2217596fc5",
+    "thumbnail_sha256": "b1d7a30f67446adbba98bdeb0f7ed9142468314a2c7413f93001c04fe1cb97d0"
+  },
+  "veloren/sprite/furniture/hirdrasil-antler.vox": {
+    "name": "Antler Fungus Display",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/voxygen/voxel/sprite/furniture/hirdrasil-antler.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/sprite/furniture/hirdrasil-antler.vox",
+        "git_blob_sha1": "77898f401f1732ed8e05d870c7692821cb732dca"
+      }
+    ],
+    "glb_sha256": "293c3a068a98c5d6db7925120f6d51ade311753fd0ecf0208f7d4b5b6a54dcae",
+    "thumbnail_sha256": "9578b506300bf27adec7d7ea3d10b5d65067c70d045301bdc53d988cf747af3a"
+  },
+  "veloren/weapon/sceptre/crook/bamboo.vox": {
+    "name": "Shepherd's Crook",
+    "credit": "Project Veloren and contributors (GPL-3.0-or-later)",
+    "license": "GPL-3.0-or-later",
+    "voxel_sources": [
+      {
+        "path": "assets/voxygen/voxel/weapon/sceptre/crook/bamboo.vox",
+        "model_index": 0,
+        "source": "https://github.com/veloren/veloren/blob/131d1193387861d35c74655662148f303c22c5b4/assets/voxygen/voxel/weapon/sceptre/crook/bamboo.vox",
+        "git_blob_sha1": "a0209b78c462131f6b2ffaf51a5ff6bfe99f9e1c"
+      }
+    ],
+    "glb_sha256": "eb3830854d5cac25582fdb7af7692b5fb131755eb292d15dc728acae530b8b5c",
+    "thumbnail_sha256": "c09a2c62f2208ec2a9e2765bca120cfab283cec7d09d34e7f2f76103748c628c"
+  }
+}

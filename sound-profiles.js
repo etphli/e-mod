@@ -46,7 +46,7 @@ export const impactVoices = [
   voice("rail", /rail|pole|metal|tool-|light-?post|scaffolding/, [385, 1021, 1844], .49, 1.01, .21, 3550),
   voice("vehicle", /car\/|race-car|racecar|rover|truck|tractor/, [87, 198, 455], .31, 1.19, .65, 2400, 2, .045),
   voice("hull", /boat|ship|canoe|watercraft\//, [105, 285, 501], .34, 1.06, .25, 1380),
-  voice("pebbles", /rock-small|stone-small|rocks-small|gravel/, [585, 909], .087, 1.01, .65, 2790, 3, .046),
+  voice("pebbles", /rock-small|stone-small|rocks-small|gravel|flint-tool|bloodstone|velorite/, [585, 909], .087, 1.01, .65, 2790, 3, .046),
   voice("boulder", /stone|rock|cliff|barrier|concrete|bricks|statue|crypt|tower/, [68, 149, 237], .19, 1.11, .97, 1170),
   voice("brush", /tree|plant|bush|hedge|grass|pine|foliage|wreath/, [133], .18, 1.18, 2.0, 2670, 2, .047),
   voice("soil", /dirt|ground|terrain|sand|patch/, [73], .14, 1.5, 1.6, 920),
@@ -68,7 +68,7 @@ export function impactProfile(item) {
   if (typeof item === "number") return byId.get(legacy[item] ?? "thump");
   if (item && typeof item === "object" && cached.has(item)) return cached.get(item);
   const path = String(typeof item === "string" ? item : item?.path || item?.name || "")
-    .split(/[?#]/)[0].replace(/\.glb$/i, "").replace(/([a-z])([A-Z])/g, "$1-$2").toLowerCase();
+    .split(/[?#]/)[0].replace(/\.(glb|usda|vox)$/i, "").replace(/([a-z])([A-Z])/g, "$1-$2").toLowerCase();
   const parts = path.replaceAll("_", "-").split("/");
   const name = parts.pop();
   const category = parts.pop() || String(item?.category || "").toLowerCase();
