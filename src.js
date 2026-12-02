@@ -128,7 +128,10 @@ async function start() {
       );
     await pending.get(t);
   }
+  const baseSolverIterations = world.numSolverIterations;
   function quality() {
+    world.numSolverIterations =
+      total > 2000 ? Math.min(3, baseSolverIterations) : baseSolverIterations;
     const dense = total >= 450;
     if (dense === loadedScene) return;
     loadedScene = dense;
@@ -550,7 +553,10 @@ async function start() {
     const dt = Math.min(0.08, (now - prev) / 1000);
     prev = now;
     if (!paused) {
-      acc += dt * speed;
+      // A long frame should not trigger a chain of expensive catch-up steps.
+      // Keep fixed timesteps and let simulation time slow down under pressure.
+      const frameBudget = total > 2000 ? Math.ceil(speed) : 5;
+      acc = Math.min(acc + dt * speed, frameBudget / 60);
       while (acc >= 1 / 60) {
         let impacts = 0;
         world.step(events);
