@@ -1,4 +1,5 @@
 import "./style.css";
+import { createSound } from "./sound.js";
 import * as T from "three";
 import { OrbitControls } from "three/addons/controls/OrbitControls.js";
 import { HDRLoader } from "three/addons/loaders/HDRLoader.js";
@@ -49,6 +50,19 @@ async function start() {
     s.add(light);
     return light;
   }
+  const audio = createSound(),
+    events = new R.EventQueue(true);
+  $("audio").onclick = () => {
+    const muted = audio.toggle(),
+      button = $("audio");
+    button.innerHTML =
+      icon(muted ? "volume-x" : "volume-2") +
+      "<span>" +
+      (muted ? "Muted" : "Sound") +
+      "</span>";
+    button.setAttribute("aria-pressed", muted);
+    button.setAttribute("aria-label", muted ? "Unmute sound" : "Mute sound");
+  };
   const sun = illuminate(scene);
   sun.castShadow = true;
   sun.shadow.mapSize.set(2048, 2048);
@@ -139,6 +153,7 @@ async function start() {
       )
       .setCcdEnabled(!!velocity);
     const rb = world.createRigidBody(desc);
+    rb.userData = t;
     const shapes = [
       () => R.ColliderDesc.cuboid(1.15, 0.56, 0.66),
       () => R.ColliderDesc.cylinder(0.945, 0.654),
@@ -163,6 +178,7 @@ async function start() {
     for (const collider of colliders)
       world.createCollider(
         collider
+          .setActiveEvents(R.ActiveEvents.COLLISION_EVENTS)
           .setDensity([1.7, 2.2, 0.8, 1.5, 0.55, 4, 0.32, 2.6][t])
           .setFriction(friction)
           .setRestitution([0.09, 0.18, 0.2, 0.48, 0.77, 0.04, 0.04, 0.12][t]),
@@ -256,6 +272,7 @@ async function start() {
       notify("2,000 object limit reached");
       return;
     }
+    if (velocity) audio.whoosh(velocity.length());
     const pitch = [2.55, 1.5, 1.45, 1.7, 1.35, 3.05, 1.85, 1.7][selected];
     const side = Math.min(14, Math.ceil(Math.cbrt(n))),
       rows = Math.min(side, Math.ceil(n / side));
@@ -348,6 +365,8 @@ async function start() {
         performance.now() - stamp < 130 ? v : { x: 0, y: 0, z: 0 },
         true,
       );
+      if (performance.now() - stamp < 130 && v.length() > 1)
+        audio.whoosh(v.length());
       held = null;
     }
   }
@@ -390,6 +409,7 @@ async function start() {
       for (let j = 0; j < b.numColliders(); j++) b.collider(j).setFriction(n);
     });
   });
+  slider("Sound volume", 0, 100, 1, 65, "%", (n) => audio.setVolume(n / 100));
   function pause() {
     paused = !paused;
     $("pause").innerHTML =
@@ -416,7 +436,35 @@ async function start() {
     if (!paused) {
       acc += dt * speed;
       while (acc >= 1 / 60) {
-        world.step();
+        world.step(events);
+        events.drainCollisionEvents((a, b, started) => {
+          if (!started || !audio.enabled()) return;
+          const c1 = world.getCollider(a),
+            c2 = world.getCollider(b);
+          if (!c1 || !c2) return;
+          const one = c1.parent(),
+            two = c2.parent();
+          const moving =
+            one.isDynamic() &&
+            (!two.isDynamic() || one.linvel().y < two.linvel().y)
+              ? one
+              : two;
+          if (moving.userData == null) return;
+          let impulse = 0;
+          world.contactPair(c1, c2, (manifold) => {
+            for (let j = 0; j < manifold.numContacts(); j++)
+              impulse += manifold.contactImpulse(j);
+          });
+          if (impulse < 0.14) return;
+          const position = direction.copy(moving.translation()),
+            distance = position.distanceTo(camera.position);
+          audio.hit(
+            moving.userData,
+            impulse,
+            position.project(camera).x,
+            distance,
+          );
+        });
         acc -= 1 / 60;
       }
     }
